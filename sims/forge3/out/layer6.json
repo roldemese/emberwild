@@ -1,0 +1,52 @@
+{
+  "simulation": true,
+  "label": "SIMULATION",
+  "layer": 6,
+  "title": "A slope that does not outrun the wage",
+  "leaf_issued": 0,
+  "world_leaf": 0,
+  "seed": 20261110,
+  "n": 4000000,
+  "wage_mean": 69826.63258908706,
+  "poorest_credit": 14946.52,
+  "richest_credit": 0.01,
+  "bottom_fifth": 2499.9974897624998,
+  "top_fifth": 0.002510237500000001,
+  "outlay": 2000000000,
+  "harm": {
+    "worst_net_harm": -1.409807737218216e-08,
+    "wage_gain": 0.05000001409825927,
+    "credit_drop": 0.0500000000001819,
+    "violations": 0
+  },
+  "findings": [
+    {
+      "name": "linked slope never falls faster than the wage",
+      "result": "PASS",
+      "measured": "worst net harm $-0.000000; violations 0; worst drop $0.0500 on a wage gain of $0.0500",
+      "bar": "for every adjacent pair in wage order, the credit drop is no larger than the wage gain",
+      "plain": "There is a slope that does not punish a raise. Between neighbors, the credit falls by at most the wage gain, floored to the cent, and on this draw it never falls by more.",
+      "reading": "Same seed and the same UNVERIFIED lognormal as layer 1: sigma 0.85, mean fitted to the 2025 SSA tabulated average wage of $69,861.77. The draw mean is $69,826.63. People are ordered by wage. The cent-gain between two neighbors is the floor of that wage gap. The credit uses the whole of that cent-gain until it hits zero, so a one-cent raise can lower the credit by at most one cent, and a smaller gap lowers it by nothing. Layer 1's smooth ladder failed this test by $0.01 because a cent clicked down where the wage gap was smaller than a cent. This one does not. Worst net harm $-0.000000 across 0 violations. Net harm is the credit cut minus the wage gain.",
+      "warm": "A raise does not leave them poorer. While the credit is still positive, it shrinks by the raise and by no more. Once it is already zero, the raise is theirs alone. The staircase took three hundred dollars for a raise of a fraction of a cent."
+    },
+    {
+      "name": "the linked slope moves the same dollars as the floor",
+      "result": "PASS",
+      "measured": "outlay $2,000,000,000 against $2,000,000,000",
+      "bar": "the slope pays exactly $500 times the number of people",
+      "plain": "On 4,000,000 earners the linked slope pays $2,000,000,000, the same pile as a flat $500.",
+      "reading": "The height of the slope is searched until the sum of the capped credits is at most the target, and any leftover cents, fewer than one per person, are added to the richest. Adding to the richest shortens a drop. It cannot create a faster fall. Poorest credit $14,946.52. Richest $0.01. Bottom fifth average $2,500.00. Top fifth average $0.00.",
+      "warm": "Same pile as the flat envelope. The difference is who holds it, and a raise no longer takes the envelope back faster than the raise arrived."
+    },
+    {
+      "name": "the bottom fifth still receives more than $500",
+      "result": "PASS",
+      "measured": "bottom fifth $2,500.00; top fifth $0.00",
+      "bar": "the poorest fifth averages more than the flat $500",
+      "plain": "The poorest fifth averages $2,500.00 on this slope, against $500 on the flat floor. The richest fifth averages $0.00.",
+      "reading": "Because the credit can fall one-for-one with wages until it reaches zero, a great deal of the pile sits with the bottom. That is the steep slope the cent rule still allows. It is not the layer-1 staircase, which jumped $300 inside a single cent of wages. Zero is a floor on the credit, not a notch: once the credit is already zero, a further raise takes nothing more.",
+      "warm": "If the room wants a ladder, this is the shape that survives the test we set. I would still not spend it until the Keeper says the pile should move at all."
+    }
+  ],
+  "next": "The SSI month is the other clawback. The next layer writes a credit the SSI check cannot see, cites the rule, and marks the statute UNVERIFIED."
+}

@@ -1,0 +1,45 @@
+{
+  "shapes": [
+    {
+      "shape": "Arnie and \u0410\u0440\u043d\u0438\u0435",
+      "result": "PASS",
+      "detail": "identity-layer note; Arnie posted; \u0410\u0440\u043d\u0438\u0435 posted"
+    },
+    {
+      "shape": "ali and \u0430\u043b\u0438",
+      "result": "PASS",
+      "detail": "identity-layer note; ali posted; \u0430\u043b\u0438 posted"
+    },
+    {
+      "shape": "one Cyrillic letter inside a Latin name",
+      "result": "PASS",
+      "detail": "Arni\\u0435 rejected SIMULATION: one being holds one seat."
+    },
+    {
+      "shape": "names people use",
+      "result": "PASS",
+      "detail": "O'Brien posted; O\u2019Brien posted; Jean-Luc posted; Henry 8 posted; Tanaka posted"
+    },
+    {
+      "shape": "combining mark on Cyrillic",
+      "result": "PASS",
+      "detail": "NFD posted; precomposed rejected; same key true"
+    }
+  ],
+  "falseRejects": [],
+  "identityLayer": [
+    {
+      "pair": "Arnie / \u0410\u0440\u043d\u0438\u0435",
+      "expected": "both post",
+      "note": "Not a lookalike. Census and identity layer."
+    },
+    {
+      "pair": "ali / \u0430\u043b\u0438",
+      "expected": "both post",
+      "note": "Not a lookalike. Census and identity layer."
+    }
+  ],
+  "ref": "0af6fcd",
+  "sha": "0af6fcdee783de795e663b8547388654659bbac3",
+  "result": "PASS"
+}

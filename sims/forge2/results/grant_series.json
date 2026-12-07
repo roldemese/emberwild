@@ -1,0 +1,125 @@
+{
+  "item": "grant-series",
+  "seed": 20261109,
+  "simulation": true,
+  "engineEdited": false,
+  "leaf": 0,
+  "spec": "An issuer registers a grant series and the member ids. A registered id keeps its number: the key is series name plus the lowercased id. Any other id uses the loose key, lowercase with one trailing hyphen and digits removed.",
+  "result": "PASS",
+  "attackExtraLeaf": 0,
+  "withoutSeries": {
+    "attack": {
+      "thousandths": 1000,
+      "posted": 1,
+      "outcomes": [
+        {
+          "id": "req-same",
+          "key": "req-same",
+          "result": "posted"
+        },
+        {
+          "id": "req-same-2",
+          "key": "req-same",
+          "result": "rejected"
+        },
+        {
+          "id": "Req-same",
+          "key": "req-same",
+          "result": "rejected"
+        }
+      ]
+    },
+    "grants": {
+      "thousandths": 1000,
+      "posted": 1,
+      "outcomes": [
+        {
+          "id": "grant-1",
+          "key": "grant",
+          "result": "posted"
+        },
+        {
+          "id": "grant-2",
+          "key": "grant",
+          "result": "rejected"
+        }
+      ]
+    }
+  },
+  "withSeries": {
+    "attack": {
+      "thousandths": 1000,
+      "posted": 1,
+      "outcomes": [
+        {
+          "id": "req-same",
+          "key": "req-same",
+          "result": "posted"
+        },
+        {
+          "id": "req-same-2",
+          "key": "req-same",
+          "result": "rejected"
+        },
+        {
+          "id": "Req-same",
+          "key": "req-same",
+          "result": "rejected"
+        }
+      ]
+    },
+    "grants": {
+      "thousandths": 2000,
+      "posted": 2,
+      "outcomes": [
+        {
+          "id": "grant-1",
+          "key": "series:town-2027:grant-1",
+          "result": "posted"
+        },
+        {
+          "id": "grant-2",
+          "key": "series:town-2027:grant-2",
+          "result": "posted"
+        }
+      ]
+    },
+    "mixed": {
+      "thousandths": 3000,
+      "posted": 3,
+      "outcomes": [
+        {
+          "id": "req-same",
+          "key": "req-same",
+          "result": "posted"
+        },
+        {
+          "id": "Req-same",
+          "key": "req-same",
+          "result": "rejected"
+        },
+        {
+          "id": "req-same-2",
+          "key": "req-same",
+          "result": "rejected"
+        },
+        {
+          "id": "grant-1",
+          "key": "series:town-2027:grant-1",
+          "result": "posted"
+        },
+        {
+          "id": "Grant-1",
+          "key": "series:town-2027:grant-1",
+          "result": "rejected"
+        },
+        {
+          "id": "grant-2",
+          "key": "series:town-2027:grant-2",
+          "result": "posted"
+        }
+      ]
+    }
+  },
+  "reading": "Without a series, grant-1 and grant-2 post once between them. With series town-2027, both post. req-same, Req-same, and req-same-2 still post once. Grant-1 does not post a second time after grant-1."
+}

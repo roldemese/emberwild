@@ -1,0 +1,201 @@
+person_key,syn_ssn,first,last,dob,sex,state,zip3,citizenship_status,vital_status,defect,unbanked,underbanked,incarcerated,owner_match
+b3bd0069d6625e7db3d723d94433148d,921-14-3838,John,Wxlliams,-23084,F,Massachusetts,373,citizen,alive,DUPLICATE,0,0,0,1
+570690a392027c2ba133dc4d4b8690a0,904-05-0413,Sarah,Rodriguez,29255,M,South Carolina,620,citizen,deceased-feed-pending,DECEASED_ACTIVE,0,1,0,1
+535996e5f29c1285eaed5ce1e153fc4d,SYN-00000178,John,Miller,2326,F,Louisiana,334,citizen,alive,SYNTHETIC_IDENTITY,1,0,0,1
+a600b679e9a0d5a6ac120ea13f792939,900-09-1585,Charles,Rodriguez,2028,M,Texas,659,citizen,alive,MULE_SHARED_BANK,0,0,0,0
+5a12b9763731f38991726cc568bf56d2,922-23-2267,John,Johnson,4775,M,Florida,217,citizen,alive,STALE_ADDRESS,0,1,0,1
+d31ee8c3b9122616ec08dacdc095f5c3,912-14-1435,David,Thompson,17161,M,Florida,217,citizen,alive,CITIZENSHIP_MISMATCH,0,0,0,1
+74c1b65216877a3db351f0d473cdb512,918-42-6556,John,Jones,18273,F,Pennsylvania,594,citizen,alive,TWIN_LOOKALIKE,0,0,0,1
+400612457b45336811ba2a06b7b93082,900-01-0001,Robert,White,-8266,F,Illinois,269,citizen,alive,NONE,0,1,0,1
+5bcbb3b69de702df6f4b6db8e450145f,901-02-0104,Michael,Young,32733,M,Pennsylvania,594,citizen,alive,NONE,0,0,0,1
+c01279922728435a983425680562ed8c,902-03-0207,Michael,Smith,-2215,M,Wisconsin,737,citizen,alive,NONE,0,0,0,1
+4b421c67ae4a970bb856490f146919bd,905-06-0516,Sarah,Hernandez,-15815,F,South Carolina,620,citizen,alive,NONE,0,0,0,1
+ac9eb9123e753c4bf6d7642374dc4549,906-07-0619,James,Lopez,3116,F,Texas,659,citizen,alive,NONE,0,0,0,1
+a47b3c8ad719c2c2cd8ac27e7aeea4e3,907-08-0722,Elizabeth,Lee,-27959,M,Ohio,555,citizen,alive,NONE,0,0,0,1
+e7c13ee724d378971b558473b11a921b,908-09-0825,Michael,Anderson,-31053,F,Illinois,269,citizen,alive,NONE,0,0,0,1
+f4b1a23785d2be8a7cad799f04e3a669,910-11-1031,David,Adams,6796,F,California,152,other,alive,NONE,0,1,0,1
+ed2c7b33d5a836fdd08676f2c7da0301,911-12-1134,James,Wright,-30752,M,Michigan,386,citizen,alive,NONE,0,0,0,1
+810602a374efb0786d26d42913c1301e,912-13-1237,William,Baker,26026,F,Texas,659,citizen,alive,NONE,0,0,0,1
+46aa01949d4d196f38a114e4fec97c12,913-14-1340,Charles,Smith,-9990,M,Ohio,555,citizen,alive,NONE,0,0,0,1
+5f2ddc7a0089b18e0e08a99bd08fc177,914-15-1443,Richard,Smith,-21729,F,Texas,659,citizen,alive,NONE,0,0,0,1
+4545ebd91801ce2913875f59a52b8ab2,915-16-1546,James,Green,-11752,F,Iowa,295,citizen,alive,NONE,0,0,0,1
+fc2a282e46ccadb59ed00b272878022c,916-17-1649,Jennifer,Rodriguez,-19424,M,New Mexico,503,citizen,alive,NONE,0,0,0,1
+a6bc7780ca5bf789d02a10339ca101e8,917-18-1752,John,King,14270,M,Tennessee,646,citizen,alive,NONE,0,0,0,1
+423a79f502236a425e3200961f1a9f1e,918-19-1855,William,Perez,2064,M,Washington,711,citizen,alive,NONE,0,0,0,1
+16566f3249970ffd441c2a0008ed6683,919-20-1958,Michael,Hernandez,27160,F,Minnesota,399,citizen,alive,NONE,0,0,0,1
+1f8ce3a5ab8709228004ccef1dd24581,920-21-2061,Robert,Jones,-18146,F,Florida,217,citizen,alive,NONE,1,0,0,1
+614e27a6e2ae6e2d697cc51d19485e99,921-22-2164,John,Smith,-23979,M,New Jersey,490,citizen,alive,NONE,0,1,0,1
+429606b078b541f92950c3dbeb70bb28,923-24-2370,Barbara,Allen,1465,F,Missouri,425,citizen,alive,NONE,0,0,0,1
+998d2a027bb8a3f6595ccd0e7c631b19,924-25-2473,Jennifer,Martin,7361,M,California,152,citizen,alive,NONE,0,0,0,1
+d10c1ff89309c76db6adee9afb21eea6,925-26-2576,James,Hernandez,-20680,M,New York,516,citizen,alive,NONE,0,0,0,1
+8ac055e35c8500908f88a3d90a1c45f2,926-27-2679,Sarah,Gonzalez,-21644,F,Massachusetts,373,citizen,alive,NONE,0,1,0,1
+42e7361b0bb7ac417e70485a95b488fe,927-28-2782,Karen,Campbell,-8076,M,Illinois,269,citizen,alive,NONE,0,0,0,1
+7db712946b8d199cbc329ed705322005,928-29-2885,Thomas,Taylor,-20752,M,North Carolina,529,citizen,alive,NONE,0,0,0,1
+a26fcb48421f1e0e78ca5bcc87b45f1d,929-30-2988,Jessica,Johnson,32695,M,North Carolina,529,citizen,alive,NONE,0,1,0,1
+1369260be8f795d7f3bd071e18d37a93,930-31-3091,David,Lopez,1825,M,California,152,citizen,alive,NONE,0,0,0,1
+998da7a8156475856abd68e7d7704162,931-32-3194,Linda,Johnson,7701,F,Illinois,269,citizen,alive,NONE,0,0,0,1
+72fec156bd10f57f1db8e0c54f794744,932-33-3297,Thomas,Robinson,17388,F,North Carolina,529,other,alive,NONE,0,0,0,1
+f317e2ebed98afd17de33460cd2f0d0b,933-34-3400,Jennifer,Martinez,-3195,F,California,152,citizen,alive,NONE,0,0,0,1
+050414b25d2c236e58c7d52899d05846,934-35-3503,Robert,Johnson,29231,M,Illinois,269,citizen,alive,NONE,0,0,0,1
+af175386a116c62727bc7c9c160e086c,935-36-3606,Robert,Scott,2254,M,North Carolina,529,citizen,alive,NONE,0,0,0,1
+d6019b341ef59ec503e1f3a3d2e538c2,936-37-3709,Mary,Jackson,13409,M,Texas,659,citizen,alive,NONE,0,0,0,1
+c8428a01d154e3b33d9561cd00d059c6,937-38-3812,Richard,Perez,17193,F,Illinois,269,citizen,alive,NONE,0,0,0,1
+3ce412cd524bc9a4059c66907b9caec0,938-39-3915,Richard,Anderson,-5409,F,Florida,217,citizen,alive,NONE,0,0,0,1
+14dd16bae8f2679aa85fc0632537f140,939-40-4018,Jessica,Johnson,20404,M,Alabama,100,citizen,alive,NONE,0,0,0,1
+8e865e6ef7eee5523a4b8d9f6aebd3d7,940-41-4121,Joseph,Thompson,22150,M,Indiana,282,citizen,alive,NONE,0,0,0,1
+1d8a5ff45290f90c303c169fe7d363ef,941-42-4224,Robert,Smith,4491,F,Texas,659,other,alive,NONE,0,0,0,1
+1ebbecd26755cfe5a96787de817ae869,942-43-4327,David,Martin,-11557,M,Georgia,230,citizen,alive,NONE,0,0,0,1
+7980c1886059bfbc6bb866f8db38a120,943-44-4430,William,Thomas,31924,M,New York,516,citizen,alive,NONE,1,0,1,1
+0c5a449012096fdba250bc5a1b776fe4,944-45-4533,Elizabeth,Ramirez,-30199,F,Virginia,698,citizen,alive,NONE,0,1,0,1
+ed81aae1b056715719ec164bdda2c6e8,945-46-4636,Barbara,Johnson,-17753,F,Iowa,295,citizen,alive,NONE,0,0,0,1
+810dab109c95ba4ce66a042f49196424,946-47-4739,Thomas,Johnson,13767,M,New York,516,citizen,alive,NONE,0,0,0,1
+92c1667dff71322fd8f86711ce63b075,947-48-4842,James,Rodriguez,4591,F,Minnesota,399,citizen,alive,NONE,0,0,0,1
+85f81e64af60d9ba691a3fa458845e92,948-49-4945,Mary,Johnson,2901,F,Tennessee,646,citizen,alive,NONE,0,0,0,1
+cdcfdd46f31c24b43a17c01c69bda1fb,949-50-5048,James,Hall,-7672,M,New Jersey,490,citizen,alive,NONE,0,0,0,1
+611cc475f434387841ea9d2595b73d13,950-51-5151,Patricia,Allen,-7096,M,South Carolina,620,citizen,alive,NONE,0,0,0,1
+61a28c42adc8fe814d514fa4eb6b9990,951-52-5254,Michael,Moore,2028,F,California,152,citizen,alive,NONE,0,0,0,1
+da8f0fadf653aa45b95a84a56733f63f,952-53-5357,Linda,Hill,26308,M,Missouri,425,citizen,alive,NONE,0,0,0,1
+0c7a74f70a68d63707383b7f1fc87685,953-54-5460,Karen,Martinez,-27654,F,Pennsylvania,594,citizen,alive,NONE,0,0,0,1
+608bee0b73ca7ce62485f507b91cb6ab,954-55-5563,James,Moore,-27264,F,California,152,citizen,alive,NONE,0,0,0,1
+d1327b4b5ae37415d3ca614573c43daf,955-56-5666,Thomas,Jones,26787,F,North Dakota,542,citizen,alive,NONE,1,0,0,1
+1da383bd61f67f8a8e0a3c59ee27dca0,956-57-5769,Barbara,Davis,-30758,F,Ohio,555,citizen,alive,NONE,0,1,0,1
+ee6c24957eec658d3234e57309ac5392,957-58-5872,Michael,Mitchell,-23279,M,North Carolina,529,citizen,alive,NONE,0,0,0,1
+06e8e8513b2b0c7ae4514efdc4a38c9f,958-59-5975,John,Smith,-13692,F,Utah,672,citizen,alive,NONE,0,0,0,1
+510a49b52c4503b23cda6bc36f2e68b3,959-60-6078,David,Martinez,-1923,F,Tennessee,646,citizen,alive,NONE,0,0,0,1
+c49ec2b8beaa3cbe6d7fbbb8795060ee,960-61-6181,David,Williams,-9322,M,Georgia,230,citizen,alive,NONE,0,0,0,1
+156cfc0251f3db6cc4e5b16857ac60a8,961-62-6284,James,Johnson,-6135,F,Texas,659,citizen,alive,NONE,0,0,0,1
+b6fbdf8c480ede1a01de60e3b89d3dc5,962-63-6387,Thomas,Lee,32564,F,Ohio,555,citizen,alive,NONE,0,0,0,1
+c2d1c8ff21e5155f9772925579a2a03c,963-64-6490,Mary,Johnson,-27291,F,Ohio,555,citizen,alive,NONE,0,1,0,1
+a274a51756439141449d1c0776a326ec,964-65-6593,Robert,Jackson,-14139,F,Oregon,581,citizen,alive,NONE,0,0,0,1
+0f5e048506c3b3f6bdfb3efc285685e5,965-66-6696,Elizabeth,Johnson,10882,F,New York,516,LPR,alive,NONE,0,0,0,1
+064cb9f3827cc9ed06ad34ffabab726e,966-67-6799,Susan,Anderson,25744,F,Pennsylvania,594,citizen,alive,NONE,0,0,0,1
+8c863cf5f9d667e41f5208a6615192c8,967-68-6902,Michael,Hernandez,-2516,F,Georgia,230,citizen,alive,NONE,0,0,0,1
+6c2260f53030d95916bdee24ae3efa1a,968-69-7005,James,Jones,14889,M,New York,516,citizen,alive,NONE,0,1,0,1
+a85fa8b79361c6c67f04852cdf980faf,969-70-7108,Barbara,Jones,31753,M,Pennsylvania,594,citizen,alive,NONE,0,0,0,1
+e3d164d837aa8ddefa17a601897655a9,970-71-7211,Charles,Jones,-7357,F,Pennsylvania,594,citizen,alive,NONE,0,0,0,1
+991569b729539aea2eb07e58d7da23cc,971-72-7314,Sarah,Smith,23807,M,Washington,711,citizen,alive,NONE,0,0,0,1
+4ce51682dc74f40080975170c419b741,972-73-7417,Sarah,Brown,-10572,M,District of Columbia,204,citizen,alive,NONE,0,0,0,1
+b2875df4d0989d1708a73de886977388,973-74-7520,David,Garcia,19610,F,Louisiana,334,citizen,alive,NONE,1,0,0,1
+02ec02516cd2d0bf952b2991e7e326c1,974-75-7623,Robert,Taylor,-31164,F,Utah,672,citizen,alive,NONE,0,0,0,1
+2628d81404a4f1437b8f34eb8ce04444,975-76-7726,Joseph,Scott,8241,F,Iowa,295,citizen,alive,NONE,0,0,0,1
+74c5bfe84b4c3f859fbd10a49b6d0fae,976-77-7829,William,Jackson,-18069,F,Maryland,360,citizen,alive,NONE,0,0,0,1
+acfc87bfb86db0577f265c59903dc4fa,977-78-7932,David,Rodriguez,-30756,F,Nevada,464,citizen,alive,NONE,0,0,0,1
+762d807c6a6217a5a3f34e18b7bf2718,978-79-8035,Michael,Perez,12715,F,Connecticut,178,citizen,alive,NONE,0,0,0,1
+6e70df48f0268c078e9414c77203e454,979-80-8138,Robert,Campbell,23003,F,Arizona,126,citizen,alive,NONE,0,0,0,1
+4831787fe35f4d2d36e4d44676c572c3,980-81-8241,Thomas,Hernandez,17691,M,Arizona,126,citizen,alive,NONE,0,0,0,1
+fa5341b32fce9e96e6f0586146a556b9,981-82-8344,Susan,Ramirez,-27943,M,New Jersey,490,citizen,alive,NONE,0,0,0,1
+2613b3f908785f4533963c31f5a014c6,982-83-8447,James,Thomas,19726,F,Virginia,698,citizen,alive,NONE,0,0,0,1
+b695d47be46e23516d385fe7d673ad92,983-84-8550,William,Sanchez,9329,F,North Carolina,529,citizen,alive,NONE,0,0,0,1
+4b2535a8fa91452377f67321e8f47752,984-85-8653,William,Lopez,24384,F,Nebraska,451,citizen,alive,NONE,0,1,0,1
+6c3c0c379e920785c922df5f4ecacc30,985-86-8756,John,Jones,2444,M,Michigan,386,citizen,alive,NONE,0,0,0,1
+2f2680bcb6dfb45ddcc04012cd9aebfb,986-87-8859,Liz,Martinez,7669,F,Nebraska,451,citizen,alive,NONE,0,1,0,1
+2702b6705c2afef740ec288a6f858466,987-88-8962,Bill,Hill,17182,M,Illinois,269,citizen,alive,NONE,0,1,0,1
+9ce2e1d9c6e63af66697d12f81995a12,988-89-9065,Jessica,Garcia,19236,F,Rhode Island,607,citizen,alive,NONE,0,0,0,1
+2bccb95c788ce262518543b9aa2da97e,989-90-9168,Michael,Miller,18249,M,Virginia,698,citizen,alive,NONE,0,0,0,1
+0cc5fbec9ce0dac0ae3babcc2996919e,990-91-9271,Sarah,Brown,24073,F,Tennessee,646,citizen,alive,NONE,1,0,0,1
+364188b7dfa479f2918d2804b9380554,991-92-9374,James,Williams,-10654,F,Arkansas,139,citizen,alive,NONE,0,0,0,1
+fddfa1e1b105597aab08450080cb47d3,992-93-9477,Elizabeth,Nguyen,-19621,F,Tennessee,646,citizen,alive,NONE,0,1,0,1
+48c89f9edc48dee462a402fa0fb74b5f,993-94-9580,Linda,Moore,13986,F,Virginia,698,citizen,alive,NONE,0,0,0,1
+366b29f485ac4cd6771be89dcec68984,994-95-9683,James,Lee,-7002,F,California,152,other,alive,NONE,1,0,0,1
+f5c7910c46f35c15a87e4ac3b1ff8d8f,995-96-9786,William,Williams,6488,F,South Dakota,633,citizen,alive,NONE,0,0,0,1
+8f7768b76a04ddaac2b6206d8a79056d,996-97-9889,William,Flores,-19673,M,Maryland,360,citizen,alive,NONE,0,0,0,1
+4257d2a4c5c6c2c87c87507c947be299,997-98-9992,Thomas,Clark,-14084,M,California,152,citizen,alive,NONE,0,0,0,1
+9b9aade979a86460e99d18653b0b881f,999-01-0096,Richard,Williams,-23610,M,Oregon,581,citizen,alive,NONE,0,0,0,1
+10b350f0432cfb409f8e3697df7ee9f7,900-02-0199,Charles,Davis,-764,F,Indiana,282,citizen,alive,NONE,0,0,0,1
+2ba6d0c45f3028a0e2db62b44c8a4904,901-03-0302,Sarah,Rodriguez,27783,F,Hawaii,243,citizen,alive,NONE,0,0,0,1
+e88aadeee7f3a0c0596fb37ee53baf11,902-04-0405,Jessica,Robinson,-7082,F,Colorado,165,citizen,alive,NONE,0,1,0,1
+68d9f7b060fd432989ad235da8b59212,903-05-0508,David,Williams,27500,F,Oregon,581,citizen,alive,NONE,0,0,0,1
+15036a732c6d7f4b71487abf5539895b,904-06-0611,Richard,Martin,22644,M,Tennessee,646,citizen,alive,NONE,0,1,0,1
+a7827b0afb22cc41e759019e767d8357,905-07-0714,Patricia,Garcia,3805,F,Florida,217,citizen,alive,NONE,0,1,0,1
+c73720453301d04351c384bf9976b79a,906-08-0817,Thomas,Hill,28079,M,Utah,672,citizen,alive,NONE,0,0,0,1
+87e66ed5175c5a15a75ab1dd201ca065,907-09-0920,Patricia,Davis,6993,F,New Mexico,503,citizen,alive,NONE,0,0,0,1
+db8a904a1001262b6cdc6ef36f7b32fa,908-10-1023,Richard,Lee,29409,M,California,152,citizen,alive,NONE,1,0,0,1
+8bdd29c156a2d4d81f395e489a927ef6,909-11-1126,Thomas,Hall,20218,F,Georgia,230,citizen,alive,NONE,0,1,0,1
+6e07c5f1140c64c5e9ac2aa3ab06f30f,910-12-1229,Jim,Clark,-28142,M,Washington,711,citizen,alive,NONE,0,0,0,1
+b13279648043fbf110788ce251a118c1,911-13-1332,Karen,White,26812,F,Oklahoma,568,citizen,alive,NONE,0,0,0,1
+c0a0d156100c3e601fe95324fd2b5102,913-15-1538,Richard,Jackson,-6197,M,Texas,659,citizen,alive,NONE,0,0,0,1
+ceb336f3b000f6662c4615488e5d784a,914-16-1641,David,Robinson,-15419,F,South Carolina,620,citizen,alive,NONE,0,0,0,1
+83077beb7aec5100ce8a912394179f59,915-17-1744,Jennifer,Jackson,-1669,M,Arkansas,139,citizen,alive,NONE,0,0,0,1
+ad5af0dc9e864531a9637d47f1515251,916-18-1847,Jennifer,Davis,486,F,California,152,citizen,alive,NONE,0,0,0,1
+4c6da8414d386ea0fab0bcbac5081cae,917-19-1950,Robert,Lee,11624,M,Pennsylvania,594,citizen,alive,NONE,0,0,0,1
+85d963a63019bf0147148504041b5fe2,918-20-2053,Michael,Brown,-29676,F,North Carolina,529,citizen,alive,NONE,0,1,0,1
+299a4768bd370cbc264bd9be6f023387,919-21-2156,David,Johnson,-19699,F,Arizona,126,other,alive,NONE,0,0,0,1
+2c2ea3169e1341e701f39076bdf5a351,920-22-2259,Susan,Harris,-21062,F,California,152,citizen,alive,NONE,0,0,0,1
+99755ffd42115e1b4d7167a2361d216f,921-23-2362,David,Campbell,15761,F,New Mexico,503,citizen,alive,NONE,0,1,0,1
+b7cbe2c18b950000ff0059217777854c,922-24-2465,Jessica,King,16423,F,California,152,citizen,alive,NONE,0,0,0,1
+f7b8c869f36014be9f522fb2b8234528,923-25-2568,James,Garcia,21284,F,Washington,711,citizen,alive,NONE,0,0,0,1
+9669fde3b49c743e4b66895dcf98d78b,924-26-2671,Richard,Davis,-24560,F,Wisconsin,737,citizen,alive,NONE,0,0,0,1
+03378b2201d9624a25f0ee3887cfbdfa,925-27-2774,Jennifer,Johnson,-768,F,New York,516,citizen,alive,NONE,0,0,0,1
+ba5d6c2be48bffd052e2234da896ae03,926-28-2877,Michael,Baker,-20947,F,New York,516,citizen,alive,NONE,0,0,0,1
+b667bc5e1c8a35238bd35fdde908ff0b,927-29-2980,Michael,Davis,-382,M,Washington,711,citizen,alive,NONE,0,0,0,1
+cf352a4f4c9aa4850250d4a9a8b4f62a,928-30-3083,David,Perez,-3602,F,Nebraska,451,citizen,alive,NONE,0,0,0,1
+9b0724e83c843291cf1400eaf59d1363,930-32-3289,Michael,Davis,-31551,M,Oregon,581,citizen,alive,NONE,0,0,0,1
+08f2842c98dfc88e6841ec783868fce8,931-33-3392,Elizabeth,Hernandez,16688,F,Massachusetts,373,citizen,alive,NONE,0,0,0,1
+8fcee51a76fa5fce27709607091fd37f,932-34-3495,Mary,Hall,6628,F,Utah,672,LPR,alive,NONE,1,0,0,1
+bcd392eb0806feee0583b78f8eed782e,933-35-3598,Linda,Wilson,-12426,M,Florida,217,citizen,alive,NONE,0,0,0,1
+b91cdf1be576c5826fba10ad1bd3b811,934-36-3701,Jennifer,Adams,-3104,F,Oklahoma,568,citizen,alive,NONE,0,0,0,1
+1978654a83e730752ce46c270623614e,935-37-3804,Richard,Lee,19237,F,Florida,217,citizen,alive,NONE,0,0,0,1
+21f561e1802ceb9ca116e9e4e84fda67,936-38-3907,James,Torres,29923,M,California,152,citizen,alive,NONE,0,0,0,1
+50f29568dfd92664f404e93428e2059f,937-39-4010,Elizabeth,Lopez,-7090,M,Michigan,386,citizen,alive,NONE,0,0,0,1
+2a988c87fb7736588894bf8e79a85686,938-40-4113,William,Hall,-20744,F,California,152,citizen,alive,NONE,0,0,0,1
+9375abbce01fa96d3191f8c014b151d6,940-42-4319,Thomas,Rivera,16134,M,New Mexico,503,citizen,alive,NONE,0,1,0,1
+404fbb0fffb602a973cd68f15cc3486b,941-43-4422,Elizabeth,Johnson,-12818,M,New Hampshire,477,citizen,alive,NONE,0,1,0,1
+1650673cb616c8a3ce798a0dceaa46ba,942-44-4525,John,Smith,6786,M,Florida,217,citizen,alive,NONE,0,0,0,1
+076c068babb500db6702bf8f1625944b,943-45-4628,Michael,Williams,-19891,F,New York,516,citizen,alive,NONE,0,0,0,1
+525e45a18ac5dc0e23319caa1c0bf45d,944-46-4731,Thomas,Taylor,-29998,M,New Jersey,490,citizen,alive,NONE,0,0,0,1
+26f2af3d2e09a718f0a43b0ad1343375,945-47-4834,Linda,Jones,20416,M,Texas,659,citizen,alive,NONE,0,0,0,1
+07192af253ea6ebef57c9e7ed1ffc07b,946-48-4937,James,Adams,-11821,F,Arkansas,139,citizen,alive,NONE,0,0,0,1
+56688356c73a5d49d03a4944085c69fe,948-50-5143,Liz,Thompson,32622,M,Ohio,555,citizen,alive,NONE,0,0,0,1
+882e4850401f3c8bbdd29f2f7120ac1f,949-51-5246,Bill,Rivera,-8054,M,Massachusetts,373,citizen,alive,NONE,0,1,0,1
+f82c90640bfd05ab844a5ec33b8d5f9a,950-52-5349,James,Thomas,31838,F,Mississippi,412,citizen,alive,NONE,0,0,0,1
+1b4e74133d1a604af0f29678a89725af,951-53-5452,David,Clark,9308,M,Pennsylvania,594,citizen,alive,NONE,0,0,0,1
+589926c2d5774caa14614fd7172d199f,952-54-5555,Jessica,Thomas,-28077,F,California,152,other,alive,NONE,0,0,0,1
+35f46e7a4a44cd9a996e38766d6bd40d,953-55-5658,Sarah,Martin,22919,M,Ohio,555,citizen,alive,NONE,0,0,0,1
+8f5487b13f664ef23ae545c7d73e85d0,954-56-5761,Linda,Williams,-7868,M,New York,516,citizen,alive,NONE,0,0,0,1
+ac52998baee8b657ca2b198fe32e1cc9,955-57-5864,Patricia,Johnson,-5135,F,Florida,217,citizen,alive,NONE,0,0,0,1
+e7603845bce67545f8a554220dabd36d,956-58-5967,John,Lee,-16984,F,Maryland,360,other,alive,NONE,0,0,0,1
+6f0ad67a4c9d6244493be84690f63b81,957-59-6070,James,Smith,14681,F,New Jersey,490,citizen,alive,NONE,0,1,0,1
+6837b03de4988998e62021076bac4281,958-60-6173,Sarah,Smith,-15928,F,Missouri,425,citizen,alive,NONE,0,0,0,1
+ba7f25db4abfbaf6037c8317c7d9ab85,959-61-6276,Patricia,Ramirez,-5213,M,New Mexico,503,citizen,alive,NONE,0,0,0,1
+cfa3710760fd4d785385b4f3a002280c,960-62-6379,Patricia,Walker,22357,F,West Virginia,724,citizen,alive,NONE,0,1,0,1
+eea00c0a60de5a8c4cac12c1105a3efb,961-63-6482,Joseph,Perez,33396,M,Georgia,230,citizen,alive,NONE,0,0,0,1
+d3cc9a685ef40a51b6d3758fd3dbce4e,962-64-6585,Richard,White,-20098,M,Georgia,230,citizen,alive,NONE,0,0,0,1
+c78a896354176ed4153226dd72a1b72e,963-65-6688,David,Lopez,30313,M,North Carolina,529,citizen,alive,NONE,0,0,0,1
+1142f1ab6155a525f4bbad03959afb35,964-66-6791,Richard,Hernandez,-21934,M,Louisiana,334,citizen,alive,NONE,0,0,0,1
+3f1e121f7ce2746ff28305ecae471890,965-67-6894,Patricia,Walker,22642,M,Maryland,360,citizen,alive,NONE,0,0,0,1
+27ca16861153fc8f10722ce4bca0da7d,966-68-6997,Joseph,Miller,32025,M,Massachusetts,373,citizen,alive,NONE,1,0,0,1
+558a6a57130f4fe84a93cecad5a5c90c,968-70-7203,Patricia,Miller,15146,F,Utah,672,citizen,alive,NONE,0,0,0,1
+5a040062bd7c9fea9a6b7716e88d2423,969-71-7306,Jennifer,Moore,25141,M,Utah,672,citizen,alive,NONE,0,1,0,1
+441f3876ffbd2cec12a36878d66d1481,970-72-7409,Liz,Brown,-10850,M,Pennsylvania,594,citizen,alive,NONE,0,0,0,1
+2e0bd34b0a30e85017293ce60e9d99a4,971-73-7512,Jessica,Garcia,-1725,F,Florida,217,citizen,alive,NONE,0,0,0,1
+45b34a96556c0afc33b5e4223022c4e9,972-74-7615,Michael,Campbell,-28514,F,Wisconsin,737,citizen,alive,NONE,0,1,0,1
+7a74da2ab88210fc4ea1a77232099a8c,973-75-7718,Patricia,Allen,-24655,M,Illinois,269,citizen,alive,NONE,0,0,0,1
+6e91c293d26fc8b67b4a7e766b03175d,974-76-7821,Mary,Jackson,24576,M,South Carolina,620,citizen,alive,NONE,0,1,0,1
+238026699fe2612945b8215ef487a9f4,975-77-7924,Elizabeth,Smith,7300,F,Maryland,360,citizen,alive,NONE,0,0,0,1
+25bcfe1f1b868f0e93e36bcdba6ff1f7,976-78-8027,Charles,Jackson,-7563,F,Texas,659,citizen,alive,NONE,0,0,0,1
+5e484cfa3a87786b4604694e1d68c4ee,977-79-8130,Mary,Ramirez,-17266,F,Kentucky,321,citizen,alive,NONE,1,0,0,1
+9e2cbe8952bd3999606fdfbd7b30b486,979-81-8336,Joseph,Smith,17199,M,New York,516,citizen,alive,NONE,0,1,0,1
+e0b0d28bb4ad048b8bfc1ef4cb155505,980-82-8439,John,Johnson,-30478,F,California,152,citizen,alive,NONE,0,0,0,1
+1f9239d5034c1ed23787b9aaca8e4b42,981-83-8542,David,Flores,31726,M,Colorado,165,citizen,alive,NONE,0,0,0,1
+a11732b3cc931a337f3e6f83b674d4b5,982-84-8645,Richard,Jones,-14439,M,Texas,659,citizen,alive,NONE,0,0,0,1
+909c093dc652fb570ed09707b6e4cebf,983-85-8748,Michael,Nguyen,-22327,F,North Carolina,529,citizen,alive,NONE,0,0,0,1
+bfc26b82d3526665b85b3c2a9d10bb02,984-86-8851,Mary,Garcia,-19518,F,Florida,217,citizen,alive,NONE,0,0,0,1
+955c327dfb66c12c4f2e7bb27f1941a1,985-87-8954,James,Moore,-28606,M,Colorado,165,citizen,alive,NONE,1,0,0,1
+8e6524cf2efd80bd4795b88c68364670,986-88-9057,Jennifer,Robinson,-27271,F,California,152,citizen,alive,NONE,0,0,0,1
+50071a273f8bc3a9812569763151e672,987-89-9160,James,Williams,-23188,F,Georgia,230,citizen,alive,NONE,0,0,0,1
+0f5e95702ceb9251e082ea6609b01d23,988-90-9263,John,Martinez,-5914,M,Alabama,100,citizen,alive,NONE,0,0,0,1
+4ccba4190aa073daba2d2227ecafe8a8,989-91-9366,John,Robinson,-26294,M,North Carolina,529,citizen,alive,NONE,0,0,0,1
+f55c8f5cb28a44f952e2a156e39ad6f9,990-92-9469,Sarah,Taylor,-27365,F,California,152,citizen,alive,NONE,0,0,0,1
+6b300087ac890b1def1c5c84e0c82cca,991-93-9572,Linda,Flores,27974,M,South Carolina,620,citizen,alive,NONE,0,0,0,1
+37c2006ddaa90940f917f7858627ba2d,992-94-9675,Joseph,Nguyen,31474,M,Tennessee,646,citizen,alive,NONE,0,0,0,1
+275584c0d641e6f8c39db0e81a5f95f9,993-95-9778,Jennifer,Rodriguez,-13414,F,New Jersey,490,citizen,alive,NONE,1,0,0,1
+8ddbfcd69b6bb0c1db7c62b1e4995a15,994-96-9881,Mary,Martinez,18651,F,California,152,citizen,alive,NONE,0,0,0,1
+e833e7e7b4a404fe45f4ec557f0f5e17,995-97-9984,Susan,Williams,22703,F,Texas,659,citizen,alive,NONE,0,1,0,1
+90b323e0f79b0cff456931f5db170f7b,996-99-0088,Charles,Martinez,2331,M,Missouri,425,citizen,alive,NONE,0,1,0,1
+a8adc48e94e6403e38e3febb11bc35cd,998-01-0191,John,Jackson,10424,F,Alabama,100,citizen,alive,NONE,0,0,0,1
+b44eab753b9f6b77023104cbf1a91b83,999-02-0294,John,Thompson,14587,M,Texas,659,citizen,alive,NONE,1,0,0,1
+69fb9fff564472d81e339814053f70bb,900-03-0397,Sarah,Perez,-16594,M,Georgia,230,citizen,alive,NONE,0,0,0,1
+caca3a41624ca2c06053509e11601d27,901-04-0500,Elizabeth,Thomas,11499,F,Ohio,555,citizen,alive,NONE,0,0,0,1
+0e5a1dc5149e303245ba926810b6361d,902-05-0603,John,Thompson,-27253,F,New Jersey,490,other,alive,NONE,0,0,0,1
+3c9474d26da616d55dccef205ffdb21d,903-06-0706,James,Flores,15145,F,Wisconsin,737,citizen,alive,NONE,0,0,0,1
+4cd3dedae6ad46a2b68835b5353920cd,904-07-0809,Michael,Smith,-276,F,Minnesota,399,citizen,alive,NONE,0,0,0,1

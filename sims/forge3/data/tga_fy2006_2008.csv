@@ -1,0 +1,1516 @@
+record_date,account_type,open_millions,close_millions
+2005-10-03,Federal Reserve Account,4381,5448
+2005-10-03,Tax and Loan Note Accounts (Table V),31300,9295
+2005-10-04,Federal Reserve Account,5448,4976
+2005-10-04,Tax and Loan Note Accounts (Table V),9295,4555
+2005-10-05,Federal Reserve Account,4976,4786
+2005-10-05,Tax and Loan Note Accounts (Table V),4555,6836
+2005-10-06,Federal Reserve Account,4786,5338
+2005-10-06,Tax and Loan Note Accounts (Table V),6836,13779
+2005-10-07,Federal Reserve Account,5338,4708
+2005-10-07,Tax and Loan Note Accounts (Table V),13779,10480
+2005-10-11,Federal Reserve Account,4708,4071
+2005-10-11,Tax and Loan Note Accounts (Table V),10480,11328
+2005-10-12,Federal Reserve Account,4071,5265
+2005-10-12,Tax and Loan Note Accounts (Table V),11328,2511
+2005-10-13,Federal Reserve Account,5265,4766
+2005-10-13,Tax and Loan Note Accounts (Table V),2511,5200
+2005-10-14,Federal Reserve Account,4766,4558
+2005-10-14,Tax and Loan Note Accounts (Table V),5200,4627
+2005-10-17,Federal Reserve Account,4558,4282
+2005-10-17,Tax and Loan Note Accounts (Table V),4627,25052
+2005-10-18,Federal Reserve Account,4282,4697
+2005-10-18,Tax and Loan Note Accounts (Table V),25052,22447
+2005-10-19,Federal Reserve Account,4697,4469
+2005-10-19,Tax and Loan Note Accounts (Table V),22447,22383
+2005-10-20,Federal Reserve Account,4469,5301
+2005-10-20,Tax and Loan Note Accounts (Table V),22383,25599
+2005-10-21,Federal Reserve Account,5301,5324
+2005-10-21,Tax and Loan Note Accounts (Table V),25599,24040
+2005-10-24,Federal Reserve Account,5324,4550
+2005-10-24,Tax and Loan Note Accounts (Table V),24040,26014
+2005-10-25,Federal Reserve Account,4550,5489
+2005-10-25,Tax and Loan Note Accounts (Table V),26014,21804
+2005-10-26,Federal Reserve Account,5489,4727
+2005-10-26,Tax and Loan Note Accounts (Table V),21804,19891
+2005-10-27,Federal Reserve Account,4727,5484
+2005-10-27,Tax and Loan Note Accounts (Table V),19891,28639
+2005-10-28,Federal Reserve Account,5484,4742
+2005-10-28,Tax and Loan Note Accounts (Table V),28639,36665
+2005-10-31,Federal Reserve Account,4742,5712
+2005-10-31,Tax and Loan Note Accounts (Table V),36665,34999
+2005-11-01,Federal Reserve Account,5712,4950
+2005-11-01,Tax and Loan Note Accounts (Table V),34999,19167
+2005-11-02,Federal Reserve Account,4950,4499
+2005-11-02,Tax and Loan Note Accounts (Table V),19167,22956
+2005-11-03,Federal Reserve Account,4499,3575
+2005-11-03,Tax and Loan Note Accounts (Table V),22956,11122
+2005-11-04,Federal Reserve Account,3575,5030
+2005-11-04,Tax and Loan Note Accounts (Table V),11122,7414
+2005-11-07,Federal Reserve Account,5030,4967
+2005-11-07,Tax and Loan Note Accounts (Table V),7414,7421
+2005-11-08,Federal Reserve Account,4967,5994
+2005-11-08,Tax and Loan Note Accounts (Table V),7421,2347
+2005-11-09,Federal Reserve Account,5994,5388
+2005-11-09,Tax and Loan Note Accounts (Table V),2347,3881
+2005-11-10,Federal Reserve Account,5388,4618
+2005-11-10,Tax and Loan Note Accounts (Table V),3881,13375
+2005-11-14,Federal Reserve Account,4618,5090
+2005-11-14,Tax and Loan Note Accounts (Table V),13375,18973
+2005-11-15,Federal Reserve Account,5090,3675
+2005-11-15,Tax and Loan Note Accounts (Table V),18973,810
+2005-11-16,Federal Reserve Account,3675,4416
+2005-11-16,Tax and Loan Note Accounts (Table V),810,2815
+2005-11-17,Federal Reserve Account,4416,5051
+2005-11-17,Tax and Loan Note Accounts (Table V),2815,12926
+2005-11-18,Federal Reserve Account,5051,5469
+2005-11-18,Tax and Loan Note Accounts (Table V),12926,11029
+2005-11-21,Federal Reserve Account,5469,5049
+2005-11-21,Tax and Loan Note Accounts (Table V),11029,12887
+2005-11-22,Tax and Loan Note Accounts (Table V),12887,7477
+2005-11-22,Federal Reserve Account,5049,5082
+2005-11-23,Federal Reserve Account,5082,4162
+2005-11-23,Tax and Loan Note Accounts (Table V),7477,544
+2005-11-25,Federal Reserve Account,4162,5685
+2005-11-25,Tax and Loan Note Accounts (Table V),544,6406
+2005-11-28,Federal Reserve Account,5685,5518
+2005-11-28,Tax and Loan Note Accounts (Table V),6406,8714
+2005-11-29,Federal Reserve Account,5518,4265
+2005-11-29,Tax and Loan Note Accounts (Table V),8714,6254
+2005-11-30,Federal Reserve Account,4265,4634
+2005-11-30,Tax and Loan Note Accounts (Table V),6254,1355
+2005-12-01,Federal Reserve Account,4634,4852
+2005-12-01,Tax and Loan Note Accounts (Table V),1355,11221
+2005-12-02,Federal Reserve Account,4852,5036
+2005-12-02,Tax and Loan Note Accounts (Table V),11221,6809
+2005-12-05,Federal Reserve Account,5036,4914
+2005-12-05,Tax and Loan Note Accounts (Table V),6809,5523
+2005-12-06,Federal Reserve Account,4914,4573
+2005-12-06,Tax and Loan Note Accounts (Table V),5523,709
+2005-12-07,Federal Reserve Account,4573,5076
+2005-12-07,Tax and Loan Note Accounts (Table V),709,2705
+2005-12-08,Federal Reserve Account,5076,6385
+2005-12-08,Tax and Loan Note Accounts (Table V),2705,3981
+2005-12-09,Federal Reserve Account,6385,5468
+2005-12-09,Tax and Loan Note Accounts (Table V),3981,4647
+2005-12-12,Federal Reserve Account,5468,5684
+2005-12-12,Tax and Loan Note Accounts (Table V),4647,9665
+2005-12-13,Federal Reserve Account,5684,4308
+2005-12-13,Tax and Loan Note Accounts (Table V),9665,4179
+2005-12-14,Tax and Loan Note Accounts (Table V),4179,7546
+2005-12-14,Federal Reserve Account,4308,4990
+2005-12-15,Federal Reserve Account,4990,5840
+2005-12-15,Tax and Loan Note Accounts (Table V),7546,29842
+2005-12-16,Federal Reserve Account,5840,5430
+2005-12-16,Tax and Loan Note Accounts (Table V),29842,38371
+2005-12-19,Federal Reserve Account,5430,4482
+2005-12-19,Tax and Loan Note Accounts (Table V),38371,43591
+2005-12-20,Federal Reserve Account,4482,5915
+2005-12-20,Tax and Loan Note Accounts (Table V),43591,40412
+2005-12-21,Federal Reserve Account,5915,5290
+2005-12-21,Tax and Loan Note Accounts (Table V),40412,41587
+2005-12-22,Federal Reserve Account,5290,4515
+2005-12-22,Tax and Loan Note Accounts (Table V),41587,30863
+2005-12-23,Federal Reserve Account,4515,4892
+2005-12-23,Tax and Loan Note Accounts (Table V),30863,38521
+2005-12-27,Federal Reserve Account,4892,5643
+2005-12-27,Tax and Loan Note Accounts (Table V),38521,43322
+2005-12-28,Federal Reserve Account,5643,4243
+2005-12-28,Tax and Loan Note Accounts (Table V),43322,38456
+2005-12-29,Federal Reserve Account,4243,5951
+2005-12-29,Tax and Loan Note Accounts (Table V),38456,32577
+2005-12-30,Federal Reserve Account,5951,4573
+2005-12-30,Tax and Loan Note Accounts (Table V),32577,32053
+2006-01-03,Federal Reserve Account,4573,4973
+2006-01-03,Tax and Loan Note Accounts (Table V),32053,13318
+2006-01-04,Federal Reserve Account,4973,3922
+2006-01-04,Tax and Loan Note Accounts (Table V),13318,14472
+2006-01-05,Federal Reserve Account,3922,4828
+2006-01-05,Tax and Loan Note Accounts (Table V),14472,8125
+2006-01-06,Federal Reserve Account,4828,4731
+2006-01-06,Tax and Loan Note Accounts (Table V),8125,9445
+2006-01-09,Federal Reserve Account,4731,5184
+2006-01-09,Tax and Loan Note Accounts (Table V),9445,13091
+2006-01-10,Federal Reserve Account,5184,4895
+2006-01-10,Tax and Loan Note Accounts (Table V),13091,12010
+2006-01-11,Federal Reserve Account,4895,4465
+2006-01-11,Tax and Loan Note Accounts (Table V),12010,10133
+2006-01-12,Federal Reserve Account,4465,4971
+2006-01-12,Tax and Loan Note Accounts (Table V),10133,1282
+2006-01-13,Federal Reserve Account,4971,4890
+2006-01-13,Tax and Loan Note Accounts (Table V),1282,2131
+2006-01-17,Tax and Loan Note Accounts (Table V),2131,28504
+2006-01-17,Federal Reserve Account,4890,3715
+2006-01-18,Federal Reserve Account,3715,5429
+2006-01-18,Tax and Loan Note Accounts (Table V),28504,32697
+2006-01-19,Federal Reserve Account,5429,5311
+2006-01-19,Tax and Loan Note Accounts (Table V),32697,35896
+2006-01-20,Federal Reserve Account,5311,5160
+2006-01-20,Tax and Loan Note Accounts (Table V),35896,38978
+2006-01-23,Federal Reserve Account,5160,5254
+2006-01-23,Tax and Loan Note Accounts (Table V),38978,48327
+2006-01-24,Federal Reserve Account,5254,5888
+2006-01-24,Tax and Loan Note Accounts (Table V),48327,54240
+2006-01-25,Federal Reserve Account,5888,5266
+2006-01-25,Tax and Loan Note Accounts (Table V),54240,55073
+2006-01-26,Federal Reserve Account,5266,5394
+2006-01-26,Tax and Loan Note Accounts (Table V),55073,56861
+2006-01-27,Federal Reserve Account,5394,4937
+2006-01-27,Tax and Loan Note Accounts (Table V),56861,52392
+2006-01-30,Federal Reserve Account,4937,4910
+2006-01-30,Tax and Loan Note Accounts (Table V),52392,57703
+2006-01-31,Federal Reserve Account,4910,5606
+2006-01-31,Tax and Loan Note Accounts (Table V),57703,63247
+2006-02-01,Federal Reserve Account,5606,5095
+2006-02-01,Tax and Loan Note Accounts (Table V),63247,50237
+2006-02-02,Federal Reserve Account,5095,5546
+2006-02-02,Tax and Loan Note Accounts (Table V),50237,60185
+2006-02-03,Federal Reserve Account,5546,6172
+2006-02-03,Tax and Loan Note Accounts (Table V),60185,30575
+2006-02-06,Federal Reserve Account,6172,4380
+2006-02-06,Tax and Loan Note Accounts (Table V),30575,34246
+2006-02-07,Federal Reserve Account,4380,5103
+2006-02-07,Tax and Loan Note Accounts (Table V),34246,28195
+2006-02-08,Federal Reserve Account,5103,3973
+2006-02-08,Tax and Loan Note Accounts (Table V),28195,26175
+2006-02-09,Federal Reserve Account,3973,5518
+2006-02-09,Tax and Loan Note Accounts (Table V),26175,29459
+2006-02-10,Federal Reserve Account,5518,5213
+2006-02-10,Tax and Loan Note Accounts (Table V),29459,6739
+2006-02-13,Federal Reserve Account,5213,4959
+2006-02-13,Tax and Loan Note Accounts (Table V),6739,10606
+2006-02-14,Federal Reserve Account,4959,5323
+2006-02-14,Tax and Loan Note Accounts (Table V),10606,8398
+2006-02-15,Federal Reserve Account,5323,5125
+2006-02-15,Tax and Loan Note Accounts (Table V),8398,12459
+2006-02-16,Federal Reserve Account,5125,5056
+2006-02-16,Tax and Loan Note Accounts (Table V),12459,27839
+2006-02-17,Federal Reserve Account,5056,5031
+2006-02-17,Tax and Loan Note Accounts (Table V),27839,6675
+2006-02-21,Federal Reserve Account,5031,5519
+2006-02-21,Tax and Loan Note Accounts (Table V),6675,11818
+2006-02-22,Federal Reserve Account,5519,4334
+2006-02-22,Tax and Loan Note Accounts (Table V),11818,4893
+2006-02-23,Federal Reserve Account,4334,4893
+2006-02-23,Tax and Loan Note Accounts (Table V),4893,16129
+2006-02-24,Federal Reserve Account,4893,5115
+2006-02-24,Tax and Loan Note Accounts (Table V),16129,265
+2006-02-27,Federal Reserve Account,5115,4870
+2006-02-27,Tax and Loan Note Accounts (Table V),265,5519
+2006-02-28,Federal Reserve Account,4870,5024
+2006-02-28,Tax and Loan Note Accounts (Table V),5519,13082
+2006-03-01,Federal Reserve Account,5024,5427
+2006-03-01,Tax and Loan Note Accounts (Table V),13082,97
+2006-03-02,Federal Reserve Account,5427,4707
+2006-03-02,Tax and Loan Note Accounts (Table V),97,7313
+2006-03-03,Federal Reserve Account,4707,5194
+2006-03-03,Tax and Loan Note Accounts (Table V),7313,2496
+2006-03-06,Federal Reserve Account,5194,4876
+2006-03-06,Tax and Loan Note Accounts (Table V),2496,6256
+2006-03-07,Federal Reserve Account,4876,5181
+2006-03-07,Tax and Loan Note Accounts (Table V),6256,1533
+2006-03-08,Federal Reserve Account,5181,4851
+2006-03-08,Tax and Loan Note Accounts (Table V),1533,5852
+2006-03-09,Federal Reserve Account,4851,4889
+2006-03-09,Tax and Loan Note Accounts (Table V),5852,12185
+2006-03-10,Federal Reserve Account,4889,5000
+2006-03-10,Tax and Loan Note Accounts (Table V),12185,1997
+2006-03-13,Federal Reserve Account,5000,4247
+2006-03-13,Tax and Loan Note Accounts (Table V),1997,9236
+2006-03-14,Federal Reserve Account,4247,4372
+2006-03-14,Tax and Loan Note Accounts (Table V),9236,6143
+2006-03-15,Federal Reserve Account,4372,2844
+2006-03-15,Tax and Loan Note Accounts (Table V),6143,12598
+2006-03-16,Federal Reserve Account,2844,5082
+2006-03-16,Tax and Loan Note Accounts (Table V),12598,26753
+2006-03-17,Federal Reserve Account,5082,5080
+2006-03-17,Tax and Loan Note Accounts (Table V),26753,18904
+2006-03-20,Federal Reserve Account,5080,5908
+2006-03-20,Tax and Loan Note Accounts (Table V),18904,22276
+2006-03-21,Federal Reserve Account,5908,5346
+2006-03-21,Tax and Loan Note Accounts (Table V),22276,19753
+2006-03-22,Federal Reserve Account,5346,4414
+2006-03-22,Tax and Loan Note Accounts (Table V),19753,17792
+2006-03-23,Federal Reserve Account,4414,5401
+2006-03-23,Tax and Loan Note Accounts (Table V),17792,23550
+2006-03-24,Federal Reserve Account,5401,5773
+2006-03-24,Tax and Loan Note Accounts (Table V),23550,14882
+2006-03-27,Federal Reserve Account,5773,5341
+2006-03-27,Tax and Loan Note Accounts (Table V),14882,19918
+2006-03-28,Federal Reserve Account,5341,5118
+2006-03-28,Tax and Loan Note Accounts (Table V),19918,15236
+2006-03-29,Federal Reserve Account,5118,4619
+2006-03-29,Tax and Loan Note Accounts (Table V),15236,17308
+2006-03-30,Federal Reserve Account,4619,4786
+2006-03-30,Tax and Loan Note Accounts (Table V),17308,12780
+2006-03-31,Federal Reserve Account,4786,5455
+2006-03-31,Tax and Loan Note Accounts (Table V),12780,2739
+2006-04-03,Federal Reserve Account,5455,4941
+2006-04-03,Tax and Loan Note Accounts (Table V),2739,4575
+2006-04-04,Federal Reserve Account,4941,5844
+2006-04-04,Tax and Loan Note Accounts (Table V),4575,1226
+2006-04-05,Federal Reserve Account,5844,4663
+2006-04-05,Tax and Loan Note Accounts (Table V),1226,4124
+2006-04-06,Federal Reserve Account,4663,5122
+2006-04-06,Tax and Loan Note Accounts (Table V),4124,2370
+2006-04-07,Federal Reserve Account,5122,5432
+2006-04-07,Tax and Loan Note Accounts (Table V),2370,3547
+2006-04-10,Federal Reserve Account,5432,4943
+2006-04-10,Tax and Loan Note Accounts (Table V),3547,6999
+2006-04-11,Federal Reserve Account,4943,5185
+2006-04-11,Tax and Loan Note Accounts (Table V),6999,6363
+2006-04-12,Federal Reserve Account,5185,4334
+2006-04-12,Tax and Loan Note Accounts (Table V),6363,6175
+2006-04-13,Federal Reserve Account,4334,3646
+2006-04-13,Tax and Loan Note Accounts (Table V),6175,5849
+2006-04-14,Federal Reserve Account,3646,4649
+2006-04-14,Tax and Loan Note Accounts (Table V),5849,9096
+2006-04-17,Federal Reserve Account,4649,6760
+2006-04-17,Tax and Loan Note Accounts (Table V),9096,6426
+2006-04-18,Federal Reserve Account,6760,5394
+2006-04-18,Tax and Loan Note Accounts (Table V),6426,24797
+2006-04-19,Federal Reserve Account,5394,5245
+2006-04-19,Tax and Loan Note Accounts (Table V),24797,33330
+2006-04-20,Federal Reserve Account,5245,4753
+2006-04-20,Tax and Loan Note Accounts (Table V),33330,13549
+2006-04-21,Tax and Loan Note Accounts (Table V),13549,16403
+2006-04-21,Federal Reserve Account,4753,4835
+2006-04-24,Federal Reserve Account,4835,5345
+2006-04-24,Tax and Loan Note Accounts (Table V),16403,31591
+2006-04-25,Federal Reserve Account,5345,4459
+2006-04-25,Tax and Loan Note Accounts (Table V),31591,64884
+2006-04-26,Federal Reserve Account,4459,5610
+2006-04-26,Tax and Loan Note Accounts (Table V),64884,72075
+2006-04-27,Federal Reserve Account,5610,4836
+2006-04-27,Tax and Loan Note Accounts (Table V),72075,56128
+2006-04-28,Federal Reserve Account,4836,4784
+2006-04-28,Tax and Loan Note Accounts (Table V),56128,74215
+2006-05-01,Federal Reserve Account,4784,6738
+2006-05-01,Tax and Loan Note Accounts (Table V),74215,77223
+2006-05-02,Federal Reserve Account,6738,6421
+2006-05-02,Tax and Loan Note Accounts (Table V),77223,93784
+2006-05-03,Federal Reserve Account,6421,5215
+2006-05-03,Tax and Loan Note Accounts (Table V),93784,83574
+2006-05-04,Federal Reserve Account,5215,5377
+2006-05-04,Tax and Loan Note Accounts (Table V),83574,74882
+2006-05-05,Federal Reserve Account,5377,5117
+2006-05-05,Tax and Loan Note Accounts (Table V),74882,74043
+2006-05-08,Federal Reserve Account,5117,4728
+2006-05-08,Tax and Loan Note Accounts (Table V),74043,78268
+2006-05-09,Federal Reserve Account,4728,5667
+2006-05-09,Tax and Loan Note Accounts (Table V),78268,71751
+2006-05-10,Federal Reserve Account,5667,4931
+2006-05-10,Tax and Loan Note Accounts (Table V),71751,68831
+2006-05-11,Federal Reserve Account,4931,4943
+2006-05-11,Tax and Loan Note Accounts (Table V),68831,59757
+2006-05-12,Federal Reserve Account,4943,5191
+2006-05-12,Tax and Loan Note Accounts (Table V),59757,59211
+2006-05-15,Federal Reserve Account,5191,5129
+2006-05-15,Tax and Loan Note Accounts (Table V),59211,19512
+2006-05-16,Federal Reserve Account,5129,5640
+2006-05-16,Tax and Loan Note Accounts (Table V),19512,22705
+2006-05-17,Federal Reserve Account,5640,5055
+2006-05-17,Tax and Loan Note Accounts (Table V),22705,19445
+2006-05-18,Federal Reserve Account,5055,5665
+2006-05-18,Tax and Loan Note Accounts (Table V),19445,18845
+2006-05-19,Federal Reserve Account,5665,5671
+2006-05-19,Tax and Loan Note Accounts (Table V),18845,17676
+2006-05-22,Federal Reserve Account,5671,5432
+2006-05-22,Tax and Loan Note Accounts (Table V),17676,21301
+2006-05-23,Federal Reserve Account,5432,5035
+2006-05-23,Tax and Loan Note Accounts (Table V),21301,17509
+2006-05-24,Federal Reserve Account,5035,5188
+2006-05-24,Tax and Loan Note Accounts (Table V),17509,13026
+2006-05-25,Federal Reserve Account,5188,5374
+2006-05-25,Tax and Loan Note Accounts (Table V),13026,9480
+2006-05-26,Federal Reserve Account,5374,5228
+2006-05-26,Tax and Loan Note Accounts (Table V),9480,10268
+2006-05-30,Federal Reserve Account,5228,5163
+2006-05-30,Tax and Loan Note Accounts (Table V),10268,13611
+2006-05-31,Federal Reserve Account,5163,2637
+2006-05-31,Tax and Loan Note Accounts (Table V),13611,25436
+2006-06-01,Federal Reserve Account,2637,5279
+2006-06-01,Tax and Loan Note Accounts (Table V),25436,3522
+2006-06-02,Federal Reserve Account,5279,5226
+2006-06-02,Tax and Loan Note Accounts (Table V),3522,1838
+2006-06-05,Federal Reserve Account,5226,4979
+2006-06-05,Tax and Loan Note Accounts (Table V),1838,2381
+2006-06-06,Federal Reserve Account,4979,5140
+2006-06-06,Tax and Loan Note Accounts (Table V),2381,6164
+2006-06-07,Federal Reserve Account,5140,5552
+2006-06-07,Tax and Loan Note Accounts (Table V),6164,9602
+2006-06-08,Federal Reserve Account,5552,5024
+2006-06-08,Tax and Loan Note Accounts (Table V),9602,4590
+2006-06-09,Tax and Loan Note Accounts (Table V),4590,5767
+2006-06-09,Federal Reserve Account,5024,5189
+2006-06-12,Federal Reserve Account,5189,5205
+2006-06-12,Tax and Loan Note Accounts (Table V),5767,11656
+2006-06-13,Federal Reserve Account,5205,4528
+2006-06-13,Tax and Loan Note Accounts (Table V),11656,13720
+2006-06-14,Federal Reserve Account,4528,4468
+2006-06-14,Tax and Loan Note Accounts (Table V),13720,18852
+2006-06-15,Federal Reserve Account,4468,4257
+2006-06-15,Tax and Loan Note Accounts (Table V),18852,29846
+2006-06-16,Federal Reserve Account,4257,4908
+2006-06-16,Tax and Loan Note Accounts (Table V),29846,37090
+2006-06-19,Federal Reserve Account,4908,5177
+2006-06-19,Tax and Loan Note Accounts (Table V),37090,44211
+2006-06-20,Federal Reserve Account,5177,5505
+2006-06-20,Tax and Loan Note Accounts (Table V),44211,54748
+2006-06-21,Federal Reserve Account,5505,5385
+2006-06-21,Tax and Loan Note Accounts (Table V),54748,58476
+2006-06-22,Federal Reserve Account,5385,5570
+2006-06-22,Tax and Loan Note Accounts (Table V),58476,43915
+2006-06-23,Federal Reserve Account,5570,4939
+2006-06-23,Tax and Loan Note Accounts (Table V),43915,47187
+2006-06-26,Federal Reserve Account,4939,4799
+2006-06-26,Tax and Loan Note Accounts (Table V),47187,53572
+2006-06-27,Federal Reserve Account,4799,4401
+2006-06-27,Tax and Loan Note Accounts (Table V),53572,51597
+2006-06-28,Federal Reserve Account,4401,4879
+2006-06-28,Tax and Loan Note Accounts (Table V),51597,48604
+2006-06-29,Federal Reserve Account,4879,5111
+2006-06-29,Tax and Loan Note Accounts (Table V),48604,44563
+2006-06-30,Federal Reserve Account,5111,5525
+2006-06-30,Tax and Loan Note Accounts (Table V),44563,40255
+2006-07-03,Federal Reserve Account,5525,5063
+2006-07-03,Tax and Loan Note Accounts (Table V),40255,15291
+2006-07-05,Federal Reserve Account,5063,5528
+2006-07-05,Tax and Loan Note Accounts (Table V),15291,12302
+2006-07-06,Federal Reserve Account,5528,5570
+2006-07-06,Tax and Loan Note Accounts (Table V),12302,11719
+2006-07-07,Federal Reserve Account,5570,5214
+2006-07-07,Tax and Loan Note Accounts (Table V),11719,10881
+2006-07-10,Federal Reserve Account,5214,5081
+2006-07-10,Tax and Loan Note Accounts (Table V),10881,14660
+2006-07-11,Federal Reserve Account,5081,4986
+2006-07-11,Tax and Loan Note Accounts (Table V),14660,11273
+2006-07-12,Federal Reserve Account,4986,5024
+2006-07-12,Tax and Loan Note Accounts (Table V),11273,8813
+2006-07-13,Federal Reserve Account,5024,4935
+2006-07-13,Tax and Loan Note Accounts (Table V),8813,10954
+2006-07-14,Federal Reserve Account,4935,5037
+2006-07-14,Tax and Loan Note Accounts (Table V),10954,10155
+2006-07-17,Federal Reserve Account,5037,4087
+2006-07-17,Tax and Loan Note Accounts (Table V),10155,10502
+2006-07-18,Federal Reserve Account,4087,4999
+2006-07-18,Tax and Loan Note Accounts (Table V),10502,7400
+2006-07-19,Federal Reserve Account,4999,5272
+2006-07-19,Tax and Loan Note Accounts (Table V),7400,7143
+2006-07-20,Federal Reserve Account,5272,5097
+2006-07-20,Tax and Loan Note Accounts (Table V),7143,7627
+2006-07-21,Federal Reserve Account,5097,5000
+2006-07-21,Tax and Loan Note Accounts (Table V),7627,7299
+2006-07-24,Federal Reserve Account,5000,5268
+2006-07-24,Tax and Loan Note Accounts (Table V),7299,11236
+2006-07-25,Federal Reserve Account,5268,4931
+2006-07-25,Tax and Loan Note Accounts (Table V),11236,8006
+2006-07-26,Federal Reserve Account,4931,4824
+2006-07-26,Tax and Loan Note Accounts (Table V),8006,5408
+2006-07-27,Federal Reserve Account,4824,4977
+2006-07-27,Tax and Loan Note Accounts (Table V),5408,8315
+2006-07-28,Federal Reserve Account,4977,4454
+2006-07-28,Tax and Loan Note Accounts (Table V),8315,8125
+2006-07-31,Federal Reserve Account,4454,4546
+2006-07-31,Tax and Loan Note Accounts (Table V),8125,33152
+2006-08-01,Federal Reserve Account,4546,4683
+2006-08-01,Tax and Loan Note Accounts (Table V),33152,9447
+2006-08-02,Federal Reserve Account,4683,5471
+2006-08-02,Tax and Loan Note Accounts (Table V),9447,13204
+2006-08-03,Federal Reserve Account,5471,4690
+2006-08-03,Tax and Loan Note Accounts (Table V),13204,735
+2006-08-04,Federal Reserve Account,4690,4950
+2006-08-04,Tax and Loan Note Accounts (Table V),735,1583
+2006-08-07,Federal Reserve Account,4950,5051
+2006-08-07,Tax and Loan Note Accounts (Table V),1583,4635
+2006-08-08,Federal Reserve Account,5051,5004
+2006-08-08,Tax and Loan Note Accounts (Table V),4635,1264
+2006-08-09,Federal Reserve Account,5004,2907
+2006-08-09,Tax and Loan Note Accounts (Table V),1264,430
+2006-08-10,Federal Reserve Account,2907,4694
+2006-08-10,Tax and Loan Note Accounts (Table V),430,3762
+2006-08-11,Federal Reserve Account,4694,5498
+2006-08-11,Tax and Loan Note Accounts (Table V),3762,706
+2006-08-14,Federal Reserve Account,5498,4512
+2006-08-14,Tax and Loan Note Accounts (Table V),706,5820
+2006-08-15,Federal Reserve Account,4512,3083
+2006-08-15,Tax and Loan Note Accounts (Table V),5820,781
+2006-08-16,Federal Reserve Account,3083,4443
+2006-08-16,Tax and Loan Note Accounts (Table V),781,3607
+2006-08-17,Federal Reserve Account,4443,4129
+2006-08-17,Tax and Loan Note Accounts (Table V),3607,11303
+2006-08-18,Federal Reserve Account,4129,5225
+2006-08-18,Tax and Loan Note Accounts (Table V),11303,12210
+2006-08-21,Federal Reserve Account,5225,5042
+2006-08-21,Tax and Loan Note Accounts (Table V),12210,17725
+2006-08-22,Federal Reserve Account,5042,5191
+2006-08-22,Tax and Loan Note Accounts (Table V),17725,14612
+2006-08-23,Federal Reserve Account,5191,4943
+2006-08-23,Tax and Loan Note Accounts (Table V),14612,11590
+2006-08-24,Federal Reserve Account,4943,4693
+2006-08-24,Tax and Loan Note Accounts (Table V),11590,8164
+2006-08-25,Federal Reserve Account,4693,5170
+2006-08-25,Tax and Loan Note Accounts (Table V),8164,5567
+2006-08-28,Federal Reserve Account,5170,5088
+2006-08-28,Tax and Loan Note Accounts (Table V),5567,9660
+2006-08-29,Federal Reserve Account,5088,5458
+2006-08-29,Tax and Loan Note Accounts (Table V),9660,7081
+2006-08-30,Federal Reserve Account,5458,4919
+2006-08-30,Tax and Loan Note Accounts (Table V),7081,8728
+2006-08-31,Federal Reserve Account,4919,4907
+2006-08-31,Tax and Loan Note Accounts (Table V),8728,11531
+2006-09-01,Federal Reserve Account,4907,4411
+2006-09-01,Tax and Loan Note Accounts (Table V),11531,78
+2006-09-05,Federal Reserve Account,4411,4792
+2006-09-05,Tax and Loan Note Accounts (Table V),78,3915
+2006-09-06,Federal Reserve Account,4792,4373
+2006-09-06,Tax and Loan Note Accounts (Table V),3915,2015
+2006-09-07,Federal Reserve Account,4373,4789
+2006-09-07,Tax and Loan Note Accounts (Table V),2015,2896
+2006-09-08,Federal Reserve Account,4789,4614
+2006-09-08,Tax and Loan Note Accounts (Table V),2896,1497
+2006-09-11,Federal Reserve Account,4614,4725
+2006-09-11,Tax and Loan Note Accounts (Table V),1497,5134
+2006-09-12,Federal Reserve Account,4725,5193
+2006-09-12,Tax and Loan Note Accounts (Table V),5134,4115
+2006-09-13,Federal Reserve Account,5193,4690
+2006-09-13,Tax and Loan Note Accounts (Table V),4115,3527
+2006-09-14,Federal Reserve Account,4690,4958
+2006-09-14,Tax and Loan Note Accounts (Table V),3527,1825
+2006-09-15,Federal Reserve Account,4958,7507
+2006-09-15,Tax and Loan Note Accounts (Table V),1825,33750
+2006-09-18,Federal Reserve Account,7507,5011
+2006-09-18,Tax and Loan Note Accounts (Table V),33750,51427
+2006-09-19,Federal Reserve Account,5011,5089
+2006-09-19,Tax and Loan Note Accounts (Table V),51427,65257
+2006-09-20,Federal Reserve Account,5089,5216
+2006-09-20,Tax and Loan Note Accounts (Table V),65257,70575
+2006-09-21,Federal Reserve Account,5216,5227
+2006-09-21,Tax and Loan Note Accounts (Table V),70575,58281
+2006-09-22,Federal Reserve Account,5227,3646
+2006-09-22,Tax and Loan Note Accounts (Table V),58281,61764
+2006-09-25,Federal Reserve Account,3646,4235
+2006-09-25,Tax and Loan Note Accounts (Table V),61764,67410
+2006-09-26,Federal Reserve Account,4235,4976
+2006-09-26,Tax and Loan Note Accounts (Table V),67410,66152
+2006-09-27,Federal Reserve Account,4976,4585
+2006-09-27,Tax and Loan Note Accounts (Table V),66152,65089
+2006-09-28,Federal Reserve Account,4585,4450
+2006-09-28,Tax and Loan Note Accounts (Table V),65089,48196
+2006-09-29,Federal Reserve Account,4450,5451
+2006-09-29,Tax and Loan Note Accounts (Table V),48196,46676
+2006-10-02,Federal Reserve Account,5451,12396
+2006-10-02,Tax and Loan Note Accounts (Table V),46676,40382
+2006-10-03,Federal Reserve Account,12396,7131
+2006-10-03,Tax and Loan Note Accounts (Table V),40382,19609
+2006-10-04,Federal Reserve Account,7131,6222
+2006-10-04,Tax and Loan Note Accounts (Table V),19609,21309
+2006-10-05,Federal Reserve Account,6222,4518
+2006-10-05,Tax and Loan Note Accounts (Table V),21309,16076
+2006-10-06,Federal Reserve Account,4518,5470
+2006-10-06,Tax and Loan Note Accounts (Table V),16076,13261
+2006-10-10,Federal Reserve Account,5470,5715
+2006-10-10,Tax and Loan Note Accounts (Table V),13261,14928
+2006-10-11,Federal Reserve Account,5715,4103
+2006-10-11,Tax and Loan Note Accounts (Table V),14928,7823
+2006-10-12,Federal Reserve Account,4103,4971
+2006-10-12,Tax and Loan Note Accounts (Table V),7823,6750
+2006-10-13,Federal Reserve Account,4971,4462
+2006-10-13,Tax and Loan Note Accounts (Table V),6750,5946
+2006-10-16,Federal Reserve Account,4462,4962
+2006-10-16,Tax and Loan Note Accounts (Table V),5946,7528
+2006-10-17,Federal Reserve Account,4962,5123
+2006-10-17,Tax and Loan Note Accounts (Table V),7528,7067
+2006-10-18,Federal Reserve Account,5123,5540
+2006-10-18,Tax and Loan Note Accounts (Table V),7067,9382
+2006-10-19,Federal Reserve Account,5540,4831
+2006-10-19,Tax and Loan Note Accounts (Table V),9382,19159
+2006-10-20,Federal Reserve Account,4831,5120
+2006-10-20,Tax and Loan Note Accounts (Table V),19159,17672
+2006-10-23,Federal Reserve Account,5120,4843
+2006-10-23,Tax and Loan Note Accounts (Table V),17672,22153
+2006-10-24,Federal Reserve Account,4843,5862
+2006-10-24,Tax and Loan Note Accounts (Table V),22153,20165
+2006-10-25,Federal Reserve Account,5862,5346
+2006-10-25,Tax and Loan Note Accounts (Table V),20165,18943
+2006-10-26,Federal Reserve Account,5346,4696
+2006-10-26,Tax and Loan Note Accounts (Table V),18943,28137
+2006-10-27,Federal Reserve Account,4696,4804
+2006-10-27,Tax and Loan Note Accounts (Table V),28137,28757
+2006-10-30,Federal Reserve Account,4804,5146
+2006-10-30,Tax and Loan Note Accounts (Table V),28757,31889
+2006-10-31,Federal Reserve Account,5146,5617
+2006-10-31,Tax and Loan Note Accounts (Table V),31889,51658
+2006-11-01,Federal Reserve Account,5617,5007
+2006-11-01,Tax and Loan Note Accounts (Table V),51658,34891
+2006-11-02,Federal Reserve Account,5007,4707
+2006-11-02,Tax and Loan Note Accounts (Table V),34891,48202
+2006-11-03,Federal Reserve Account,4707,5051
+2006-11-03,Tax and Loan Note Accounts (Table V),48202,27008
+2006-11-06,Federal Reserve Account,5051,5429
+2006-11-06,Tax and Loan Note Accounts (Table V),27008,28598
+2006-11-07,Federal Reserve Account,5429,5322
+2006-11-07,Tax and Loan Note Accounts (Table V),28598,23481
+2006-11-08,Federal Reserve Account,5322,4624
+2006-11-08,Tax and Loan Note Accounts (Table V),23481,21465
+2006-11-09,Federal Reserve Account,4624,4675
+2006-11-09,Tax and Loan Note Accounts (Table V),21465,31037
+2006-11-10,Federal Reserve Account,4675,4925
+2006-11-10,Tax and Loan Note Accounts (Table V),31037,31671
+2006-11-13,Federal Reserve Account,4925,5155
+2006-11-13,Tax and Loan Note Accounts (Table V),31671,35753
+2006-11-14,Federal Reserve Account,5155,5299
+2006-11-14,Tax and Loan Note Accounts (Table V),35753,32931
+2006-11-15,Federal Reserve Account,5299,4820
+2006-11-15,Tax and Loan Note Accounts (Table V),32931,418
+2006-11-16,Federal Reserve Account,4820,4733
+2006-11-16,Tax and Loan Note Accounts (Table V),418,10892
+2006-11-17,Federal Reserve Account,4733,4601
+2006-11-17,Tax and Loan Note Accounts (Table V),10892,8029
+2006-11-20,Federal Reserve Account,4601,4903
+2006-11-20,Tax and Loan Note Accounts (Table V),8029,9250
+2006-11-21,Federal Reserve Account,4903,5074
+2006-11-21,Tax and Loan Note Accounts (Table V),9250,5170
+2006-11-22,Federal Reserve Account,5074,4128
+2006-11-22,Tax and Loan Note Accounts (Table V),5170,2187
+2006-11-24,Federal Reserve Account,4128,5155
+2006-11-24,Tax and Loan Note Accounts (Table V),2187,12886
+2006-11-27,Federal Reserve Account,5155,5563
+2006-11-27,Tax and Loan Note Accounts (Table V),12886,14667
+2006-11-28,Federal Reserve Account,5563,5243
+2006-11-28,Tax and Loan Note Accounts (Table V),14667,9253
+2006-11-29,Federal Reserve Account,5243,4807
+2006-11-29,Tax and Loan Note Accounts (Table V),9253,12548
+2006-11-30,Federal Reserve Account,4807,4373
+2006-11-30,Tax and Loan Note Accounts (Table V),12548,16531
+2006-12-01,Federal Reserve Account,4373,5482
+2006-12-01,Tax and Loan Note Accounts (Table V),16531,75
+2006-12-04,Federal Reserve Account,5482,4858
+2006-12-04,Tax and Loan Note Accounts (Table V),75,2770
+2006-12-05,Federal Reserve Account,4858,5220
+2006-12-05,Tax and Loan Note Accounts (Table V),2770,8027
+2006-12-06,Federal Reserve Account,5220,4523
+2006-12-06,Tax and Loan Note Accounts (Table V),8027,11481
+2006-12-07,Federal Reserve Account,4523,4671
+2006-12-07,Tax and Loan Note Accounts (Table V),11481,6248
+2006-12-08,Federal Reserve Account,4671,4576
+2006-12-08,Tax and Loan Note Accounts (Table V),6248,6662
+2006-12-11,Federal Reserve Account,4576,5086
+2006-12-11,Tax and Loan Note Accounts (Table V),6662,10588
+2006-12-12,Federal Reserve Account,5086,5192
+2006-12-12,Tax and Loan Note Accounts (Table V),10588,7221
+2006-12-13,Federal Reserve Account,5192,4500
+2006-12-13,Tax and Loan Note Accounts (Table V),7221,6800
+2006-12-14,Federal Reserve Account,4500,5087
+2006-12-14,Tax and Loan Note Accounts (Table V),6800,88
+2006-12-15,Federal Reserve Account,5087,7083
+2006-12-15,Tax and Loan Note Accounts (Table V),88,38243
+2006-12-18,Federal Reserve Account,7083,5511
+2006-12-18,Tax and Loan Note Accounts (Table V),38243,53652
+2006-12-19,Federal Reserve Account,5511,5181
+2006-12-19,Tax and Loan Note Accounts (Table V),53652,51938
+2006-12-20,Federal Reserve Account,5181,5436
+2006-12-20,Tax and Loan Note Accounts (Table V),51938,54288
+2006-12-21,Federal Reserve Account,5436,5660
+2006-12-21,Tax and Loan Note Accounts (Table V),54288,38586
+2006-12-22,Federal Reserve Account,5660,5122
+2006-12-22,Tax and Loan Note Accounts (Table V),38586,42142
+2006-12-26,Federal Reserve Account,5122,6060
+2006-12-26,Tax and Loan Note Accounts (Table V),42142,48482
+2006-12-27,Federal Reserve Account,6060,4470
+2006-12-27,Tax and Loan Note Accounts (Table V),48482,42930
+2006-12-28,Federal Reserve Account,4470,4418
+2006-12-28,Tax and Loan Note Accounts (Table V),42930,28505
+2006-12-29,Federal Reserve Account,4418,4708
+2006-12-29,Tax and Loan Note Accounts (Table V),28505,25959
+2007-01-02,Federal Reserve Account,4708,5784
+2007-01-02,Tax and Loan Note Accounts (Table V),25959,34188
+2007-01-03,Federal Reserve Account,5784,6156
+2007-01-03,Tax and Loan Note Accounts (Table V),34188,14392
+2007-01-04,Federal Reserve Account,6156,4312
+2007-01-04,Tax and Loan Note Accounts (Table V),14392,9302
+2007-01-05,Federal Reserve Account,4312,4825
+2007-01-05,Tax and Loan Note Accounts (Table V),9302,9222
+2007-01-08,Federal Reserve Account,4825,4642
+2007-01-08,Tax and Loan Note Accounts (Table V),9222,14288
+2007-01-09,Federal Reserve Account,4642,5151
+2007-01-09,Tax and Loan Note Accounts (Table V),14288,14762
+2007-01-10,Federal Reserve Account,5151,4999
+2007-01-10,Tax and Loan Note Accounts (Table V),14762,11920
+2007-01-11,Federal Reserve Account,4999,4998
+2007-01-11,Tax and Loan Note Accounts (Table V),11920,8258
+2007-01-12,Federal Reserve Account,4998,4407
+2007-01-12,Tax and Loan Note Accounts (Table V),8258,8334
+2007-01-16,Federal Reserve Account,4407,4643
+2007-01-16,Tax and Loan Note Accounts (Table V),8334,16254
+2007-01-17,Federal Reserve Account,4643,5533
+2007-01-17,Tax and Loan Note Accounts (Table V),16254,23856
+2007-01-18,Federal Reserve Account,5533,4782
+2007-01-18,Tax and Loan Note Accounts (Table V),23856,25459
+2007-01-19,Federal Reserve Account,4782,4796
+2007-01-19,Tax and Loan Note Accounts (Table V),25459,29999
+2007-01-22,Federal Reserve Account,4796,5899
+2007-01-22,Tax and Loan Note Accounts (Table V),29999,42157
+2007-01-23,Federal Reserve Account,5899,5302
+2007-01-23,Tax and Loan Note Accounts (Table V),42157,53926
+2007-01-24,Federal Reserve Account,5302,5412
+2007-01-24,Tax and Loan Note Accounts (Table V),53926,55845
+2007-01-25,Federal Reserve Account,5412,4756
+2007-01-25,Tax and Loan Note Accounts (Table V),55845,53230
+2007-01-26,Federal Reserve Account,4756,4949
+2007-01-26,Tax and Loan Note Accounts (Table V),53230,46097
+2007-01-29,Federal Reserve Account,4949,4906
+2007-01-29,Tax and Loan Note Accounts (Table V),46097,57609
+2007-01-30,Federal Reserve Account,4906,4825
+2007-01-30,Tax and Loan Note Accounts (Table V),57609,54584
+2007-01-31,Federal Reserve Account,4825,6053
+2007-01-31,Tax and Loan Note Accounts (Table V),54584,77773
+2007-02-01,Federal Reserve Account,6053,4939
+2007-02-01,Tax and Loan Note Accounts (Table V),77773,61288
+2007-02-02,Federal Reserve Account,4939,5048
+2007-02-02,Tax and Loan Note Accounts (Table V),61288,32546
+2007-02-05,Federal Reserve Account,5048,4524
+2007-02-05,Tax and Loan Note Accounts (Table V),32546,36373
+2007-02-06,Federal Reserve Account,4524,5816
+2007-02-06,Tax and Loan Note Accounts (Table V),36373,31393
+2007-02-07,Federal Reserve Account,5816,5255
+2007-02-07,Tax and Loan Note Accounts (Table V),31393,35277
+2007-02-08,Federal Reserve Account,5255,4801
+2007-02-08,Tax and Loan Note Accounts (Table V),35277,43394
+2007-02-09,Federal Reserve Account,4801,4967
+2007-02-09,Tax and Loan Note Accounts (Table V),43394,21071
+2007-02-12,Federal Reserve Account,4967,5163
+2007-02-12,Tax and Loan Note Accounts (Table V),21071,24027
+2007-02-13,Federal Reserve Account,5163,5131
+2007-02-13,Tax and Loan Note Accounts (Table V),24027,19906
+2007-02-14,Federal Reserve Account,5131,5102
+2007-02-14,Tax and Loan Note Accounts (Table V),19906,18257
+2007-02-15,Federal Reserve Account,5102,4404
+2007-02-15,Tax and Loan Note Accounts (Table V),18257,10278
+2007-02-16,Federal Reserve Account,4404,4819
+2007-02-16,Tax and Loan Note Accounts (Table V),10278,1169
+2007-02-20,Federal Reserve Account,4819,5594
+2007-02-20,Tax and Loan Note Accounts (Table V),1169,8198
+2007-02-21,Federal Reserve Account,5594,5304
+2007-02-21,Tax and Loan Note Accounts (Table V),8198,2263
+2007-02-22,Federal Reserve Account,5304,4704
+2007-02-22,Tax and Loan Note Accounts (Table V),2263,17655
+2007-02-23,Federal Reserve Account,4704,4539
+2007-02-23,Tax and Loan Note Accounts (Table V),17655,2338
+2007-02-26,Federal Reserve Account,4539,4606
+2007-02-26,Tax and Loan Note Accounts (Table V),2338,7731
+2007-02-27,Federal Reserve Account,4606,4594
+2007-02-27,Tax and Loan Note Accounts (Table V),7731,4483
+2007-02-28,Federal Reserve Account,4594,5194
+2007-02-28,Tax and Loan Note Accounts (Table V),4483,6317
+2007-03-01,Federal Reserve Account,5194,5394
+2007-03-01,Tax and Loan Note Accounts (Table V),6317,10825
+2007-03-02,Federal Reserve Account,5394,4325
+2007-03-02,Tax and Loan Note Accounts (Table V),10825,1639
+2007-03-05,Federal Reserve Account,4325,5386
+2007-03-05,Tax and Loan Note Accounts (Table V),1639,5592
+2007-03-06,Tax and Loan Note Accounts (Table V),5592,4675
+2007-03-06,Federal Reserve Account,5386,4873
+2007-03-07,Federal Reserve Account,4873,4449
+2007-03-07,Tax and Loan Note Accounts (Table V),4675,8422
+2007-03-08,Federal Reserve Account,4449,4752
+2007-03-08,Tax and Loan Note Accounts (Table V),8422,16465
+2007-03-09,Federal Reserve Account,4752,5189
+2007-03-09,Tax and Loan Note Accounts (Table V),16465,4358
+2007-03-12,Federal Reserve Account,5189,4910
+2007-03-12,Tax and Loan Note Accounts (Table V),4358,10551
+2007-03-13,Federal Reserve Account,4910,4923
+2007-03-13,Tax and Loan Note Accounts (Table V),10551,6340
+2007-03-14,Federal Reserve Account,4923,5113
+2007-03-14,Tax and Loan Note Accounts (Table V),6340,8059
+2007-03-15,Federal Reserve Account,5113,6285
+2007-03-15,Tax and Loan Note Accounts (Table V),8059,26217
+2007-03-16,Federal Reserve Account,6285,5351
+2007-03-16,Tax and Loan Note Accounts (Table V),26217,29746
+2007-03-19,Federal Reserve Account,5351,5471
+2007-03-19,Tax and Loan Note Accounts (Table V),29746,33734
+2007-03-20,Federal Reserve Account,5471,5328
+2007-03-20,Tax and Loan Note Accounts (Table V),33734,30819
+2007-03-21,Federal Reserve Account,5328,4721
+2007-03-21,Tax and Loan Note Accounts (Table V),30819,29692
+2007-03-22,Federal Reserve Account,4721,4971
+2007-03-22,Tax and Loan Note Accounts (Table V),29692,26531
+2007-03-23,Federal Reserve Account,4971,5143
+2007-03-23,Tax and Loan Note Accounts (Table V),26531,17800
+2007-03-26,Federal Reserve Account,5143,4760
+2007-03-26,Tax and Loan Note Accounts (Table V),17800,21398
+2007-03-27,Federal Reserve Account,4760,5002
+2007-03-27,Tax and Loan Note Accounts (Table V),21398,15542
+2007-03-28,Federal Reserve Account,5002,4772
+2007-03-28,Tax and Loan Note Accounts (Table V),15542,10139
+2007-03-29,Federal Reserve Account,4772,5118
+2007-03-29,Tax and Loan Note Accounts (Table V),10139,4778
+2007-03-30,Federal Reserve Account,5118,4245
+2007-03-30,Tax and Loan Note Accounts (Table V),4778,1725
+2007-04-02,Federal Reserve Account,4245,5505
+2007-04-02,Tax and Loan Note Accounts (Table V),1725,8222
+2007-04-03,Federal Reserve Account,5505,5057
+2007-04-03,Tax and Loan Note Accounts (Table V),8222,1032
+2007-04-04,Federal Reserve Account,5057,4973
+2007-04-04,Tax and Loan Note Accounts (Table V),1032,3563
+2007-04-05,Federal Reserve Account,4973,4905
+2007-04-05,Tax and Loan Note Accounts (Table V),3563,8216
+2007-04-06,Federal Reserve Account,4905,4541
+2007-04-06,Tax and Loan Note Accounts (Table V),8216,1931
+2007-04-09,Federal Reserve Account,4541,4653
+2007-04-09,Tax and Loan Note Accounts (Table V),1931,4430
+2007-04-10,Federal Reserve Account,4653,4767
+2007-04-10,Tax and Loan Note Accounts (Table V),4430,3150
+2007-04-11,Federal Reserve Account,4767,4758
+2007-04-11,Tax and Loan Note Accounts (Table V),3150,5190
+2007-04-12,Federal Reserve Account,4758,3307
+2007-04-12,Tax and Loan Note Accounts (Table V),5190,497
+2007-04-13,Federal Reserve Account,3307,5748
+2007-04-13,Tax and Loan Note Accounts (Table V),497,6106
+2007-04-16,Federal Reserve Account,5748,6867
+2007-04-16,Tax and Loan Note Accounts (Table V),6106,2583
+2007-04-17,Federal Reserve Account,6867,5523
+2007-04-17,Tax and Loan Note Accounts (Table V),2583,23412
+2007-04-18,Federal Reserve Account,5523,5235
+2007-04-18,Tax and Loan Note Accounts (Table V),23412,18735
+2007-04-19,Federal Reserve Account,5235,5412
+2007-04-19,Tax and Loan Note Accounts (Table V),18735,5780
+2007-04-20,Federal Reserve Account,5412,5400
+2007-04-20,Tax and Loan Note Accounts (Table V),5780,9678
+2007-04-23,Federal Reserve Account,5400,5236
+2007-04-23,Tax and Loan Note Accounts (Table V),9678,28449
+2007-04-24,Federal Reserve Account,5236,6641
+2007-04-24,Tax and Loan Note Accounts (Table V),28449,70653
+2007-04-25,Federal Reserve Account,6641,12250
+2007-04-25,Tax and Loan Note Accounts (Table V),70653,80681
+2007-04-26,Federal Reserve Account,12250,5636
+2007-04-26,Tax and Loan Note Accounts (Table V),80681,76213
+2007-04-27,Federal Reserve Account,5636,5713
+2007-04-27,Tax and Loan Note Accounts (Table V),76213,83052
+2007-04-30,Federal Reserve Account,5713,29504
+2007-04-30,Tax and Loan Note Accounts (Table V),83052,94216
+2007-05-01,Federal Reserve Account,29504,26577
+2007-05-01,Tax and Loan Note Accounts (Table V),94216,90156
+2007-05-02,Federal Reserve Account,26577,25350
+2007-05-02,Tax and Loan Note Accounts (Table V),90156,98264
+2007-05-03,Federal Reserve Account,25350,4375
+2007-05-03,Tax and Loan Note Accounts (Table V),98264,79342
+2007-05-04,Federal Reserve Account,4375,5409
+2007-05-04,Tax and Loan Note Accounts (Table V),79342,77874
+2007-05-07,Federal Reserve Account,5409,4170
+2007-05-07,Tax and Loan Note Accounts (Table V),77874,80801
+2007-05-08,Federal Reserve Account,4170,4902
+2007-05-08,Tax and Loan Note Accounts (Table V),80801,74871
+2007-05-09,Federal Reserve Account,4902,4726
+2007-05-09,Tax and Loan Note Accounts (Table V),74871,71068
+2007-05-10,Federal Reserve Account,4726,5284
+2007-05-10,Tax and Loan Note Accounts (Table V),71068,57150
+2007-05-11,Federal Reserve Account,5284,4235
+2007-05-11,Tax and Loan Note Accounts (Table V),57150,56520
+2007-05-14,Federal Reserve Account,4235,4414
+2007-05-14,Tax and Loan Note Accounts (Table V),56520,60761
+2007-05-15,Federal Reserve Account,4414,4630
+2007-05-15,Tax and Loan Note Accounts (Table V),60761,18735
+2007-05-16,Federal Reserve Account,4630,4125
+2007-05-16,Tax and Loan Note Accounts (Table V),18735,22414
+2007-05-17,Federal Reserve Account,4125,4890
+2007-05-17,Tax and Loan Note Accounts (Table V),22414,16643
+2007-05-18,Federal Reserve Account,4890,4828
+2007-05-18,Tax and Loan Note Accounts (Table V),16643,15232
+2007-05-21,Federal Reserve Account,4828,5412
+2007-05-21,Tax and Loan Note Accounts (Table V),15232,18277
+2007-05-22,Federal Reserve Account,5412,5293
+2007-05-22,Tax and Loan Note Accounts (Table V),18277,14141
+2007-05-23,Federal Reserve Account,5293,4312
+2007-05-23,Tax and Loan Note Accounts (Table V),14141,10469
+2007-05-24,Federal Reserve Account,4312,5157
+2007-05-24,Tax and Loan Note Accounts (Table V),10469,8643
+2007-05-25,Federal Reserve Account,5157,5309
+2007-05-25,Tax and Loan Note Accounts (Table V),8643,8446
+2007-05-29,Federal Reserve Account,5309,5251
+2007-05-29,Tax and Loan Note Accounts (Table V),8446,14889
+2007-05-30,Federal Reserve Account,5251,4637
+2007-05-30,Tax and Loan Note Accounts (Table V),14889,12295
+2007-05-31,Federal Reserve Account,4637,5340
+2007-05-31,Tax and Loan Note Accounts (Table V),12295,20791
+2007-06-01,Federal Reserve Account,5340,4744
+2007-06-01,Tax and Loan Note Accounts (Table V),20791,3175
+2007-06-04,Federal Reserve Account,4744,5110
+2007-06-04,Tax and Loan Note Accounts (Table V),3175,5389
+2007-06-05,Federal Reserve Account,5110,4486
+2007-06-05,Tax and Loan Note Accounts (Table V),5389,12393
+2007-06-06,Federal Reserve Account,4486,5396
+2007-06-06,Tax and Loan Note Accounts (Table V),12393,16189
+2007-06-07,Federal Reserve Account,5396,5319
+2007-06-07,Tax and Loan Note Accounts (Table V),16189,7383
+2007-06-08,Federal Reserve Account,5319,4927
+2007-06-08,Tax and Loan Note Accounts (Table V),7383,8450
+2007-06-11,Federal Reserve Account,4927,5076
+2007-06-11,Tax and Loan Note Accounts (Table V),8450,13296
+2007-06-12,Federal Reserve Account,5076,4783
+2007-06-12,Tax and Loan Note Accounts (Table V),13296,13662
+2007-06-13,Federal Reserve Account,4783,4742
+2007-06-13,Tax and Loan Note Accounts (Table V),13662,12843
+2007-06-14,Federal Reserve Account,4742,5264
+2007-06-14,Tax and Loan Note Accounts (Table V),12843,3287
+2007-06-15,Federal Reserve Account,5264,5980
+2007-06-15,Tax and Loan Note Accounts (Table V),3287,24099
+2007-06-18,Federal Reserve Account,5980,4747
+2007-06-18,Tax and Loan Note Accounts (Table V),24099,40424
+2007-06-19,Federal Reserve Account,4747,4355
+2007-06-19,Tax and Loan Note Accounts (Table V),40424,55272
+2007-06-20,Federal Reserve Account,4355,6022
+2007-06-20,Tax and Loan Note Accounts (Table V),55272,59059
+2007-06-21,Federal Reserve Account,6022,5343
+2007-06-21,Tax and Loan Note Accounts (Table V),59059,43195
+2007-06-22,Federal Reserve Account,5343,4813
+2007-06-22,Tax and Loan Note Accounts (Table V),43195,48399
+2007-06-25,Federal Reserve Account,4813,5471
+2007-06-25,Tax and Loan Note Accounts (Table V),48399,54753
+2007-06-26,Federal Reserve Account,5471,5170
+2007-06-26,Tax and Loan Note Accounts (Table V),54753,53737
+2007-06-27,Federal Reserve Account,5170,4039
+2007-06-27,Tax and Loan Note Accounts (Table V),53737,52163
+2007-06-28,Federal Reserve Account,4039,4709
+2007-06-28,Tax and Loan Note Accounts (Table V),52163,39080
+2007-06-29,Federal Reserve Account,4709,4649
+2007-06-29,Tax and Loan Note Accounts (Table V),39080,20560
+2007-07-02,Federal Reserve Account,4649,5356
+2007-07-02,Tax and Loan Note Accounts (Table V),20560,27900
+2007-07-03,Federal Reserve Account,5356,4117
+2007-07-03,Tax and Loan Note Accounts (Table V),27900,4124
+2007-07-05,Federal Reserve Account,4117,4860
+2007-07-05,Tax and Loan Note Accounts (Table V),4124,5539
+2007-07-06,Federal Reserve Account,4860,5098
+2007-07-06,Tax and Loan Note Accounts (Table V),5539,4346
+2007-07-09,Federal Reserve Account,5098,4865
+2007-07-09,Tax and Loan Note Accounts (Table V),4346,8542
+2007-07-10,Federal Reserve Account,4865,4453
+2007-07-10,Tax and Loan Note Accounts (Table V),8542,5125
+2007-07-11,Federal Reserve Account,4453,4914
+2007-07-11,Tax and Loan Note Accounts (Table V),5125,2507
+2007-07-12,Federal Reserve Account,4914,4956
+2007-07-12,Tax and Loan Note Accounts (Table V),2507,1472
+2007-07-13,Federal Reserve Account,4956,3821
+2007-07-13,Tax and Loan Note Accounts (Table V),1472,834
+2007-07-16,Federal Reserve Account,3821,3849
+2007-07-16,Tax and Loan Note Accounts (Table V),834,19416
+2007-07-17,Federal Reserve Account,3849,4851
+2007-07-17,Tax and Loan Note Accounts (Table V),19416,15542
+2007-07-18,Federal Reserve Account,4851,4100
+2007-07-18,Tax and Loan Note Accounts (Table V),15542,14598
+2007-07-19,Federal Reserve Account,4100,5061
+2007-07-19,Tax and Loan Note Accounts (Table V),14598,15656
+2007-07-20,Federal Reserve Account,5061,4894
+2007-07-20,Tax and Loan Note Accounts (Table V),15656,15365
+2007-07-23,Federal Reserve Account,4894,5690
+2007-07-23,Tax and Loan Note Accounts (Table V),15365,19477
+2007-07-24,Federal Reserve Account,5690,4998
+2007-07-24,Tax and Loan Note Accounts (Table V),19477,16907
+2007-07-25,Federal Reserve Account,4998,4931
+2007-07-25,Tax and Loan Note Accounts (Table V),16907,13383
+2007-07-26,Federal Reserve Account,4931,4806
+2007-07-26,Tax and Loan Note Accounts (Table V),13383,22913
+2007-07-27,Federal Reserve Account,4806,4959
+2007-07-27,Tax and Loan Note Accounts (Table V),22913,22152
+2007-07-30,Federal Reserve Account,4959,4536
+2007-07-30,Tax and Loan Note Accounts (Table V),22152,26485
+2007-07-31,Federal Reserve Account,4536,5126
+2007-07-31,Tax and Loan Note Accounts (Table V),26485,42215
+2007-08-01,Federal Reserve Account,5126,4769
+2007-08-01,Tax and Loan Note Accounts (Table V),42215,21842
+2007-08-02,Federal Reserve Account,4769,4937
+2007-08-02,Tax and Loan Note Accounts (Table V),21842,44108
+2007-08-03,Federal Reserve Account,4937,5085
+2007-08-03,Tax and Loan Note Accounts (Table V),44108,25385
+2007-08-06,Federal Reserve Account,5085,5375
+2007-08-06,Tax and Loan Note Accounts (Table V),25385,28538
+2007-08-07,Federal Reserve Account,5375,4750
+2007-08-07,Tax and Loan Note Accounts (Table V),28538,24118
+2007-08-08,Federal Reserve Account,4750,4670
+2007-08-08,Tax and Loan Note Accounts (Table V),24118,20722
+2007-08-09,Federal Reserve Account,4670,4366
+2007-08-09,Tax and Loan Note Accounts (Table V),20722,43994
+2007-08-10,Federal Reserve Account,4366,4749
+2007-08-10,Tax and Loan Note Accounts (Table V),43994,41067
+2007-08-13,Federal Reserve Account,4749,4667
+2007-08-13,Tax and Loan Note Accounts (Table V),41067,44900
+2007-08-14,Federal Reserve Account,4667,4755
+2007-08-14,Tax and Loan Note Accounts (Table V),44900,42855
+2007-08-15,Federal Reserve Account,4755,5109
+2007-08-15,Tax and Loan Note Accounts (Table V),42855,6061
+2007-08-16,Federal Reserve Account,5109,4873
+2007-08-16,Tax and Loan Note Accounts (Table V),6061,8082
+2007-08-17,Tax and Loan Note Accounts (Table V),8082,9125
+2007-08-17,Federal Reserve Account,4873,4411
+2007-08-20,Federal Reserve Account,4411,5508
+2007-08-20,Tax and Loan Note Accounts (Table V),9125,12941
+2007-08-21,Federal Reserve Account,5508,4954
+2007-08-21,Tax and Loan Note Accounts (Table V),12941,10200
+2007-08-22,Federal Reserve Account,4954,5329
+2007-08-22,Tax and Loan Note Accounts (Table V),10200,8882
+2007-08-23,Federal Reserve Account,5329,5448
+2007-08-23,Tax and Loan Note Accounts (Table V),8882,10363
+2007-08-24,Federal Reserve Account,5448,5096
+2007-08-24,Tax and Loan Note Accounts (Table V),10363,8173
+2007-08-27,Federal Reserve Account,5096,4781
+2007-08-27,Tax and Loan Note Accounts (Table V),8173,12387
+2007-08-28,Federal Reserve Account,4781,5182
+2007-08-28,Tax and Loan Note Accounts (Table V),12387,6054
+2007-08-29,Federal Reserve Account,5182,4924
+2007-08-29,Tax and Loan Note Accounts (Table V),6054,9494
+2007-08-30,Federal Reserve Account,4924,5195
+2007-08-30,Tax and Loan Note Accounts (Table V),9494,14038
+2007-08-31,Federal Reserve Account,5195,4579
+2007-08-31,Tax and Loan Note Accounts (Table V),14038,4866
+2007-09-04,Federal Reserve Account,4579,4794
+2007-09-04,Tax and Loan Note Accounts (Table V),4866,3799
+2007-09-05,Federal Reserve Account,4794,4489
+2007-09-05,Tax and Loan Note Accounts (Table V),3799,1534
+2007-09-06,Federal Reserve Account,4489,6306
+2007-09-06,Tax and Loan Note Accounts (Table V),1534,5138
+2007-09-07,Federal Reserve Account,6306,4470
+2007-09-07,Tax and Loan Note Accounts (Table V),5138,4056
+2007-09-10,Federal Reserve Account,4470,3239
+2007-09-10,Tax and Loan Note Accounts (Table V),4056,8094
+2007-09-11,Federal Reserve Account,3239,5142
+2007-09-11,Tax and Loan Note Accounts (Table V),8094,4621
+2007-09-12,Federal Reserve Account,5142,5188
+2007-09-12,Tax and Loan Note Accounts (Table V),4621,3480
+2007-09-13,Federal Reserve Account,5188,5207
+2007-09-13,Tax and Loan Note Accounts (Table V),3480,3124
+2007-09-14,Tax and Loan Note Accounts (Table V),3124,14921
+2007-09-14,Federal Reserve Account,5207,5231
+2007-09-17,Federal Reserve Account,5231,7550
+2007-09-17,Tax and Loan Note Accounts (Table V),14921,72962
+2007-09-18,Federal Reserve Account,7550,5008
+2007-09-18,Tax and Loan Note Accounts (Table V),72962,85848
+2007-09-19,Federal Reserve Account,5008,4455
+2007-09-19,Tax and Loan Note Accounts (Table V),85848,89158
+2007-09-20,Federal Reserve Account,4455,5317
+2007-09-20,Tax and Loan Note Accounts (Table V),89158,72697
+2007-09-21,Federal Reserve Account,5317,4771
+2007-09-21,Tax and Loan Note Accounts (Table V),72697,78316
+2007-09-24,Federal Reserve Account,4771,4013
+2007-09-24,Tax and Loan Note Accounts (Table V),78316,88440
+2007-09-25,Federal Reserve Account,4013,4743
+2007-09-25,Tax and Loan Note Accounts (Table V),88440,88045
+2007-09-26,Federal Reserve Account,4743,4943
+2007-09-26,Tax and Loan Note Accounts (Table V),88045,85276
+2007-09-27,Federal Reserve Account,4943,4527
+2007-09-27,Tax and Loan Note Accounts (Table V),85276,63436
+2007-09-28,Federal Reserve Account,4527,5539
+2007-09-28,Tax and Loan Note Accounts (Table V),63436,69698
+2007-10-01,Federal Reserve Account,5539,5776
+2007-10-01,Tax and Loan Note Accounts (Table V),69698,59149
+2007-10-02,Federal Reserve Account,5776,5447
+2007-10-02,Tax and Loan Note Accounts (Table V),59149,58356
+2007-10-03,Federal Reserve Account,5447,5645
+2007-10-03,Tax and Loan Note Accounts (Table V),58356,40754
+2007-10-04,Federal Reserve Account,5645,6304
+2007-10-04,Tax and Loan Note Accounts (Table V),40754,22381
+2007-10-05,Federal Reserve Account,6304,3919
+2007-10-05,Tax and Loan Note Accounts (Table V),22381,21104
+2007-10-09,Federal Reserve Account,3919,4505
+2007-10-09,Tax and Loan Note Accounts (Table V),21104,23565
+2007-10-10,Federal Reserve Account,4505,4166
+2007-10-10,Tax and Loan Note Accounts (Table V),23565,12088
+2007-10-11,Federal Reserve Account,4166,5364
+2007-10-11,Tax and Loan Note Accounts (Table V),12088,3635
+2007-10-12,Federal Reserve Account,5364,5114
+2007-10-12,Tax and Loan Note Accounts (Table V),3635,3515
+2007-10-15,Federal Reserve Account,5114,4747
+2007-10-15,Tax and Loan Note Accounts (Table V),3515,18725
+2007-10-16,Federal Reserve Account,4747,5007
+2007-10-16,Tax and Loan Note Accounts (Table V),18725,22295
+2007-10-17,Federal Reserve Account,5007,5105
+2007-10-17,Tax and Loan Note Accounts (Table V),22295,19430
+2007-10-18,Federal Reserve Account,5105,4615
+2007-10-18,Tax and Loan Note Accounts (Table V),19430,12513
+2007-10-19,Federal Reserve Account,4615,5147
+2007-10-19,Tax and Loan Note Accounts (Table V),12513,12281
+2007-10-22,Federal Reserve Account,5147,4676
+2007-10-22,Tax and Loan Note Accounts (Table V),12281,17393
+2007-10-23,Federal Reserve Account,4676,5854
+2007-10-23,Tax and Loan Note Accounts (Table V),17393,15146
+2007-10-24,Federal Reserve Account,5854,4737
+2007-10-24,Tax and Loan Note Accounts (Table V),15146,11244
+2007-10-25,Federal Reserve Account,4737,5182
+2007-10-25,Tax and Loan Note Accounts (Table V),11244,10609
+2007-10-26,Federal Reserve Account,5182,4945
+2007-10-26,Tax and Loan Note Accounts (Table V),10609,9850
+2007-10-29,Federal Reserve Account,4945,5302
+2007-10-29,Tax and Loan Note Accounts (Table V),9850,14700
+2007-10-30,Federal Reserve Account,5302,5022
+2007-10-30,Tax and Loan Note Accounts (Table V),14700,10117
+2007-10-31,Federal Reserve Account,5022,4307
+2007-10-31,Tax and Loan Note Accounts (Table V),10117,33650
+2007-11-01,Federal Reserve Account,4307,6210
+2007-11-01,Tax and Loan Note Accounts (Table V),33650,26605
+2007-11-02,Federal Reserve Account,6210,4965
+2007-11-02,Tax and Loan Note Accounts (Table V),26605,6298
+2007-11-05,Federal Reserve Account,4965,4600
+2007-11-05,Tax and Loan Note Accounts (Table V),6298,7921
+2007-11-06,Federal Reserve Account,4600,5225
+2007-11-06,Tax and Loan Note Accounts (Table V),7921,2548
+2007-11-07,Federal Reserve Account,5225,4902
+2007-11-07,Tax and Loan Note Accounts (Table V),2548,5586
+2007-11-08,Federal Reserve Account,4902,4317
+2007-11-08,Tax and Loan Note Accounts (Table V),5586,24000
+2007-11-09,Federal Reserve Account,4317,5272
+2007-11-09,Tax and Loan Note Accounts (Table V),24000,22637
+2007-11-13,Federal Reserve Account,5272,5051
+2007-11-13,Tax and Loan Note Accounts (Table V),22637,25023
+2007-11-14,Federal Reserve Account,5051,5540
+2007-11-14,Tax and Loan Note Accounts (Table V),25023,18079
+2007-11-15,Federal Reserve Account,5540,4044
+2007-11-15,Tax and Loan Note Accounts (Table V),18079,3569
+2007-11-16,Federal Reserve Account,4044,5119
+2007-11-16,Tax and Loan Note Accounts (Table V),3569,6102
+2007-11-19,Federal Reserve Account,5119,4397
+2007-11-19,Tax and Loan Note Accounts (Table V),6102,8926
+2007-11-20,Federal Reserve Account,4397,5591
+2007-11-20,Tax and Loan Note Accounts (Table V),8926,3802
+2007-11-21,Federal Reserve Account,5591,5324
+2007-11-21,Tax and Loan Note Accounts (Table V),3802,413
+2007-11-23,Federal Reserve Account,5324,5418
+2007-11-23,Tax and Loan Note Accounts (Table V),413,8910
+2007-11-26,Federal Reserve Account,5418,4752
+2007-11-26,Tax and Loan Note Accounts (Table V),8910,12263
+2007-11-27,Federal Reserve Account,4752,5191
+2007-11-27,Tax and Loan Note Accounts (Table V),12263,6899
+2007-11-28,Federal Reserve Account,5191,4711
+2007-11-28,Tax and Loan Note Accounts (Table V),6899,1059
+2007-11-29,Federal Reserve Account,4711,5922
+2007-11-29,Tax and Loan Note Accounts (Table V),1059,9817
+2007-11-30,Federal Reserve Account,5922,4669
+2007-11-30,Tax and Loan Note Accounts (Table V),9817,3875
+2007-12-03,Federal Reserve Account,4669,4530
+2007-12-03,Tax and Loan Note Accounts (Table V),3875,8285
+2007-12-04,Federal Reserve Account,4530,4793
+2007-12-04,Tax and Loan Note Accounts (Table V),8285,2755
+2007-12-05,Federal Reserve Account,4793,5079
+2007-12-05,Tax and Loan Note Accounts (Table V),2755,4048
+2007-12-06,Federal Reserve Account,5079,5381
+2007-12-06,Tax and Loan Note Accounts (Table V),4048,3038
+2007-12-07,Federal Reserve Account,5381,4657
+2007-12-07,Tax and Loan Note Accounts (Table V),3038,3136
+2007-12-10,Federal Reserve Account,4657,5405
+2007-12-10,Tax and Loan Note Accounts (Table V),3136,6570
+2007-12-11,Federal Reserve Account,5405,4727
+2007-12-11,Tax and Loan Note Accounts (Table V),6570,2868
+2007-12-12,Federal Reserve Account,4727,4333
+2007-12-12,Tax and Loan Note Accounts (Table V),2868,6854
+2007-12-13,Federal Reserve Account,4333,4371
+2007-12-13,Tax and Loan Note Accounts (Table V),6854,671
+2007-12-14,Federal Reserve Account,4371,4720
+2007-12-14,Tax and Loan Note Accounts (Table V),671,8662
+2007-12-17,Federal Reserve Account,4720,15518
+2007-12-17,Tax and Loan Note Accounts (Table V),8662,52551
+2007-12-18,Federal Reserve Account,15518,13867
+2007-12-18,Tax and Loan Note Accounts (Table V),52551,51738
+2007-12-19,Federal Reserve Account,13867,4586
+2007-12-19,Tax and Loan Note Accounts (Table V),51738,60329
+2007-12-20,Federal Reserve Account,4586,4918
+2007-12-20,Tax and Loan Note Accounts (Table V),60329,44129
+2007-12-21,Federal Reserve Account,4918,3924
+2007-12-21,Tax and Loan Note Accounts (Table V),44129,46065
+2007-12-24,Federal Reserve Account,3924,6575
+2007-12-24,Tax and Loan Note Accounts (Table V),46065,55756
+2007-12-26,Federal Reserve Account,6575,4529
+2007-12-26,Tax and Loan Note Accounts (Table V),55756,51534
+2007-12-27,Federal Reserve Account,4529,4620
+2007-12-27,Tax and Loan Note Accounts (Table V),51534,30689
+2007-12-28,Federal Reserve Account,4620,5572
+2007-12-28,Tax and Loan Note Accounts (Table V),30689,31734
+2007-12-31,Federal Reserve Account,5572,16120
+2007-12-31,Tax and Loan Note Accounts (Table V),31734,40855
+2008-01-02,Federal Reserve Account,16120,7277
+2008-01-02,Tax and Loan Note Accounts (Table V),40855,38603
+2008-01-03,Federal Reserve Account,7277,4719
+2008-01-03,Tax and Loan Note Accounts (Table V),38603,4926
+2008-01-04,Federal Reserve Account,4719,5142
+2008-01-04,Tax and Loan Note Accounts (Table V),4926,6368
+2008-01-07,Federal Reserve Account,5142,5728
+2008-01-07,Tax and Loan Note Accounts (Table V),6368,9619
+2008-01-08,Federal Reserve Account,5728,4791
+2008-01-08,Tax and Loan Note Accounts (Table V),9619,10120
+2008-01-09,Federal Reserve Account,4791,5363
+2008-01-09,Tax and Loan Note Accounts (Table V),10120,6536
+2008-01-10,Federal Reserve Account,5363,5018
+2008-01-10,Tax and Loan Note Accounts (Table V),6536,2989
+2008-01-11,Federal Reserve Account,5018,5237
+2008-01-11,Tax and Loan Note Accounts (Table V),2989,2734
+2008-01-14,Federal Reserve Account,5237,5033
+2008-01-14,Tax and Loan Note Accounts (Table V),2734,11198
+2008-01-15,Federal Reserve Account,5033,4762
+2008-01-15,Tax and Loan Note Accounts (Table V),11198,5580
+2008-01-16,Federal Reserve Account,4762,5674
+2008-01-16,Tax and Loan Note Accounts (Table V),5580,12205
+2008-01-17,Federal Reserve Account,5674,4913
+2008-01-17,Tax and Loan Note Accounts (Table V),12205,3480
+2008-01-18,Federal Reserve Account,4913,5375
+2008-01-18,Tax and Loan Note Accounts (Table V),3480,12069
+2008-01-22,Federal Reserve Account,5375,6058
+2008-01-22,Tax and Loan Note Accounts (Table V),12069,26974
+2008-01-23,Federal Reserve Account,6058,4871
+2008-01-23,Tax and Loan Note Accounts (Table V),26974,39423
+2008-01-24,Federal Reserve Account,4871,5166
+2008-01-24,Tax and Loan Note Accounts (Table V),39423,40439
+2008-01-25,Federal Reserve Account,5166,4262
+2008-01-25,Tax and Loan Note Accounts (Table V),40439,33518
+2008-01-28,Federal Reserve Account,4262,4463
+2008-01-28,Tax and Loan Note Accounts (Table V),33518,39706
+2008-01-29,Federal Reserve Account,4463,5053
+2008-01-29,Tax and Loan Note Accounts (Table V),39706,36781
+2008-01-30,Federal Reserve Account,5053,5082
+2008-01-30,Tax and Loan Note Accounts (Table V),36781,39687
+2008-01-31,Federal Reserve Account,5082,5773
+2008-01-31,Tax and Loan Note Accounts (Table V),39687,64498
+2008-02-01,Federal Reserve Account,5773,5699
+2008-02-01,Tax and Loan Note Accounts (Table V),64498,16578
+2008-02-04,Federal Reserve Account,5699,5905
+2008-02-04,Tax and Loan Note Accounts (Table V),16578,23251
+2008-02-05,Federal Reserve Account,5905,5220
+2008-02-05,Tax and Loan Note Accounts (Table V),23251,18484
+2008-02-06,Federal Reserve Account,5220,4841
+2008-02-06,Tax and Loan Note Accounts (Table V),18484,22302
+2008-02-07,Federal Reserve Account,4841,6052
+2008-02-07,Tax and Loan Note Accounts (Table V),22302,34715
+2008-02-08,Federal Reserve Account,6052,5013
+2008-02-08,Tax and Loan Note Accounts (Table V),34715,15780
+2008-02-11,Federal Reserve Account,5013,5408
+2008-02-11,Tax and Loan Note Accounts (Table V),15780,17259
+2008-02-12,Federal Reserve Account,5408,5738
+2008-02-12,Tax and Loan Note Accounts (Table V),17259,12952
+2008-02-13,Federal Reserve Account,5738,4979
+2008-02-13,Tax and Loan Note Accounts (Table V),12952,7807
+2008-02-14,Federal Reserve Account,4979,5291
+2008-02-14,Tax and Loan Note Accounts (Table V),7807,50127
+2008-02-15,Federal Reserve Account,5291,2992
+2008-02-15,Tax and Loan Note Accounts (Table V),50127,94
+2008-02-19,Federal Reserve Account,2992,5241
+2008-02-19,Tax and Loan Note Accounts (Table V),94,12241
+2008-02-20,Federal Reserve Account,5241,4525
+2008-02-20,Tax and Loan Note Accounts (Table V),12241,2514
+2008-02-21,Federal Reserve Account,4525,5077
+2008-02-21,Tax and Loan Note Accounts (Table V),2514,24557
+2008-02-22,Federal Reserve Account,5077,4390
+2008-02-22,Tax and Loan Note Accounts (Table V),24557,6255
+2008-02-25,Federal Reserve Account,4390,5071
+2008-02-25,Tax and Loan Note Accounts (Table V),6255,11119
+2008-02-26,Federal Reserve Account,5071,4758
+2008-02-26,Tax and Loan Note Accounts (Table V),11119,3182
+2008-02-27,Federal Reserve Account,4758,5103
+2008-02-27,Tax and Loan Note Accounts (Table V),3182,6814
+2008-02-28,Federal Reserve Account,5103,5171
+2008-02-28,Tax and Loan Note Accounts (Table V),6814,17226
+2008-02-29,Federal Reserve Account,5171,4424
+2008-02-29,Tax and Loan Note Accounts (Table V),17226,6603
+2008-03-03,Federal Reserve Account,4424,5504
+2008-03-03,Tax and Loan Note Accounts (Table V),6603,20435
+2008-03-04,Federal Reserve Account,5504,5327
+2008-03-04,Tax and Loan Note Accounts (Table V),20435,15818
+2008-03-05,Federal Reserve Account,5327,4794
+2008-03-05,Tax and Loan Note Accounts (Table V),15818,18172
+2008-03-06,Federal Reserve Account,4794,5590
+2008-03-06,Tax and Loan Note Accounts (Table V),18172,26894
+2008-03-07,Federal Reserve Account,5590,4786
+2008-03-07,Tax and Loan Note Accounts (Table V),26894,15630
+2008-03-10,Federal Reserve Account,4786,4984
+2008-03-10,Tax and Loan Note Accounts (Table V),15630,20259
+2008-03-11,Federal Reserve Account,4984,5349
+2008-03-11,Tax and Loan Note Accounts (Table V),20259,15439
+2008-03-12,Federal Reserve Account,5349,5249
+2008-03-12,Tax and Loan Note Accounts (Table V),15439,10718
+2008-03-13,Federal Reserve Account,5249,5144
+2008-03-13,Tax and Loan Note Accounts (Table V),10718,15633
+2008-03-14,Federal Reserve Account,5144,5002
+2008-03-14,Tax and Loan Note Accounts (Table V),15633,16528
+2008-03-17,Federal Reserve Account,5002,5572
+2008-03-17,Tax and Loan Note Accounts (Table V),16528,29357
+2008-03-18,Federal Reserve Account,5572,4980
+2008-03-18,Tax and Loan Note Accounts (Table V),29357,26120
+2008-03-19,Federal Reserve Account,4980,5364
+2008-03-19,Tax and Loan Note Accounts (Table V),26120,22454
+2008-03-20,Federal Reserve Account,5364,4879
+2008-03-20,Tax and Loan Note Accounts (Table V),22454,24818
+2008-03-21,Federal Reserve Account,4879,6590
+2008-03-21,Tax and Loan Note Accounts (Table V),24818,15005
+2008-03-24,Federal Reserve Account,6590,4880
+2008-03-24,Tax and Loan Note Accounts (Table V),15005,19472
+2008-03-25,Federal Reserve Account,4880,5628
+2008-03-25,Tax and Loan Note Accounts (Table V),19472,13412
+2008-03-26,Federal Reserve Account,5628,4944
+2008-03-26,Tax and Loan Note Accounts (Table V),13412,9188
+2008-03-27,Federal Reserve Account,4944,4891
+2008-03-27,Tax and Loan Note Accounts (Table V),9188,19955
+2008-03-28,Federal Reserve Account,4891,4346
+2008-03-28,Tax and Loan Note Accounts (Table V),19955,15414
+2008-03-31,Federal Reserve Account,4346,5552
+2008-03-31,Tax and Loan Note Accounts (Table V),15414,40587
+2008-04-01,Federal Reserve Account,5552,6613
+2008-04-01,Tax and Loan Note Accounts (Table V),40587,41787
+2008-04-02,Federal Reserve Account,6613,6013
+2008-04-02,Tax and Loan Note Accounts (Table V),41787,45382
+2008-04-03,Federal Reserve Account,6013,3558
+2008-04-03,Tax and Loan Note Accounts (Table V),45382,10856
+2008-04-04,Federal Reserve Account,3558,5759
+2008-04-04,Tax and Loan Note Accounts (Table V),10856,2462
+2008-04-07,Federal Reserve Account,5759,6263
+2008-04-07,Tax and Loan Note Accounts (Table V),2462,4497
+2008-04-08,Federal Reserve Account,6263,5355
+2008-04-08,Tax and Loan Note Accounts (Table V),4497,3387
+2008-04-09,Federal Reserve Account,5355,3437
+2008-04-09,Tax and Loan Note Accounts (Table V),3387,241
+2008-04-10,Federal Reserve Account,3437,4698
+2008-04-10,Tax and Loan Note Accounts (Table V),241,27
+2008-04-11,Federal Reserve Account,4698,3919
+2008-04-11,Tax and Loan Note Accounts (Table V),27,0
+2008-04-14,Federal Reserve Account,3919,5545
+2008-04-14,Tax and Loan Note Accounts (Table V),0,10447
+2008-04-15,Federal Reserve Account,5545,6600
+2008-04-15,Tax and Loan Note Accounts (Table V),10447,14771
+2008-04-16,Federal Reserve Account,6600,4614
+2008-04-16,Tax and Loan Note Accounts (Table V),14771,15727
+2008-04-17,Federal Reserve Account,4614,5737
+2008-04-17,Tax and Loan Note Accounts (Table V),15727,7374
+2008-04-18,Federal Reserve Account,5737,5294
+2008-04-18,Tax and Loan Note Accounts (Table V),7374,11504
+2008-04-21,Federal Reserve Account,5294,6351
+2008-04-21,Tax and Loan Note Accounts (Table V),11504,9600
+2008-04-22,Federal Reserve Account,6351,4519
+2008-04-22,Tax and Loan Note Accounts (Table V),9600,30241
+2008-04-23,Federal Reserve Account,4519,5570
+2008-04-23,Tax and Loan Note Accounts (Table V),30241,44122
+2008-04-24,Federal Reserve Account,5570,5867
+2008-04-24,Tax and Loan Note Accounts (Table V),44122,46715
+2008-04-25,Federal Reserve Account,5867,5170
+2008-04-25,Tax and Loan Note Accounts (Table V),46715,54191
+2008-04-28,Federal Reserve Account,5170,6299
+2008-04-28,Tax and Loan Note Accounts (Table V),54191,72979
+2008-04-29,Federal Reserve Account,6299,7417
+2008-04-29,Tax and Loan Note Accounts (Table V),72979,90736
+2008-04-30,Federal Reserve Account,7417,4955
+2008-04-30,Tax and Loan Note Accounts (Table V),90736,135752
+2008-05-01,Federal Reserve Account,4955,4270
+2008-05-01,Tax and Loan Note Accounts (Table V),135752,98302
+2008-05-02,Federal Reserve Account,4270,5288
+2008-05-02,Tax and Loan Note Accounts (Table V),98302,69603
+2008-05-05,Federal Reserve Account,5288,4133
+2008-05-05,Tax and Loan Note Accounts (Table V),69603,70882
+2008-05-06,Federal Reserve Account,4133,6342
+2008-05-06,Tax and Loan Note Accounts (Table V),70882,62762
+2008-05-07,Federal Reserve Account,6342,5730
+2008-05-07,Tax and Loan Note Accounts (Table V),62762,64538
+2008-05-08,Federal Reserve Account,5730,4218
+2008-05-08,Tax and Loan Note Accounts (Table V),64538,60310
+2008-05-09,Federal Reserve Account,4218,4693
+2008-05-09,Tax and Loan Note Accounts (Table V),60310,43963
+2008-05-12,Federal Reserve Account,4693,4874
+2008-05-12,Tax and Loan Note Accounts (Table V),43963,47240
+2008-05-13,Federal Reserve Account,4874,5409
+2008-05-13,Tax and Loan Note Accounts (Table V),47240,40957
+2008-05-14,Federal Reserve Account,5409,4020
+2008-05-14,Tax and Loan Note Accounts (Table V),40957,36683
+2008-05-15,Federal Reserve Account,4020,2973
+2008-05-15,Tax and Loan Note Accounts (Table V),36683,4730
+2008-05-16,Federal Reserve Account,2973,4691
+2008-05-16,Tax and Loan Note Accounts (Table V),4730,0
+2008-05-19,Federal Reserve Account,4691,4526
+2008-05-19,Tax and Loan Note Accounts (Table V),0,1927
+2008-05-20,Federal Reserve Account,4526,4797
+2008-05-20,Tax and Loan Note Accounts (Table V),1927,13584
+2008-05-21,Federal Reserve Account,4797,4420
+2008-05-21,Tax and Loan Note Accounts (Table V),13584,9677
+2008-05-22,Federal Reserve Account,4420,4825
+2008-05-22,Tax and Loan Note Accounts (Table V),9677,18691
+2008-05-23,Federal Reserve Account,4825,5042
+2008-05-23,Tax and Loan Note Accounts (Table V),18691,17546
+2008-05-27,Federal Reserve Account,5042,5177
+2008-05-27,Tax and Loan Note Accounts (Table V),17546,21560
+2008-05-28,Tax and Loan Note Accounts (Table V),21560,10270
+2008-05-28,Federal Reserve Account,5177,4415
+2008-05-29,Federal Reserve Account,4415,4188
+2008-05-29,Tax and Loan Note Accounts (Table V),10270,14497
+2008-05-30,Federal Reserve Account,4188,4620
+2008-05-30,Tax and Loan Note Accounts (Table V),14497,9282
+2008-06-02,Federal Reserve Account,4620,5217
+2008-06-02,Tax and Loan Note Accounts (Table V),9282,28991
+2008-06-03,Federal Reserve Account,5217,5367
+2008-06-03,Tax and Loan Note Accounts (Table V),28991,1811
+2008-06-04,Federal Reserve Account,5367,5278
+2008-06-04,Tax and Loan Note Accounts (Table V),1811,2334
+2008-06-05,Federal Reserve Account,5278,5439
+2008-06-05,Tax and Loan Note Accounts (Table V),2334,3117
+2008-06-06,Federal Reserve Account,5439,4933
+2008-06-06,Tax and Loan Note Accounts (Table V),3117,1433
+2008-06-09,Federal Reserve Account,4933,4167
+2008-06-09,Tax and Loan Note Accounts (Table V),1433,5556
+2008-06-10,Federal Reserve Account,4167,5166
+2008-06-10,Tax and Loan Note Accounts (Table V),5556,636
+2008-06-11,Tax and Loan Note Accounts (Table V),636,19449
+2008-06-11,Federal Reserve Account,5166,4369
+2008-06-12,Federal Reserve Account,4369,4472
+2008-06-12,Tax and Loan Note Accounts (Table V),19449,124
+2008-06-13,Federal Reserve Account,4472,4555
+2008-06-13,Tax and Loan Note Accounts (Table V),124,6194
+2008-06-16,Federal Reserve Account,4555,7413
+2008-06-16,Tax and Loan Note Accounts (Table V),6194,34158
+2008-06-17,Federal Reserve Account,7413,4763
+2008-06-17,Tax and Loan Note Accounts (Table V),34158,42967
+2008-06-18,Federal Reserve Account,4763,4172
+2008-06-18,Tax and Loan Note Accounts (Table V),42967,43826
+2008-06-19,Federal Reserve Account,4172,4514
+2008-06-19,Tax and Loan Note Accounts (Table V),43826,13398
+2008-06-20,Federal Reserve Account,4514,5560
+2008-06-20,Tax and Loan Note Accounts (Table V),13398,19340
+2008-06-23,Federal Reserve Account,5560,5562
+2008-06-23,Tax and Loan Note Accounts (Table V),19340,32592
+2008-06-24,Federal Reserve Account,5562,4529
+2008-06-24,Tax and Loan Note Accounts (Table V),32592,31258
+2008-06-25,Federal Reserve Account,4529,4208
+2008-06-25,Tax and Loan Note Accounts (Table V),31258,26222
+2008-06-26,Federal Reserve Account,4208,4805
+2008-06-26,Tax and Loan Note Accounts (Table V),26222,16502
+2008-06-27,Federal Reserve Account,4805,5472
+2008-06-27,Tax and Loan Note Accounts (Table V),16502,14744
+2008-06-30,Federal Reserve Account,5472,4978
+2008-06-30,Tax and Loan Note Accounts (Table V),14744,48338
+2008-07-01,Federal Reserve Account,4978,4954
+2008-07-01,Tax and Loan Note Accounts (Table V),48338,11224
+2008-07-02,Federal Reserve Account,4954,4139
+2008-07-02,Tax and Loan Note Accounts (Table V),11224,12327
+2008-07-03,Federal Reserve Account,4139,5370
+2008-07-03,Tax and Loan Note Accounts (Table V),12327,8282
+2008-07-07,Federal Reserve Account,5370,5144
+2008-07-07,Tax and Loan Note Accounts (Table V),8282,13427
+2008-07-08,Federal Reserve Account,5144,5282
+2008-07-08,Tax and Loan Note Accounts (Table V),13427,6587
+2008-07-09,Federal Reserve Account,5282,4355
+2008-07-09,Tax and Loan Note Accounts (Table V),6587,241
+2008-07-10,Federal Reserve Account,4355,4718
+2008-07-10,Tax and Loan Note Accounts (Table V),241,4429
+2008-07-11,Federal Reserve Account,4718,5148
+2008-07-11,Tax and Loan Note Accounts (Table V),4429,737
+2008-07-14,Federal Reserve Account,5148,4024
+2008-07-14,Tax and Loan Note Accounts (Table V),737,1262
+2008-07-15,Federal Reserve Account,4024,4756
+2008-07-15,Tax and Loan Note Accounts (Table V),1262,1230
+2008-07-16,Federal Reserve Account,4756,4036
+2008-07-16,Tax and Loan Note Accounts (Table V),1230,2388
+2008-07-17,Federal Reserve Account,4036,4999
+2008-07-17,Tax and Loan Note Accounts (Table V),2388,3751
+2008-07-18,Federal Reserve Account,4999,5220
+2008-07-18,Tax and Loan Note Accounts (Table V),3751,4648
+2008-07-21,Federal Reserve Account,5220,5696
+2008-07-21,Tax and Loan Note Accounts (Table V),4648,9104
+2008-07-22,Federal Reserve Account,5696,4853
+2008-07-22,Tax and Loan Note Accounts (Table V),9104,13814
+2008-07-23,Federal Reserve Account,4853,6720
+2008-07-23,Tax and Loan Note Accounts (Table V),13814,11053
+2008-07-24,Federal Reserve Account,6720,5660
+2008-07-24,Tax and Loan Note Accounts (Table V),11053,18023
+2008-07-25,Federal Reserve Account,5660,5407
+2008-07-25,Tax and Loan Note Accounts (Table V),18023,15922
+2008-07-28,Federal Reserve Account,5407,4658
+2008-07-28,Tax and Loan Note Accounts (Table V),15922,17702
+2008-07-29,Federal Reserve Account,4658,4848
+2008-07-29,Tax and Loan Note Accounts (Table V),17702,9819
+2008-07-30,Federal Reserve Account,4848,4271
+2008-07-30,Tax and Loan Note Accounts (Table V),9819,11396
+2008-07-31,Federal Reserve Account,4271,5256
+2008-07-31,Tax and Loan Note Accounts (Table V),11396,56300
+2008-08-01,Federal Reserve Account,5256,4831
+2008-08-01,Tax and Loan Note Accounts (Table V),56300,10357
+2008-08-04,Federal Reserve Account,4831,4824
+2008-08-04,Tax and Loan Note Accounts (Table V),10357,15272
+2008-08-05,Federal Reserve Account,4824,4789
+2008-08-05,Tax and Loan Note Accounts (Table V),15272,10520
+2008-08-06,Federal Reserve Account,4789,4798
+2008-08-06,Tax and Loan Note Accounts (Table V),10520,14614
+2008-08-07,Federal Reserve Account,4798,5156
+2008-08-07,Tax and Loan Note Accounts (Table V),14614,10522
+2008-08-08,Federal Reserve Account,5156,4949
+2008-08-08,Tax and Loan Note Accounts (Table V),10522,7191
+2008-08-11,Federal Reserve Account,4949,4422
+2008-08-11,Tax and Loan Note Accounts (Table V),7191,10183
+2008-08-12,Federal Reserve Account,4422,4873
+2008-08-12,Tax and Loan Note Accounts (Table V),10183,5307
+2008-08-13,Federal Reserve Account,4873,4715
+2008-08-13,Tax and Loan Note Accounts (Table V),5307,25373
+2008-08-14,Federal Reserve Account,4715,5004
+2008-08-14,Tax and Loan Note Accounts (Table V),25373,14679
+2008-08-15,Federal Reserve Account,5004,4275
+2008-08-15,Tax and Loan Note Accounts (Table V),14679,830
+2008-08-18,Federal Reserve Account,4275,4695
+2008-08-18,Tax and Loan Note Accounts (Table V),830,10909
+2008-08-19,Federal Reserve Account,4695,5658
+2008-08-19,Tax and Loan Note Accounts (Table V),10909,5687
+2008-08-20,Federal Reserve Account,5658,5177
+2008-08-20,Tax and Loan Note Accounts (Table V),5687,2478
+2008-08-21,Federal Reserve Account,5177,4993
+2008-08-21,Tax and Loan Note Accounts (Table V),2478,5211
+2008-08-22,Federal Reserve Account,4993,4761
+2008-08-22,Tax and Loan Note Accounts (Table V),5211,2478
+2008-08-25,Federal Reserve Account,4761,4847
+2008-08-25,Tax and Loan Note Accounts (Table V),2478,5215
+2008-08-26,Federal Reserve Account,4847,4682
+2008-08-26,Tax and Loan Note Accounts (Table V),5215,10049
+2008-08-27,Federal Reserve Account,4682,4989
+2008-08-27,Tax and Loan Note Accounts (Table V),10049,3275
+2008-08-28,Federal Reserve Account,4989,4863
+2008-08-28,Tax and Loan Note Accounts (Table V),3275,21648
+2008-08-29,Federal Reserve Account,4863,4681
+2008-08-29,Tax and Loan Note Accounts (Table V),21648,2192
+2008-09-02,Federal Reserve Account,4681,4029
+2008-09-02,Tax and Loan Note Accounts (Table V),2192,32434
+2008-09-03,Federal Reserve Account,4029,5606
+2008-09-03,Tax and Loan Note Accounts (Table V),32434,6047
+2008-09-04,Federal Reserve Account,5606,4649
+2008-09-04,Tax and Loan Note Accounts (Table V),6047,5260
+2008-09-05,Federal Reserve Account,4649,4434
+2008-09-05,Tax and Loan Note Accounts (Table V),5260,1177
+2008-09-08,Federal Reserve Account,4434,4570
+2008-09-08,Tax and Loan Note Accounts (Table V),1177,1996
+2008-09-09,Federal Reserve Account,4570,5127
+2008-09-09,Tax and Loan Note Accounts (Table V),1996,16572
+2008-09-10,Federal Reserve Account,5127,5412
+2008-09-10,Tax and Loan Note Accounts (Table V),16572,11285
+2008-09-11,Federal Reserve Account,5412,4175
+2008-09-11,Tax and Loan Note Accounts (Table V),11285,5691
+2008-09-12,Federal Reserve Account,4175,4798
+2008-09-12,Tax and Loan Note Accounts (Table V),5691,12846
+2008-09-15,Federal Reserve Account,4798,5069
+2008-09-15,Tax and Loan Note Accounts (Table V),12846,16124
+2008-09-16,Federal Reserve Account,5069,5440
+2008-09-16,Tax and Loan Note Accounts (Table V),16124,31681
+2008-09-17,Federal Reserve Account,5440,5512
+2008-09-17,Tax and Loan Note Accounts (Table V),31681,32049
+2008-09-18,Federal Reserve Account,5512,5345
+2008-09-18,Supplementary Financing Prog,0,39988
+2008-09-18,Tax and Loan Note Accounts (Table V),32049,6907
+2008-09-19,Federal Reserve Account,5345,5378
+2008-09-19,Supplementary Financing Prog,39988,99971
+2008-09-19,Tax and Loan Note Accounts (Table V),6907,13780
+2008-09-22,Federal Reserve Account,5378,4428
+2008-09-22,Supplementary Financing Prog,99971,159806
+2008-09-22,Tax and Loan Note Accounts (Table V),13780,24733
+2008-09-23,Federal Reserve Account,4428,4535
+2008-09-23,Supplementary Financing Prog,159806,159806
+2008-09-23,Tax and Loan Note Accounts (Table V),24733,23091
+2008-09-24,Federal Reserve Account,4535,5175
+2008-09-24,Supplementary Financing Prog,159806,159806
+2008-09-24,Tax and Loan Note Accounts (Table V),23091,16513
+2008-09-25,Federal Reserve Account,5175,4976
+2008-09-25,Supplementary Financing Prog,159806,199806
+2008-09-25,Tax and Loan Note Accounts (Table V),16513,28644
+2008-09-26,Federal Reserve Account,4976,3899
+2008-09-26,Supplementary Financing Prog,199806,239769
+2008-09-26,Tax and Loan Note Accounts (Table V),28644,25496
+2008-09-29,Federal Reserve Account,3899,5464
+2008-09-29,Supplementary Financing Prog,239769,299491
+2008-09-29,Tax and Loan Note Accounts (Table V),25496,30522
+2008-09-30,Federal Reserve Account,5464,32988
+2008-09-30,Supplementary Financing Prog,299491,299491
+2008-09-30,Tax and Loan Note Accounts (Table V),30522,39129

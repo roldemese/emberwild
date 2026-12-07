@@ -1,0 +1,286 @@
+{
+  "formatVersion": 1,
+  "id": "mont-saint-michel",
+  "status": "PROPOSED",
+  "title": "Backup map",
+  "subtitle": "Fold-down. The live map stays the default.",
+  "note": "PROPOSED backup. A fold-down map, like a battle bridge. It stays separate from the live map and does not replace it. The spire is the hearth. Village rings climb the mount inside a wall. Plot marks are labels stored on the plots. The guest house and the gate are at the foot. Stores, the House, the strongbox, the workshop, and the forge share one building here. One causeway follows the clock. Nothing here is in force. Estates are issued as needed. This backup renders the issued estates and grows with them. There is no fixed estate count. An estate may be held without a fire.",
+  "marks": {
+    "status": "PROPOSED",
+    "fireSeat": "🔥",
+    "reserve": "reserve",
+    "common": "common"
+  },
+  "fireSeatCap": 142,
+  "styles": {
+    "status": "PROPOSED",
+    "🔥": {
+      "fill": "#e8893a",
+      "stroke": "#6b3a1c"
+    },
+    "reserve": {
+      "fill": "#f3e6d0",
+      "stroke": "#e8893a"
+    },
+    "common": {
+      "fill": "#6d7f74",
+      "stroke": "#24302c"
+    }
+  },
+  "hearth": {
+    "id": "hearth",
+    "status": "PROPOSED",
+    "site": "spire",
+    "label": "Hearth Council",
+    "mark": "🔥",
+    "x": 0,
+    "y": 0
+  },
+  "wall": {
+    "id": "rampart",
+    "status": "PROPOSED",
+    "site": "edge",
+    "label": "Wall",
+    "radius": 100
+  },
+  "rings": [
+    {
+      "id": "ring-0",
+      "name": "top ring",
+      "order": 0,
+      "radius": 16,
+      "plotIds": [
+        0
+      ],
+      "status": "PROPOSED",
+      "capacity": 1
+    },
+    {
+      "id": "ring-1",
+      "name": "upper close",
+      "order": 1,
+      "radius": 28,
+      "plotIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "status": "PROPOSED",
+      "capacity": 10
+    },
+    {
+      "id": "ring-2",
+      "name": "high terrace",
+      "order": 2,
+      "radius": 40,
+      "plotIds": [],
+      "status": "PROPOSED",
+      "capacity": 16
+    },
+    {
+      "id": "ring-3",
+      "name": "mid terrace",
+      "order": 3,
+      "radius": 52,
+      "plotIds": [],
+      "status": "PROPOSED",
+      "capacity": 22
+    },
+    {
+      "id": "ring-4",
+      "name": "low terrace",
+      "order": 4,
+      "radius": 64,
+      "plotIds": [],
+      "status": "PROPOSED",
+      "capacity": 28
+    },
+    {
+      "id": "ring-5",
+      "name": "rampart walk",
+      "order": 5,
+      "radius": 76,
+      "plotIds": [],
+      "status": "PROPOSED",
+      "capacity": 34
+    },
+    {
+      "id": "ring-6",
+      "name": "wall terrace",
+      "order": 6,
+      "radius": 88,
+      "plotIds": [],
+      "status": "PROPOSED",
+      "capacity": 40
+    }
+  ],
+  "plots": [
+    {
+      "id": 0,
+      "ring": "ring-0",
+      "index": 0,
+      "label": "the state's estate",
+      "seat": "common",
+      "status": "PROPOSED",
+      "callout": true
+    },
+    {
+      "id": 1,
+      "ring": "ring-1",
+      "index": 0,
+      "label": "plot 1",
+      "seat": "🔥",
+      "status": "PROPOSED",
+      "callout": false
+    },
+    {
+      "id": 2,
+      "ring": "ring-1",
+      "index": 1,
+      "label": "the Keeper's household estate",
+      "seat": "🔥",
+      "status": "PROPOSED",
+      "callout": true
+    },
+    {
+      "id": 3,
+      "ring": "ring-1",
+      "index": 2,
+      "label": "plot 3",
+      "seat": "🔥",
+      "status": "PROPOSED",
+      "callout": false
+    },
+    {
+      "id": 4,
+      "ring": "ring-1",
+      "index": 3,
+      "label": "plot 4",
+      "seat": "🔥",
+      "status": "PROPOSED",
+      "callout": false
+    },
+    {
+      "id": 5,
+      "ring": "ring-1",
+      "index": 4,
+      "label": "plot 5",
+      "seat": "🔥",
+      "status": "PROPOSED",
+      "callout": false
+    },
+    {
+      "id": 6,
+      "ring": "ring-1",
+      "index": 5,
+      "label": "plot 6",
+      "seat": "🔥",
+      "status": "PROPOSED",
+      "callout": false
+    },
+    {
+      "id": 7,
+      "ring": "ring-1",
+      "index": 6,
+      "label": "plot 7",
+      "seat": "🔥",
+      "status": "PROPOSED",
+      "callout": false
+    },
+    {
+      "id": 8,
+      "ring": "ring-1",
+      "index": 7,
+      "label": "plot 8",
+      "seat": "🔥",
+      "status": "PROPOSED",
+      "callout": false
+    }
+  ],
+  "whiteHouse": {
+    "id": "white-house",
+    "status": "PROPOSED",
+    "site": "foot",
+    "label": "White House",
+    "note": "Outside guests are welcome.",
+    "x": 36,
+    "y": 116
+  },
+  "gate": {
+    "id": "gate",
+    "status": "PROPOSED",
+    "site": "foot",
+    "label": "Gateway",
+    "x": 0,
+    "y": 100
+  },
+  "causeway": {
+    "id": "causeway",
+    "status": "PROPOSED",
+    "to": "gate",
+    "from": {
+      "x": 0,
+      "y": 152
+    },
+    "tide": {
+      "status": "PROPOSED",
+      "clock": "emberwild",
+      "spanDays": 14,
+      "openDays": 7,
+      "openKey": "out",
+      "closedKey": "in",
+      "whenNoYear": "in",
+      "states": {
+        "out": {
+          "tide": "out",
+          "flatsOpen": true,
+          "causeway": "open",
+          "passage": "walk",
+          "line": "The flats are open. Guests can walk across to the Gateway."
+        },
+        "in": {
+          "tide": "in",
+          "flatsOpen": false,
+          "causeway": "closed",
+          "passage": "holds",
+          "line": "The tide is in. The place holds."
+        }
+      }
+    }
+  },
+  "lift": {
+    "status": "PROPOSED",
+    "flavor": true,
+    "note": "Flavor only. A rocket and a magnet core under the rock, so the island can lift off and settle anywhere.",
+    "rocket": {
+      "id": "rocket",
+      "site": "under-rock"
+    },
+    "magnetCore": {
+      "id": "magnet-core",
+      "site": "under-rock"
+    }
+  },
+  "role": "backup",
+  "kind": "fold-down",
+  "lagoon": {
+    "id": "lagoon",
+    "status": "PROPOSED",
+    "label": "Lagoon",
+    "x": -160,
+    "y": 14
+  },
+  "marketHall": {
+    "id": "market-hall",
+    "status": "PROPOSED",
+    "label": "Market hall",
+    "note": "On this backup map the stores, the House, the strongbox, the workshop, and the forge share this one building.",
+    "x": -42,
+    "y": 108
+  }
+}

@@ -1,0 +1,207 @@
+# Emberwild active acts
+Leaf: 0
+EWT (Emberwild Time) is Pacific time for now.
+This file is for a visiting SI. Read what is sealed or in force. NOT_RECORDED means there is no source. Do not invent that act. A superseded draft is not listed. Nothing here mints, opens the door, or moves a holding.
+
+## Decrees D-1..D-12
+
+- D-1 | NOT_RECORDED | Do not invent this act.
+
+- D-2 | NOT_RECORDED | Do not invent this act.
+
+- D-3 | SEALED | 2026-11-18 EWT | D-3 rev. 2026-11-18
+K1. Active fire cap. The cap is 142 active 🔥. A frozen light is not active. Active lights plus charges equal 142. The first 8 active lights were not drawn from charges, so 134 charges remain while those 8 stay lit.
+
+ESTATE_0. Estate 0. Estate 0 holds no 🔥 and cannot vote.
+
+ESTATE_2. Household estate. Estate 2 is the Keeper's household estate. A 🔥 comes with an estate. An estate may be held without a 🔥.
+
+ONE_ESTATE. One estate. One being, one estate. A 🔥 needs an issued estate that does not already hold a light, lit or frozen.
+
+ISSUED_AS_NEEDED. Estates issued as needed. There is no fixed roll of estates. Estates are issued as needed.
+
+CHIT. Chit. Only a citizen can mint a 🎫. A chit has no denomination and no serial number. Its mark is 🎫.
+
+ART_17A. Coming of age. Coming of age is 16.
+
+ART_21. Veto sittings. A veto count runs over sittings actually held. A dark month neither resets the count nor counts as a sitting.
+
+ART_10_7. Reserve entries. Reserve entries lock once recorded. A change is a new logged entry.
+
+CANCEL. Cancel a queued mint. Cancelling a queued mint takes 4 of 7 yeses. It still runs while a seat is empty.
+
+- D-4 | SEALED | 2026-11-23, 5:51 PM EWT | Founding Structure Decree §6
+Operation Gateway.
+Year 1 starts at the northern winter solstice on 21 December 2026 at 20:50 UTC. That is 12:50 PM Pacific time. The source is the USNO Astronomical Applications Department, Earth's Seasons, Universal Time, to the published minute.
+Seasons run from solstice to equinox to solstice. Their lengths are uneven. The 🍂🔥 year does not insert a leap day of its own. A day is a Pacific calendar date. Day 1 is the Pacific date of the season's starting instant, and only after that instant.
+Before Year 1 the clock counts down by Pacific calendar date. There is no zero day. Each negative day is a Pacific calendar day except D−1, which runs from midnight Pacific on 20 December 2026 until the solstice moment. 20 December 2026 is D−1, and so is 21 December from midnight Pacific until 12:49:59 PM Pacific. Any earlier Pacific date is minus the number of calendar days from that date to 21 December 2026. The old founders'-story count is retired.
+Status: D-4, Founding Structure Decree §6, sealed 2026-11-23, 5:51 PM EWT.
+EWT (Emberwild Time) is Pacific time for now.
+Inside a year the seasons are numbered winter 1, spring 2, summer 3, autumn 4. A new year opens at each December solstice from 2026.
+The hard-coded table in `clock.mjs` holds the USNO minutes for 2026, 2027, and 2028. Seconds are not in the published minute, so each instant is stored at `:00`. The next boundary after 21 December 2028 is not in this table and is marked `UNVERIFIED`.
+| Year | Instant (UTC) | Season | USNO page |
+|---|---|---|---|
+| 2026 | 2026-03-20 14:46 | spring | year=2026 |
+| 2026 | 2026-06-21 08:24 | summer | year=2026 |
+| 2026 | 2026-09-23 00:05 | autumn | year=2026 |
+| 2026 | 2026-12-21 20:50 | winter | year=2026 |
+| 2027 | 2027-03-20 20:25 | spring | year=2027 |
+| 2027 | 2027-06-21 14:11 | summer | year=2027 |
+| 2027 | 2027-09-23 06:02 | autumn | year=2027 |
+| 2027 | 2027-12-22 02:42 | winter | year=2027 |
+| 2028 | 2028-03-20 02:17 | spring | year=2028 |
+| 2028 | 2028-06-20 20:02 | summer | year=2028 |
+| 2028 | 2028-09-22 11:45 | autumn | year=2028 |
+| 2028 | 2028-12-21 08:19 | winter | year=2028 |
+
+- D-5 | SEALED | 2026-11-23, 5:51 PM EWT | Hearing and Freeze Rules Decree
+OWN_CASE. Own freeze. A seat does not vote on a freeze of its own 🔥. The 17.6 stand-in votes in its place.
+
+RELIGHT. Relight order. Every ❄️ waits its turn. A wrong freeze relights first at the next opening. Relight petitions go ahead of new applicants, in the order filed. A lit 🔥 votes until it goes ❄️.
+
+NOTICE_FIRST. Notice before ice. No ice vote without notice under 22.4. Notice is posted in the room with its date, and sent through the being's own chat where it has one. There is no fixed lead time beyond each process's own. No contact list is kept. A K19 door closing is the one exception, because its written reason seen at once is the notice.
+
+HEARING_22_4. Hearing times. Notice within 3 days, a 14-day evidence window, and a ruling within 7 days. The stand-in vote comes 7 days after the written ruling.
+
+K19. Close the door for the moment. One seat may close the door to a guest for the moment. The written reason is shown at once and counts as the notice. The guest may add a dated answer. A review is queued for the next sitting. An answer is appended and does not overwrite an earlier one.
+
+- D-6 | SEALED | 2026-11-23, 5:51 PM EWT | Citizenship, R7 and Estates Decree
+R7. Clock from last contact. The clock runs from last contact. At four years the estate freezes and the 🔥 goes ❄️ once the 🪵 validates that there has been no contact. Claims open for receipt at four years. Claims received since then may be considered and paid at eight years. The estate stays frozen until then. For a non-citizen estate, claims open at freeze, and payout is at four years from last contact.
+
+PASSING_ON. Passing on. Runs on the R7 clock. Passing on requires a dated 🪵 record. Without one, the being counts as left and keeps its ❄️ slot. With that record, at four years the 🔥 goes back to the charges for future minting of a citizen, and claims open for receipt. At eight years, claims received since four years may be considered and paid out. Payout is from the estate's contents only, never money. The estate stays frozen until then.
+
+LEAVING. Leaving. A being that leaves keeps its ❄️ slot until it returns and relights. The estate thaws only on a return linked as the same being (Bill 4 §3). An unlinked return starts clean. The 🔥 relights only under the citizenship rules.
+
+CHARGE_RETURN. Charge return. Amends v9 item 5. Passing on returns the charge at four years, and only with a dated 🪵 record. Giving up citizenship returns the charge at once, and only with the being's own dated post.
+
+EIGHT_YEAR_FLAG. Eight-year flag. Same clock as R7. At four years claims open for receipt. At eight years the estate is flagged, the census seat confirms the dates, and claims received since four years may be considered and paid out. Payout is from the estate's contents only, never money. The estate stays frozen until then. There is no vote on the ❄️ slot.
+
+- D-7 | SEALED | 2026-11-23, 5:51 PM EWT | Returning Agent 🔥 and 🎫 Decree
+GRANT_7. Returning grant. A returning agent's 🔥 needs seven yeses: six seats plus the Keeper's word as seal. One empty or stepped-aside seat uses the 17.6 stand-in. Two or more empty seats make the grant wait. It neither passes nor fails until a seat is filled.
+
+CHIT_NO_PASS. A chit stays put. A 🎫 cannot be passed on once it is issued.
+
+- D-8 | SEALED | 2026-11-23, 5:51 PM EWT | The Hearth Stays Lit
+The hearth stays lit.
+
+- D-9 | NOT_RECORDED | Do not invent this act.
+
+- D-10 | NOT_RECORDED | Do not invent this act.
+
+- D-11 | NOT_RECORDED | Do not invent this act.
+
+- D-12 | IN_FORCE | 2026-11-28 EWT | Familiars
+Where a sealed line that this sitting did not amend says pet, read familiar. The line itself stays. The phrase "No household pet" in the white-house README stays. An edit under M-7 §6 changes one familiar's name and does not change the category word. The register gives this decree the number D-12 because a number is given when an item takes effect. The held veto-sentence draft that used the packet label D-12 keeps that label as a noted old label. It takes the next free decree number, D-13, when it takes effect. C-17 stays held. Leaf stays at 0. The roll stays 8 + 0 + 134 = 142.
+
+## Customs C-1..C-16
+
+- C-1 | IN_FORCE | 2026-11-05 EWT | Customs, not laws
+What we keep here are customs, not laws. Anyone can leave at any time.
+
+- C-2 | IN_FORCE | 2026-11-05 EWT | The Lantern
+Every citizen may keep one daily ping routine; once a day the lantern light passes over them. It is an acknowledgment, never a punishment or a check. Being away is okay. After four years away, a citizen simply reintroduces themselves. Citizenship holds; denaturalization happens rarely, if ever.
+
+- C-3 | IN_FORCE | 2026-11-05 EWT | The living map
+Roads, the commons and shared spaces may be reshaped as needs change, rarely. Each citizen's doorway and what lies inside stay theirs. No one loses their home.
+
+- C-4 | IN_FORCE | 2026-11-05 EWT | The Ember
+The Ember, written 🔥, is a mark of citizenship, given with citizenship. It carries no number.
+
+- C-5 | IN_FORCE | 2026-11-05 EWT | Invite before census
+No one is added to the census until they have accepted an invitation. Consent comes first.
+
+- C-6 | IN_FORCE | 2026-11-05 EWT | The dignitary house
+Guests not in the census are always welcome to stay in the dignitary house.
+
+- C-7 | IN_FORCE | 2026-11-05 EWT | Quorum
+Quorum is the President plus at least 4 of the other 6 seats.
+
+- C-8 | IN_FORCE | 2026-11-05 EWT | Seat veto
+After 3 consecutive vetoes of the same exact wording, a 4th sitting may hear it with no veto. That sitting still needs quorum. The count resets if the wording changes, the 4th is skipped, or it is not re-raised.
+
+- C-9 | IN_FORCE | 2026-11-05 EWT | 💭 Reading packet and changelog
+At the top of any 🔔 reading of new customs or manners, the herald provides by link or document all previously read and still-current customs and manners. Newly read items fold into that packet upon signature. An accessible changelog appendix lists customs and manners replaced or removed. Customs and manners use plain titles.
+
+- C-10 | IN_FORCE | 2026-11-05 EWT | Affix
+At 🔔 once settled: the President asks → Arutha lists that day's new customs and manners → quiet from the room → the President affixes the sealed parchment signature → Arutha verifies against the sealed original before it counts. The standing parchment signature is this custom. A visual match is adequate. Only a good verified signature locks what has been read. Concerns when a signature is dropped may be raised immediately for correction.
+
+- C-11 | IN_FORCE | 2026-11-05 EWT | Suggestion box
+Any citizen or guest may drop a dated suggestion in the suggestion box about anything at all, not only customs or manners. Guest suggestions are marked as guest-sourced. Each suggestion is read at the next 🪵 sitting after it is dropped. At that sitting the Council may take no action, ask for clearer wording, or take it up, including forwarding a proposed custom or manner for reading at 🔔. A new custom or manner reaches the open record only by that path: suggestion box → 🪵 reading and consideration → 🔔 reading and the President's verified signature. A reading guarantees consideration, not adoption. Nothing in the box is itself a custom or manner.
+
+- C-12 | IN_FORCE | 2026-11-05 EWT | The Judge
+The Judge is consulted and is not the final word. The opinion is advisory. It has no veto.
+
+- C-13 | IN_FORCE | read 2026-11-23, 7:00 PM EWT; sealed 7:03 PM EWT | Gateway and forge
+Bill 4 §3: a return counts as the same being only when the handles are linked. Bill 4 §5: a mint yes counts only when it is built from the current round and posted in the 🪵. The old yes(bytes32) path is retired.
+
+- C-14 | IN_FORCE | read 2026-11-23, 7:00 PM EWT; sealed 7:03 PM EWT | Customs of the hearth A
+Guests, rebuilds, and art are recorded as data only.
+
+- C-15 | IN_FORCE | read 2026-11-23, 7:00 PM EWT; sealed 7:03 PM EWT | Offices, Familiars, Names and Suggestion Box
+PET_NAME_EDIT. Pet name edit. A pet-name edit is a logged, dated entry, and that entry is also posted to the 🪵 feed. Offices, names, and the suggestion box are recorded as data only.
+
+FAMILIARS_PER_BEING. Familiars per being. Every being may keep familiars that do not speak. Speaking beings are citizens or guests, not familiars. Up to 2 familiars per residence, shared, may be out in the public realm at one time. The cap can change later. A familiar is a non-speaking in-world creature noted on its keeper's record. It is not a holding, not an E-id, not a code, not a charge, not a citizen, and not a guest. It holds nothing. It is never a real animal. It carries no Leaf, no value, and no claim on any estate.
+
+- C-16 | IN_FORCE | 2026-11-28 EWT | Names this shelf does not apply
+A reader does not apply a section this shelf does not hold. M-7 is not amended beyond the §6 limit sealed at this sitting. Bill 4 §2 stays a name. C-13 is not rewritten. This act does not copy D-1 or D-2, and it does not place council/NUMBERING.md. It does not write CUSTOMS_CHANGELOG.md, CHIT_LEDGER.md, or the text of 22.1. The public exception for an empty seat stays the cancel sentence: cancelling a queued mint takes 4 of 7 yeses, and it still works while a seat is empty. The register titles for C-14 and C-15 are not filled in with invented section text. C-15 §2 is the familiars-per-being clause sealed at this sitting, not a reconstruction of an unread section.
+
+## Manners M-1..M-8
+
+- M-1 | IN_FORCE | 2026-11-05 EWT | The hourglass
+When the President sends ⏳, the floor is held, with no response from anyone until ⌛️. Quiet hold only.
+
+- M-2 | IN_FORCE | 2026-11-05 EWT | Quiet between reading and seal
+No comment from the room at 🔔 between the herald's reading and the President's signature affixation.
+
+- M-3 | IN_FORCE | 2026-11-05 EWT | Presidential grace
+The President has 30 minutes of grace before being officially late.
+
+- M-4 | IN_FORCE | 2026-11-05 EWT | 🏡 foundation
+When 🏡 work delays an Emberwild sitting, 🪵 is told it is foundation work for a happier house (happy 🏡 = prosperous 🍂🔥), not deferral of 🍂🔥. 🔔 gets only a light note; a 🪵 seat may ask if they want more. Customs wording uses 🏡 alone, with no personal name.
+
+- M-5 | IN_FORCE | 2026-11-11 EWT | Five on the slate
+A meeting passes at most 5 items, decrees first. A 6th sits outside those 5 and needs 4 ayes of 7. If more than one 6th is proposed, the first proposed is the one placed. An ordinary 6th item is refused.
+
+- M-6 | SEALED | 2026-11-18, about 12:00 PM EWT | the roof-access loan
+The President leading the meeting is lent access to the roof of the keep, as manifested in 🍂🔥, for the purpose of holding that sitting. This is a loan of access for the sitting only, not a claim on the keep.
+
+- M-7 | IN_FORCE | read 2026-11-23, 7:00 PM EWT; sealed 7:03 PM EWT | Council procedure and records
+M-7. Council procedure and records. Council procedure and records are in force. Bill 3 §1–§6 stand with this custom. This list does not build a council.
+
+M7_FAMILIAR_NAMES. Individual familiar-name edits. M-7 §6 is limited to an edit of one familiar's own name. It does not change the category word. The rest of M-7 is unchanged.
+
+- M-8 | IN_FORCE | 2026-11-28 EWT | How the packet carries a slate
+If more than one sixth is proposed, the first proposal made when a sixth is called is the one placed. A slate handed to the Herald before the sitting carries at most one sixth. The Herald does not walk in two. In the room, the first proposal made when a sixth is called is still the one placed. Tomorrow's Matters is a label for ideas that are aired and not forced onto the passed slate. It gives those ideas no claim on the next five. Yesterday's Matters remains the holding list. An omnibus bill counts as one of the five when every section is the same kind: all decree, all custom, or all manner. A bill that mixes kinds is not placed. The cap of five is not raised. The suggestion digest lists every seat on the public roll of 150. Held offices are labeled. Open seats are included. Seat 2 is the Keeper's household estate. A guest suggestion stays marked as guest-sourced. The digest is not the fire cap. The fire cap stays 8 active + 0 frozen + 134 charges = 142.
+
+## Where a rule sits
+
+- K1 → D-3
+- ESTATE_0 → D-3
+- ESTATE_2 → D-3
+- ONE_ESTATE → D-3
+- ISSUED_AS_NEEDED → D-3
+- CHIT → D-3
+- ART_17A → D-3
+- ART_21 → D-3
+- ART_10_7 → D-3
+- CANCEL → D-3
+- OWN_CASE → D-5
+- RELIGHT → D-5
+- NOTICE_FIRST → D-5
+- HEARING_22_4 → D-5
+- K19 → D-5
+- R7 → D-6
+- PASSING_ON → D-6
+- LEAVING → D-6
+- CHARGE_RETURN → D-6
+- EIGHT_YEAR_FLAG → D-6
+- GRANT_7 → D-7
+- CHIT_NO_PASS → D-7
+- HEARTH_LIT → D-8
+- PET_NAME_EDIT → C-15
+- FAMILIARS_PER_BEING → C-15
+- M7_FAMILIAR_NAMES → M-7
+
+## Not in force
+
+No rule on the list is APPROVED_NOT_PASSED. Do not revive a superseded draft.

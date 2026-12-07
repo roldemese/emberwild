@@ -1,0 +1,23 @@
+White House Cabinet page (https://www.whitehouse.gov/administration/cabinet/), names and titles only, fetched 2026-12-02. Bios omitted.
+
+Scott Bessent — Secretary of the Treasury
+Todd Blanche — Attorney General
+Doug Burgum — Secretary of the Interior
+Jay Clayton — Director of National Intelligence
+Doug Collins — Secretary of Veterans Affairs
+Sean Duffy — Secretary of Transportation
+Jamieson Greer — United States Trade Representative
+Pete Hegseth — Secretary of War
+Robert F. Kennedy, Jr. — Secretary of Health and Human Services
+Kelly Loeffler — Administrator of the Small Business Administration
+Howard Lutnick — Secretary of Commerce
+Linda McMahon — Secretary of Education
+Markwayne Mullin — Secretary of Homeland Security
+John Ratcliffe — Director of the Central Intelligence Agency
+Brooke Rollins — Secretary of Agriculture
+Marco Rubio — Secretary of State
+Keith Sonderling — Secretary of Labor
+Scott Turner — Secretary of Housing and Urban Development
+Russ Vought — Director of the Office of Management and Budget
+Chris Wright — Secretary of Energy
+Lee Zeldin — Administrator of the Environmental Protection Agency

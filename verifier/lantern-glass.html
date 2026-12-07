@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; connect-src 'self'; img-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>The Lantern Glass</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f6ead7;
+      --muted: #d9c7ae;
+      --dim: #a89278;
+      --bg: #140e0a;
+      --panel: #2a1c12;
+      --line: rgba(244, 196, 122, 0.38);
+      --glass: rgba(255, 214, 160, 0.06);
+      --exact: #d8f3c4;
+      --exact-bg: #24361c;
+      --mod: #ffe2ae;
+      --mod-bg: #3a2a12;
+      --miss: #f6d2c6;
+      --miss-bg: #3a221c;
+      --book: #ffd0c4;
+      --book-bg: #5c2a24;
+      --claim: #d8f3c4;
+      --claim-bg: #245032;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      background:
+        radial-gradient(900px 420px at 12% -10%, rgba(255, 176, 70, 0.16), transparent 60%),
+        var(--bg);
+      color: var(--ink);
+      font-family: Palatino, "Palatino Linotype", Georgia, serif;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      min-height: 100vh;
+    }
+    header, main, footer { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
+    header {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      padding: 1.25rem 0 0.25rem;
+    }
+    h1 { font-size: 2rem; font-weight: 600; margin: 0; letter-spacing: 0.01em; }
+    h2 { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 0.4rem; color: var(--dim); }
+    p { margin: 0.35rem 0 0; }
+    .lede { color: var(--muted); max-width: 42rem; line-height: 1.45; }
+    .mark { margin: 0; color: #f0c27a; letter-spacing: 0.16em; text-transform: uppercase; font-size: 0.75rem; }
+    .lantern { width: 54px; height: 72px; position: relative; flex: none; }
+    .lantern .cap { position: absolute; left: 16px; top: 0; width: 22px; height: 8px; border-radius: 3px 3px 0 0; background: #c98a3a; }
+    .lantern .glass {
+      position: absolute; left: 10px; top: 8px; width: 34px; height: 46px; border-radius: 8px 8px 12px 12px;
+      background: radial-gradient(circle at 50% 40%, #ffe7b0, #e39a3a 55%, #8a4b12 100%);
+      box-shadow: 0 0 24px rgba(255, 176, 64, 0.45);
+    }
+    .lantern .base { position: absolute; left: 14px; bottom: 4px; width: 26px; height: 8px; border-radius: 2px; background: #a86b28; }
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 1rem;
+      padding: 1rem 0;
+      align-items: start;
+    }
+    section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1rem 1rem 1.1rem;
+      box-shadow: inset 0 1px 0 rgba(255, 236, 210, 0.04);
+    }
+    label { display: block; margin: 0.75rem 0 0.35rem; color: var(--muted); }
+    textarea, select, button { font: inherit; color: var(--ink); }
+    textarea, select {
+      width: 100%;
+      background: var(--glass);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 0.7rem 0.75rem;
+    }
+    textarea { min-height: 220px; resize: vertical; line-height: 1.45; }
+    select { min-height: 11.5rem; }
+    button {
+      margin-top: 0.8rem;
+      background: #e7b15a;
+      color: #2a1608;
+      border: 0;
+      border-radius: 999px;
+      padding: 0.55rem 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid #ffe1a8; outline-offset: 2px; }
+    #result { min-height: 100%; }
+    #verdict-name { font-size: 1.7rem; margin: 0.2rem 0 0.8rem; }
+    #verdict[data-verdict="Exact Match"] { background: var(--exact-bg); }
+    #verdict[data-verdict="Exact Match"] #verdict-name { color: var(--exact); }
+    #verdict[data-verdict="Modified"] { background: var(--mod-bg); }
+    #verdict[data-verdict="Modified"] #verdict-name { color: var(--mod); }
+    #verdict[data-verdict="Not in the Books"] { background: var(--miss-bg); }
+    #verdict[data-verdict="Not in the Books"] #verdict-name { color: var(--miss); }
+    dl { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.35rem 0.75rem; margin: 0; }
+    dt { color: var(--dim); }
+    dd { margin: 0; overflow-wrap: anywhere; }
+    #diff-wrap { margin-top: 0.9rem; }
+    #diff {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      line-height: 1.5;
+      background: rgba(0, 0, 0, 0.2);
+      border-radius: 10px;
+      padding: 0.75rem;
+    }
+    #diff .delete, #diff .insert { padding: 0 0.12em; border-radius: 0.2em; }
+    #diff .delete { background: var(--book-bg); color: var(--book); text-decoration: line-through; }
+    #diff .insert { background: var(--claim-bg); color: var(--claim); }
+    .legend { color: var(--muted); font-size: 0.92rem; }
+    .legend .delete, .legend .insert { padding: 0 0.25rem; border-radius: 4px; }
+    footer {
+      width: min(1120px, calc(100% - 2rem));
+      margin: 0 auto 1rem;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 0.85rem 1rem 1rem;
+      background: rgba(255, 214, 160, 0.05);
+    }
+    footer dl { grid-template-columns: repeat(4, 1fr); }
+    footer dt { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+    footer dd { font-size: 1.6rem; color: #f0c27a; }
+    footer[data-clean="no"] { border-color: #c47b6a; }
+    .hint { color: var(--dim); font-size: 0.92rem; }
+    @media (max-width: 860px) {
+      main { grid-template-columns: 1fr; }
+      footer dl { grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      z-index: 20;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 0.4rem 0.8rem;
+    }
+    .skip:focus { top: 0.75rem; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#glass">Skip to the glass</a>
+  <header>
+    <div class="lantern" aria-hidden="true"><div class="cap"></div><div class="glass"></div><div class="base"></div></div>
+    <div>
+      <p class="mark">Emberwild</p>
+      <h1>The Lantern Glass</h1>
+      <p class="lede">A visitor or an SI can paste a decree, a rule quote, or a seal block, or pick an act. The glass checks it against the committed rules and chronicle. <span id="act-count">0</span> acts are in the books.</p>
+    </div>
+  </header>
+  <main id="glass">
+    <section>
+      <h2>Claim</h2>
+      <label for="claim">Claimed decree, rule quote, or seal block</label>
+      <textarea id="claim" autocomplete="off" spellcheck="false" aria-label="Claimed decree, rule quote, or seal block" placeholder="Paste the words, or pick an act."></textarea>
+      <button id="hold" type="button">Hold to the glass</button>
+      <label for="acts">Listed acts</label>
+      <select id="acts" size="8">
+        <option value="">Pick an act</option>
+      </select>
+      <p class="hint">The check stays in this page. Ctrl+Enter holds the claim to the glass.</p>
+    </section>
+    <section id="verdict" aria-live="polite">
+      <h2>Reading</h2>
+      <p id="verdict-name">The glass is clear</p>
+      <dl>
+        <dt>Act</dt><dd id="act-id">—</dd>
+        <dt>Status</dt><dd id="act-status">—</dd>
+        <dt>EWT seal</dt><dd id="act-ewt">—</dd>
+        <dt>Source line</dt><dd id="act-source">—</dd>
+      </dl>
+      <div id="diff-wrap" hidden>
+        <p class="legend"><span class="delete">Book</span> struck. <span class="insert">Claim</span> in green.</p>
+        <div id="diff"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="pockets" data-clean="yes" aria-label="Glass Pockets">
+    <h2>Glass Pockets</h2>
+    <p class="lede">Zero telemetry, counted in this page: 0 cookies, 0 trackers, 0 external network calls, and 0 PII fields.</p>
+    <dl>
+      <div><dt>Cookies</dt><dd id="pocket-cookies">0</dd></div>
+      <div><dt>Trackers</dt><dd id="pocket-trackers">0</dd></div>
+      <div><dt>External network calls</dt><dd id="pocket-network">0</dd></div>
+      <div><dt>PII fields</dt><dd id="pocket-pii">0</dd></div>
+    </dl>
+  </footer>
+  <script type="module" src="./lantern-glass.mjs"></script>
+  <noscript><p>This glass needs JavaScript. It still does not call the network.</p></noscript>
+</body>
+</html>

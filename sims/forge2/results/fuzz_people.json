@@ -1,0 +1,356 @@
+{
+  "shapes": [
+    {
+      "shape": "real names",
+      "result": "FAIL",
+      "detail": "48 posted of 54"
+    },
+    {
+      "shape": "Coptic lookalike of cop",
+      "result": "PASS",
+      "detail": "spelling ⲥⲟⲣ; same skeleton true; Coptic rejected"
+    },
+    {
+      "shape": "Georgian lookalike of soy",
+      "result": "PASS",
+      "detail": "spelling Ⴝჿყ; same skeleton true; Georgian rejected"
+    }
+  ],
+  "falseRejects": [
+    "Han and kana 田中たろう: SIMULATION: one being holds one seat.",
+    "Han and kana 佐藤はな: SIMULATION: one being holds one seat.",
+    "Han and kana 山田けん: SIMULATION: one being holds one seat.",
+    "Han and kana 鈴木みさき: SIMULATION: one being holds one seat.",
+    "Han and kana 高橋ゆい: SIMULATION: one being holds one seat.",
+    "Han and kana 伊藤さくら: SIMULATION: one being holds one seat."
+  ],
+  "rows": [
+    {
+      "group": "Arabic",
+      "name": "محمد",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Arabic",
+      "name": "فاطمة",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Arabic",
+      "name": "أحمد",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Arabic",
+      "name": "علي",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Arabic",
+      "name": "حسن",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Arabic",
+      "name": "نور",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Arabic",
+      "name": "يوسف",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Arabic",
+      "name": "ليلى",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Hebrew",
+      "name": "דוד",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Hebrew",
+      "name": "שרה",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Hebrew",
+      "name": "משה",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Hebrew",
+      "name": "רחל",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Hebrew",
+      "name": "אברהם",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Hebrew",
+      "name": "מרים",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Hebrew",
+      "name": "יוסף",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Hebrew",
+      "name": "חנה",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Devanagari",
+      "name": "अमित",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Devanagari",
+      "name": "प्रिया",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Devanagari",
+      "name": "राहुल",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Devanagari",
+      "name": "अंजलि",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Devanagari",
+      "name": "विकास",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Devanagari",
+      "name": "सुनीता",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Devanagari",
+      "name": "अर्जुन",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Devanagari",
+      "name": "कविता",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Thai",
+      "name": "สมชาย",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Thai",
+      "name": "สมหญิง",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Thai",
+      "name": "วิชัย",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Thai",
+      "name": "นภา",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Thai",
+      "name": "ประเสริฐ",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Thai",
+      "name": "สุดา",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Korean",
+      "name": "김민준",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Korean",
+      "name": "이서연",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Korean",
+      "name": "박지호",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Korean",
+      "name": "최수아",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Korean",
+      "name": "정하늘",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Korean",
+      "name": "한예준",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Chinese",
+      "name": "王伟",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Chinese",
+      "name": "李娜",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Chinese",
+      "name": "张伟",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Chinese",
+      "name": "刘洋",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Chinese",
+      "name": "陈静",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Chinese",
+      "name": "杨帆",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Hiragana",
+      "name": "さくら",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Hiragana",
+      "name": "たろう",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Hiragana",
+      "name": "はな",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Katakana",
+      "name": "サクラ",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Katakana",
+      "name": "タロウ",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Katakana",
+      "name": "ハナ",
+      "result": "posted",
+      "detail": ""
+    },
+    {
+      "group": "Han and kana",
+      "name": "田中たろう",
+      "result": "rejected",
+      "detail": "SIMULATION: one being holds one seat."
+    },
+    {
+      "group": "Han and kana",
+      "name": "佐藤はな",
+      "result": "rejected",
+      "detail": "SIMULATION: one being holds one seat."
+    },
+    {
+      "group": "Han and kana",
+      "name": "山田けん",
+      "result": "rejected",
+      "detail": "SIMULATION: one being holds one seat."
+    },
+    {
+      "group": "Han and kana",
+      "name": "鈴木みさき",
+      "result": "rejected",
+      "detail": "SIMULATION: one being holds one seat."
+    },
+    {
+      "group": "Han and kana",
+      "name": "高橋ゆい",
+      "result": "rejected",
+      "detail": "SIMULATION: one being holds one seat."
+    },
+    {
+      "group": "Han and kana",
+      "name": "伊藤さくら",
+      "result": "rejected",
+      "detail": "SIMULATION: one being holds one seat."
+    }
+  ],
+  "ref": "74722a9",
+  "sha": "74722a932587054a44c815e739cba37e85a9a99d",
+  "result": "FAIL"
+}

@@ -1,0 +1,1 @@
+{"item":14,"seed":20261109,"result":"PASS","onSeat":{"gini":0.0479,"upkeep":250,"retired":0},"atKeep":{"gini":0.9467,"upkeep":3800,"retired":0},"reading":"Moving the open half-Leaf to the Keep makes the seat Gini higher, because empty seats sit at zero."}

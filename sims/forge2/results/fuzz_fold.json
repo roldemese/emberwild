@@ -1,0 +1,120 @@
+{
+  "named": [
+    {
+      "left": "Arnie",
+      "right": "Amie",
+      "skeleton": "arnie",
+      "same": true,
+      "first": "posted",
+      "second": "rejected: SIMULATION: one being holds one seat.",
+      "collide": true
+    },
+    {
+      "left": "Kim",
+      "right": "Kirn",
+      "skeleton": "kirn",
+      "same": true,
+      "first": "posted",
+      "second": "rejected: SIMULATION: one being holds one seat.",
+      "collide": true
+    },
+    {
+      "left": "Carl",
+      "right": "CarI",
+      "skeleton": "carl",
+      "same": true,
+      "first": "posted",
+      "second": "rejected: SIMULATION: one being holds one seat.",
+      "collide": true
+    },
+    {
+      "left": "Ali",
+      "right": "All",
+      "skeleton": "ali",
+      "same": false,
+      "first": "posted",
+      "second": "posted",
+      "collide": false
+    },
+    {
+      "left": "Bill",
+      "right": "BiII",
+      "skeleton": "bill",
+      "same": true,
+      "first": "posted",
+      "second": "rejected: SIMULATION: one being holds one seat.",
+      "collide": true
+    },
+    {
+      "left": "Ian",
+      "right": "lan",
+      "skeleton": "lan",
+      "same": true,
+      "first": "posted",
+      "second": "rejected: SIMULATION: one being holds one seat.",
+      "collide": true
+    }
+  ],
+  "censusCount": 337,
+  "firstCount": 202,
+  "townCount": 138,
+  "censusPairs": [],
+  "namedPairCount": 5,
+  "censusPairCount": 0,
+  "paths": [
+    {
+      "path": "being id 200 chars",
+      "result": "posted"
+    },
+    {
+      "path": "being id blank",
+      "result": "rejected: SIMULATION: a seat needs a being."
+    },
+    {
+      "path": "town name 200 chars",
+      "result": "posted"
+    },
+    {
+      "path": "town name whitespace",
+      "result": "posted"
+    },
+    {
+      "path": "grant series name 200 chars",
+      "result": "posted"
+    },
+    {
+      "path": "grant series name blank",
+      "result": "posted"
+    },
+    {
+      "path": "grant member 200 chars",
+      "result": "rejected: SIMULATION: a steward request id is too long."
+    },
+    {
+      "path": "grant member blank",
+      "result": "rejected: SIMULATION: a steward spend needs the estate's written request ID."
+    },
+    {
+      "path": "request id 129 chars",
+      "result": "rejected: SIMULATION: a steward request id is too long."
+    },
+    {
+      "path": "request id 128 chars",
+      "result": "posted"
+    },
+    {
+      "path": "seat id is a long string",
+      "result": "rejected: SIMULATION: seats run from 1 to 150. Seat 151 and above are rejected."
+    }
+  ],
+  "ref": "3dd89d1",
+  "sha": "3dd89d1b53cc9b06a4d7d9f60bec6e847525344c",
+  "capSkipped": [
+    "being id 200 chars",
+    "town name 200 chars",
+    "town name whitespace",
+    "grant series name 200 chars",
+    "grant series name blank"
+  ],
+  "result": "FAIL"
+}

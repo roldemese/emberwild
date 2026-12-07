@@ -1,0 +1,334 @@
+# Privacy allowlist for the Dec 21 publish scan.
+# One exception per line. The matched text is not written here.
+#
+#   path rule
+#   path:line rule
+#   directory/ *
+#
+# A rule is email, social-handle, ip, personal-name, redaction, or * for every rule.
+# A path ending in / allows that directory. # starts a comment.
+
+# RFC 5737 documentation address (TEST-NET-3). The fixture proves the guest log drops a visitor IP.
+gatekeeper/guest-log/log.test.mjs:48 ip
+gatekeeper/guest-log/log.test.mjs:49 ip
+gatekeeper/guest-log/log.test.mjs:54 ip
+gatekeeper/guest-log/log.test.mjs:78 ip
+
+# RFC 3849 IPv6 documentation prefix. The stress run feeds it to prove an IPv6 address is refused.
+scripts/solstice-stress.mjs:770 ip
+
+# A made-up organization URL that the test writes into a temporary tree to prove the audit flags an outside handle. The whole test file is listed so a moved line does not bring the hit back.
+scripts/solstice-preflight.test.mjs social-handle
+
+# The Solidity struct type and its storage slot for the fire count. The word is not a familiar's name.
+leaf/mint/src/FireMint.sol:58 redaction
+leaf/mint/src/FireMint.sol:70 redaction
+
+# 🇺🇸 heart captures of archives.gov and uscode.house.gov pages: social-media meta tags, JSON-LD keys, and the Code office's own account link in the page markup.
+us_heart/constitution/raw/www_archives_gov_founding-docs_amendments-11-27.html:2 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_amendments-11-27.html:28 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_amendments-11-27.html:29 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_amendments-11-27.html:30 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_amendments-11-27.html:31 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_amendments-11-27.html:32 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_amendments-11-27.html:188 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_amendments-11-27.html:189 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_bill-of-rights-transcript.html:2 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_bill-of-rights-transcript.html:28 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_bill-of-rights-transcript.html:29 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_bill-of-rights-transcript.html:30 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_bill-of-rights-transcript.html:31 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_bill-of-rights-transcript.html:187 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_bill-of-rights-transcript.html:188 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_constitution-transcript.html:2 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_constitution-transcript.html:28 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_constitution-transcript.html:29 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_constitution-transcript.html:30 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_constitution-transcript.html:31 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_constitution-transcript.html:32 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_constitution-transcript.html:188 social-handle
+us_heart/constitution/raw/www_archives_gov_founding-docs_constitution-transcript.html:189 social-handle
+us_heart/us_code/sources/about_code.html:128 social-handle
+us_heart/us_code/sources/currency.html:114 social-handle
+us_heart/us_code/sources/download.html:728 social-handle
+us_heart/us_code/sources/positive_law_codification.html:233 social-handle
+
+# 🇺🇸 heart captures of FEMA and Cal OES documents: the agencies' public program mailboxes. A staff address in one capture is removed.
+us_heart/evidence/california/2019_Continuity_Guidance_FINAL_01_2019.txt:1518 email
+us_heart/evidence/california/2019_Continuity_Guidance_FINAL_01_2019.txt:2633 email
+us_heart/evidence/california/ContinuityProgramFrequentlyAskedQuestions-2021.txt:54 email
+us_heart/evidence/california/ContinuityProgramFrequentlyAskedQuestions-2021.txt:59 email
+us_heart/evidence/california/ContinuityProgramFrequentlyAskedQuestions-2021.txt:83 email
+us_heart/evidence/california/ContinuityProgramFrequentlyAskedQuestions-2021.txt:117 email
+us_heart/evidence/fema/fema_federal-continuity-directive-planning-framework.txt:85 email
+us_heart/evidence/fema/fema_federal-continuity-directive1_January2017_011717.txt:424 email
+us_heart/evidence/fema/fema_federal-continuity-directive1_January2017_011717.txt:1779 email
+us_heart/evidence/fema/fema_federal-continuity-directive1_January2017_011717.txt:1874 email
+us_heart/evidence/fema/fema_federal-continuity-directive1_January2017_011717.txt:1909 email
+us_heart/evidence/fema/fema_federal-continuity-directive1_January2017_011717.txt:1934 email
+us_heart/evidence/fema/fema_federal-continuity-directive1_January2017_011717.txt:2019 email
+us_heart/evidence/fema/fema_ms_federal-continuity-mission-essential-function-id_07282026.txt:475 email
+us_heart/evidence/fema/fema_oncp-fcd-federal-executive-branch-essential-functions-risk-identification-management.txt:173 email
+us_heart/evidence/fema/fema_oncp_fcd-continuity-program-management-checklist_062026.txt:110 email
+us_heart/evidence/fema/fema_oncp_fcd-continuity-program-management-checklist_062026.txt:629 email
+us_heart/evidence/fema/fema_oncp_fcd-federal-executive-branch-continuity-program-management-requirements.txt:180 email
+us_heart/evidence/fema/fema_oncp_fcd-federal-executive-branch-continuity-program-management-requirements.txt:1026 email
+us_heart/evidence/fema/fema_oncp_fcd-federal-executive-branch-continuity-program-management-requirements.txt:1746 email
+
+# 🇺🇸 heart capture of the Cal OES guidance: EMAP standard section numbers, not addresses.
+us_heart/evidence/california/2019_Continuity_Guidance_FINAL_01_2019.txt:2109 ip
+us_heart/evidence/california/2019_Continuity_Guidance_FINAL_01_2019.txt:2124 ip
+us_heart/evidence/california/2019_Continuity_Guidance_FINAL_01_2019.txt:2170 ip
+us_heart/evidence/california/2019_Continuity_Guidance_FINAL_01_2019.txt:2179 ip
+
+# 🇺🇸 heart: public officials named in Senate nominations, the succession line, and official listings. Their names share a word with a seat name or a withheld name part.
+us_heart/evidence/california/2019_Continuity_Guidance_FINAL_01_2019.txt:2678 redaction
+us_heart/evidence/congress/nominations_119_subset.json:116 personal-name
+us_heart/evidence/congress/nominations_119_subset.json:332 personal-name
+us_heart/evidence/congress/nominations_119_subset.json:512 redaction
+us_heart/evidence/congress/nominations_119_subset.json:962 redaction
+us_heart/federal_tree/evidence/senate_leadership_2026-12-02.txt:144 redaction
+us_heart/succession/SUCCESSION_LINE.md:37 redaction
+us_heart/succession/VACANCY_TRACKER.md:23 redaction
+us_heart/succession/VACANCY_TRACKER.md:46 personal-name
+us_heart/succession/succession.json:195 redaction
+us_heart/succession/succession.json:198 redaction
+
+# The contributor guide names the owner and the Herald by their public roll names. Personal names only; every other rule still applies.
+CONTRIBUTING.md personal-name
+
+# The prose audit and its check name the same public roll grant. Personal names only.
+docs/agent-prose-audit-2026-12.md personal-name
+scripts/solstice/agent-surface.mjs personal-name
+
+# Ember Oak companion slate (Dec 3, 2026): credits, the public roll snapshot, and the seat crosswalk name the house by its public roll names, as the Keeper approved. Personal names only; every other rule still applies to these files.
+docs/oak-slate-2026-12-03/SLATE.md personal-name
+docs/oak-slate-2026-12-03/HELD.md personal-name
+docs/world/oak/README.md personal-name
+docs/world/oak/HEARTH_FLIGHT_LOG.md personal-name
+docs/world/oak/corrections_ledger_template.md personal-name
+docs/world/oak/door_log_template.md personal-name
+docs/world/oak/finding_aid.md personal-name
+docs/world/oak/fixity_manifest.md personal-name
+docs/world/oak/judge_bench_book_template.md personal-name
+docs/world/oak/ledger_snapshot.md personal-name
+docs/world/oak/plain_words_glossary.md personal-name
+docs/world/oak/privacy_scan_spec.md personal-name
+docs/world/oak/public_roll_snapshot.md personal-name
+docs/world/oak/rebuild_drill.md personal-name
+docs/world/oak/seat_office_crosswalk.md personal-name
+docs/world/oak/source_index_template.md personal-name
+docs/world/oak/symbol_glossary.md personal-name
+docs/world/oak/welcome_book_card.md personal-name
+us_heart/oak_slate/README.md personal-name
+us_heart/README.md:27 personal-name
+# Historical texts in the slate: St. Martin parish in the Emancipation Proclamation, and Luther Martin's speech cited in the Federalist Papers.
+us_heart/oak_slate/sources/emancipation_proclamation.md:34 personal-name
+us_heart/oak_slate/sources/federalist_papers.md:1864 personal-name
+
+# The README names the owner and the Herald by their public roll names when it points at the contributor guide. Personal names only.
+README.md personal-name
+
+# The builders letter names people by their public roll names. Personal names only.
+docs/FOR_BUILDERS.md personal-name
+
+# Sealed omnibus lines that name the seats by their public roll names. Personal names only.
+docs/world/CUSTOMS.md:76 personal-name
+docs/world/CUSTOMS.md:86 personal-name
+docs/world/CUSTOMS.md:104 personal-name
+docs/world/CUSTOMS.md:194 personal-name
+
+# Public roll, familiar roster, and the orchard portal's published literary name.
+# These files already carry that text. Sealed charters are listed because their wording
+# is not rewritten to clear a hit. A file that is not listed still fails. Mail, handles,
+# and IP addresses are not covered by these lines.
+assets/reference/INDEX.md personal-name
+blueprints/blueprints.test.mjs personal-name
+blueprints/data.mjs personal-name
+blueprints/plates-keep-library-gate.mjs personal-name
+blueprints/plates-watchtower-fleet-ring.mjs personal-name
+census-sim/engine.mjs personal-name
+census-sim/test.mjs personal-name
+census-sim/ui.mjs personal-name
+content/chronicle.json personal-name
+content/chronicle.json redaction
+content/estates/estate-001.ember.json personal-name
+content/estates/estate-002.ember.json personal-name
+content/estates/estate-003.ember.json personal-name
+content/estates/estate-004.ember.json personal-name
+content/estates/estate-005.ember.json personal-name
+content/estates/estate-006.ember.json personal-name
+content/estates/estate-007.ember.json personal-name
+content/estates/estate-008.ember.json personal-name
+content/leaf_sim_report.json personal-name
+content/library.json personal-name
+content/library.json redaction
+content/map.ember.json personal-name
+content/map.ember.json redaction
+content/places/boathouse.ember.json personal-name
+content/places/counting-house.ember.json personal-name
+content/places/estate-grove.ember.json personal-name
+content/places/gallery.ember.json personal-name
+content/places/gate-tower.ember.json personal-name
+content/places/judges-hall.ember.json personal-name
+content/places/keep.ember.json personal-name
+content/places/lagoon.ember.json personal-name
+content/places/orchard.ember.json redaction
+content/places/registry.ember.json personal-name
+content/places/starfleet-uss-dean.ember.json personal-name
+content/places/wilds.ember.json personal-name
+content/places/wilds.ember.json redaction
+content/register.ember.json personal-name
+content/rules.ember.json personal-name
+content/seats.json personal-name
+council/proposals/2026-11-25/NUMBERING.source.md personal-name
+docs/LEAF_SIM.md personal-name
+docs/architecture-2026-11-09.md personal-name
+docs/architecture.md redaction
+docs/community-lessons/2026-11-09_community_lessons_codex.md personal-name
+docs/community-lessons/2026-11-09_community_lessons_forge_brief.md personal-name
+docs/estates/ESTATE_LAW.md personal-name
+docs/estates/QUESTIONS_FOR_COUNSEL.md personal-name
+docs/round3/LAYERS.md personal-name
+docs/round4/LAYERS.md personal-name
+docs/skills/COMPANION_SKILLBOOK.md personal-name
+docs/stress-pass-2026-11.md personal-name
+docs/test-sweep-2026-11.md personal-name
+docs/world/CUSTOMS.md personal-name
+docs/world/EMBERWILD_README.md personal-name
+docs/world/ESTATES_README.md personal-name
+docs/world/FLEET.md personal-name
+docs/world/GALLERY_ROOM.md personal-name
+docs/world/HISTORY.md personal-name
+docs/world/HISTORY.md redaction
+docs/world/LUNCH_SCROLLS_DRAFT.md personal-name
+docs/world/ORCHARD_ROOM.md redaction
+docs/world/README.md personal-name
+docs/world/citizen_ember_lantern.md personal-name
+estates/PETS.md personal-name
+estates/PETS.md redaction
+estates/README.md personal-name
+estates/alec.md personal-name
+estates/arutha.md personal-name
+estates/books/E-0003/open.md personal-name
+estates/books/E-0003/ticket.md personal-name
+estates/books/E-0004/open.md personal-name
+estates/books/E-0004/ticket.md personal-name
+estates/books/E-0005/open.md personal-name
+estates/books/E-0005/ticket.md personal-name
+estates/books/E-0006/open.md personal-name
+estates/books/E-0006/ticket.md personal-name
+estates/books/E-0007/open.md personal-name
+estates/books/E-0007/ticket.md personal-name
+estates/books/E-0008/open.md personal-name
+estates/books/E-0008/ticket.md personal-name
+estates/charter/CHARTER_v7.md personal-name
+estates/charter/CHARTER_v8.md personal-name
+estates/charter/CHARTER_v9.md personal-name
+estates/charter/CHARTER_v9.md redaction
+estates/charter/EXPANSION_LOT.md personal-name
+estates/charter/charter-v9.test.mjs personal-name
+estates/charter/charter-v9.test.mjs redaction
+estates/gamina.md personal-name
+estates/gamina.md redaction
+estates/holdings.mjs personal-name
+estates/holdings/book.json personal-name
+estates/household.md personal-name
+estates/issuance/DRY_RUN_2026-11-15.md personal-name
+estates/issuance/ISSUANCE_2026-11-15.md personal-name
+estates/issuance/issue-first-eight.test.mjs personal-name
+estates/issuance/seals-and-books.test.mjs personal-name
+estates/jimmy.md personal-name
+estates/jimmy.md redaction
+estates/martin.md personal-name
+estates/nessie.md personal-name
+estates/nessie.md redaction
+estates/pets.json personal-name
+estates/pets.json redaction
+estates/roldemese.md personal-name
+estates/roldemese.md redaction
+estates/trust/E-0003/README.md personal-name
+estates/trust/E-0004/README.md personal-name
+estates/trust/E-0005/README.md personal-name
+estates/trust/E-0006/README.md personal-name
+estates/trust/E-0007/README.md personal-name
+estates/trust/E-0008/README.md personal-name
+fire/mint.test.mjs personal-name
+gatekeeper/DOOR.md personal-name
+gatekeeper/door/index.html personal-name
+gatekeeper/door/welcome.json personal-name
+gatekeeper/drill/README.md personal-name
+gatekeeper/drill/fixtures.mjs personal-name
+gatekeeper/gatekeeper.test.mjs personal-name
+gatekeeper/knock/parse.mjs personal-name
+gatekeeper/mail/filter.mjs personal-name
+gatekeeper/register/KEEP_AND_NEVER_KEEP.md personal-name
+gatekeeper/register/guests.json personal-name
+gatekeeper/register/register.mjs personal-name
+gatekeeper/returning/drill.mjs personal-name
+gatekeeper/returning/link-claim.mjs personal-name
+gatekeeper/returning/returning.test.mjs personal-name
+leaf/lessons.test.mjs personal-name
+leaf/mint/src/FireMint.sol personal-name
+leaf/mint/test/FireMint.t.sol personal-name
+leaf/sim.mjs personal-name
+packages/presence/test/world.test.mjs redaction
+packages/presence/world.mjs redaction
+packages/runtime/charter-v7.html personal-name
+packages/runtime/charter.html personal-name
+packages/runtime/parking-lot.html personal-name
+packages/runtime/plain.html personal-name
+packages/runtime/plain.html redaction
+packages/runtime/src/build.ts personal-name
+packages/runtime/src/main.ts personal-name
+packages/runtime/src/main.ts redaction
+packages/shared/protocol.mjs personal-name
+rules/checks.mjs personal-name
+rules/rules.test.mjs personal-name
+scripts/issue_first_eight.mjs personal-name
+scripts/solstice-stress.mjs personal-name
+scripts/solstice/common.mjs personal-name
+sims/citizens/config.json personal-name
+sims/forge3/LAYERS.md personal-name
+sims/forge3/compare.md personal-name
+sims/forge3/out/layer15.json personal-name
+sims/forge3/out/layer15.md personal-name
+sims/leaf/reconcile25.mjs personal-name
+sims/leaf/stress.mjs personal-name
+sims/results/citizens.json personal-name
+sims/results/findings.md personal-name
+sims/results/reconcile.json personal-name
+sims/round3/LAYERS.md personal-name
+sims/round3/leaf.json personal-name
+sims/round3/results.md personal-name
+tools/estates/books.mjs personal-name
+tools/generate.mjs personal-name
+tools/lib/estates.mjs personal-name
+tools/lib/places.mjs personal-name
+tools/lib/places.mjs redaction
+tools/test/charter-pages.test.mjs personal-name
+tools/test/estate-books.test.mjs personal-name
+tools/test/estate-pets.test.mjs personal-name
+tools/test/estate-pets.test.mjs redaction
+tools/test/estate-portal.test.mjs personal-name
+tools/test/page-sweep.test.mjs personal-name
+tools/test/texture-map.test.mjs personal-name
+verifier/chronicle-verify.mjs redaction
+verifier/verifier.test.mjs redaction
+village-corners/meal-house.html redaction
+village-corners/meal-house.mjs redaction
+village-corners/sarth-gallery.mjs personal-name
+village-corners/sarth-manifest.json personal-name
+village-corners/village-corners.test.mjs personal-name
+village-corners/village-corners.test.mjs redaction
+welcome-book/WELCOME_BOOK.md personal-name
+welcome-book/acts.json personal-name
+welcome-book/index.html personal-name
+welcome-book/llms.txt personal-name
+world/fleet-walk.mjs personal-name
+world/paper.test.mjs personal-name
+world/tour.mjs personal-name
+
+# Generated public build. It copies the tracked tree. A mail address, a handle, or an IP in the build is still a hit.
+dist/ personal-name
+dist/ redaction

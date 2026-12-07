@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Sarth Gallery</title>
+  <style>
+    :root {
+      --ink: #241e19;
+      --muted: #6e6258;
+      --wall: #e7e1d6;
+      --paper: #f7f3ec;
+      --frame: #3a2e26;
+      --line: #d9d0c3;
+      --brass: #8a7044;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255, 250, 242, 0.7), transparent 36%),
+        var(--wall);
+      font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+      line-height: 1.45;
+    }
+    a { color: var(--frame); }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    button:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+    .wrap { width: min(1200px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 48px; }
+    .eyebrow { margin: 0 0 6px; letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.74rem; color: var(--muted); }
+    h1 { margin: 0; font-weight: 500; font-size: clamp(2.2rem, 5vw, 4rem); letter-spacing: -0.03em; }
+    .lede { max-width: 38rem; color: var(--muted); }
+    .room { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 28px; align-items: start; }
+    .index-card, .view { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; }
+    .index-card { padding: 14px 10px 10px; max-height: 78vh; overflow: auto; }
+    .index-card h2 { margin: 0 12px 8px; font-size: 0.95rem; font-weight: 500; }
+    #wall-index { list-style: none; margin: 0; padding: 0; }
+    #wall-index button {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      border-left: 2px solid transparent;
+      padding: 8px 12px;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    #wall-index button[aria-current="true"] { border-left-color: var(--brass); background: #fff; }
+    #wall-index small { color: var(--muted); white-space: nowrap; }
+    .view { padding: 18px; }
+    .frame {
+      background: var(--frame);
+      padding: 14px;
+      border-radius: 4px;
+      cursor: zoom-in;
+    }
+    .frame img {
+      display: block;
+      width: 100%;
+      height: min(46vh, 480px);
+      object-fit: contain;
+      background: #14110f;
+    }
+    .placard { max-width: 36rem; padding-top: 14px; }
+    .placard h2 { margin: 0; font-size: 1.8rem; font-weight: 500; }
+    .kicker { margin: 0; letter-spacing: 0.16em; text-transform: uppercase; font-size: 0.72rem; color: var(--muted); }
+    .seat { margin: 6px 0 0; font-size: 1.05rem; }
+    .date, .file { margin: 2px 0 0; color: var(--muted); }
+    .tools { display: flex; gap: 8px; align-items: center; margin: 12px 0; }
+    .tools button, .glass button {
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 12px;
+    }
+    #wall-count { color: var(--muted); }
+    .help, footer { color: var(--muted); }
+    footer { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+    .glass {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: #14110e;
+      z-index: 4;
+    }
+    .glass.is-open { display: block; }
+    .glass-bar {
+      position: sticky;
+      top: 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      color: #f6f1ea;
+    }
+    .stage { height: calc(100vh - 64px); overflow: auto; }
+    #zoom-work { display: block; margin: 0 auto; max-width: none; background: transparent; }
+    @media (max-width: 800px) {
+      .room { grid-template-columns: 1fr; }
+      .index-card { max-height: 32vh; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; }
+    }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      z-index: 20;
+      background: var(--ink);
+      color: var(--paper);
+      padding: 0.4rem 0.8rem;
+    }
+    .skip:focus { top: 0.75rem; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#gallery">Skip to the gallery</a>
+  <div class="wrap" id="sarth-gallery">
+    <header>
+      <p class="eyebrow">Customs of the Hearth A · The Sarth Gallery</p>
+      <h1>Art before the venue</h1>
+      <p class="lede">The room is quiet so the work stays first. Each public file is recorded as data: title, artist or seat, and date. Oldest by the door. Leaf stays at 0.</p>
+    </header>
+    <main id="gallery">
+    <p class="help">Arrow keys walk the wall. Enter opens the glass. Plus and minus zoom the original file. Escape closes it. Zero returns to fit.</p>
+    <div class="room">
+      <nav class="index-card" aria-labelledby="index-title">
+        <h2 id="index-title">Oldest by the door</h2>
+        <ol id="wall-index"></ol>
+      </nav>
+      <section class="view" aria-live="polite">
+        <div class="tools">
+          <button type="button" id="zoom-in">Zoom</button>
+          <button type="button" id="zoom-out">Reduce</button>
+          <span id="wall-count"></span>
+        </div>
+        <div class="frame" id="frame" tabindex="0" role="button" aria-label="Open lossless zoom">
+          <img id="work" alt="">
+        </div>
+        <figcaption id="placard" class="placard"></figcaption>
+      </section>
+    </div>
+    <noscript>
+      <p>The Sarth Gallery hangs the public wall list from the repo. Art before the venue. No feed.</p>
+    </noscript>
+    </main>
+    <footer>
+      <span>No feed. No outside files. Nothing from a sealed shelf.</span>
+      <a href="./meal-house.html">The Village Familiar Meal-House</a>
+    </footer>
+  </div>
+  <div id="glass" class="glass" aria-hidden="true">
+    <div class="glass-bar">
+      <span>Shown as kept. The file is not recompressed.</span>
+      <button type="button" id="zoom-close">Close</button>
+    </div>
+    <div class="stage">
+      <img id="zoom-work" alt="">
+    </div>
+  </div>
+  <script type="module" src="./sarth-gallery.mjs"></script>
+</body>
+</html>

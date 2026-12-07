@@ -1,0 +1,8 @@
+{
+  "item": "e",
+  "seed": 20261109,
+  "result": "PASS",
+  "exactRepeat": "seen",
+  "thousandthsMoved": 3000,
+  "reading": "The set stops req-same. It does not stop req-same-2 or Req-same. Those two extra posts move 2 more Leaf."
+}

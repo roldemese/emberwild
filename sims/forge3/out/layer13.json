@@ -1,0 +1,77 @@
+{
+  "simulation": true,
+  "label": "SIMULATION",
+  "layer": 13,
+  "title": "Model SSI exclusion",
+  "leaf_issued": 0,
+  "world_leaf": 0,
+  "statute": "UNVERIFIED",
+  "rows": [
+    {
+      "month": 0,
+      "counted": 1600,
+      "nine": 1600,
+      "twelve": 1600
+    },
+    {
+      "month": 1,
+      "counted": 2100,
+      "nine": 1600,
+      "twelve": 1600
+    },
+    {
+      "month": 9,
+      "counted": 2100,
+      "nine": 1600,
+      "twelve": 1600
+    },
+    {
+      "month": 10,
+      "counted": 2100,
+      "nine": 2100,
+      "twelve": 1600
+    },
+    {
+      "month": 12,
+      "counted": 2100,
+      "nine": 2100,
+      "twelve": 1600
+    },
+    {
+      "month": 13,
+      "counted": 2100,
+      "nine": 2100,
+      "twelve": 2100
+    }
+  ],
+  "findings": [
+    {
+      "name": "$1,600 retained, no exclusion",
+      "result": "FAIL",
+      "measured": "month 1 countable $2,100; limit $2,000",
+      "bar": "a retained $500 on $1,600 stays at or under the $2,000 individual limit",
+      "plain": "With no exclusion, the month after receipt is $2,100, which is over $2,000.",
+      "reading": "The household starts at $1,600. The $500 arrives. In the month it arrives it is income, so resources that month stay $1,600. The next month, if the $500 is still there and nothing excludes it, resources are $2,100. 20 CFR 416.1205(c) sets the individual limit at $2,000 from 1 January 1989. $2,100 fails that limit. This is the layer 7 case, run again at the later months.",
+      "warm": "The jar, left alone, is twenty-one hundred dollars the next month. That is over the line that is actually published."
+    },
+    {
+      "name": "nine-month resource window",
+      "result": "PASS",
+      "measured": "month 9 is $1,600; month 10 is $2,100",
+      "bar": "a 9-month disregard keeps the retained credit out of resources through month 9 and not through month 10",
+      "plain": "A nine-month window keeps the household at $1,600 through month 9. Month 10, if the $500 is still there, is $2,100 and fails.",
+      "reading": "The precedent for nine months is 42 U.S.C. 1382b(a)(11), read from the House Office of the Law Revision Counsel text: for the 9-month period beginning after the month of receipt, certain refunds under 26 U.S.C. 24 (child tax credit) and 26 U.S.C. 32 (earned income tax credit), and advance payments under 26 U.S.C. 3507, are excluded from SSI resources. This citizen credit is not one of those refunds. Using nine months for it is a paper copy of the shape, and that copy is UNVERIFIED as law.",
+      "warm": "Nine months of quiet, and then the jar counts. If the money is still sitting there in the tenth month, the published limit sees it."
+    },
+    {
+      "name": "twelve-month resource window",
+      "result": "PASS",
+      "measured": "month 12 is $1,600; month 13 is $2,100",
+      "bar": "a 12-month disregard keeps the retained credit out of resources through month 12 and not through month 13",
+      "plain": "A twelve-month window keeps the household at $1,600 through month 12. Month 13, if the $500 is still there, is $2,100 and fails.",
+      "reading": "The precedent for twelve months is 26 U.S.C. 6409, read from the House text in force through Public Law 119-138 (3 November 2026). A refund, or an advance of a refundable credit, made under title 26 is not income, and is not resources for 12 months from receipt, for any federal program or federally assisted program. The 2013 amendment (Public Law 112-240) is what dropped the old end date. A citizen dividend is not a refund under title 26, so 6409 does not cover it. Copying the twelve months is UNVERIFIED as law. The arithmetic of the copy is the table.",
+      "warm": "Twelve months is the longer quiet. It is still a quiet with an end. The thirteenth month is the same two thousand one hundred if the envelope was not spent."
+    }
+  ],
+  "next": "A month-by-month path for filling the reserve, starting from 27 October 2026, and the 2008 and 2020 tapes if they exist."
+}

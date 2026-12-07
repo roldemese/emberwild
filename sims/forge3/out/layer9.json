@@ -1,0 +1,143 @@
+{
+  "simulation": true,
+  "label": "SIMULATION",
+  "layer": 9,
+  "title": "Named heir and the year-400 refill",
+  "leaf_issued": 0,
+  "world_leaf": 0,
+  "named": [
+    {
+      "year": 400,
+      "issued": 56923500,
+      "spendable": 49847000,
+      "protected": 5076500,
+      "upkeep": 2000000,
+      "top_purse": 400000,
+      "top_share": 0.008024555138724496,
+      "gini": 0.07468386596318066,
+      "claimed": 150,
+      "escrow": 0,
+      "commons": 0,
+      "reseated": 1560,
+      "waiting_deaths": 0,
+      "pace": 1,
+      "named": true,
+      "escrow_leaf": 0.0,
+      "top_leaf": 400.0,
+      "spendable_leaf": 49847.0,
+      "claimed_at": {
+        "400": 150
+      },
+      "claimed_400": 150
+    }
+  ],
+  "heirless": [
+    {
+      "year": 800,
+      "issued": 89187500,
+      "spendable": 2145000,
+      "protected": 83042500,
+      "upkeep": 4000000,
+      "top_purse": 65000,
+      "top_share": 0.030303030303030304,
+      "gini": 0.7088888888888889,
+      "claimed": 65,
+      "escrow": 48230000,
+      "commons": 0,
+      "reseated": 772,
+      "waiting_deaths": 742,
+      "pace": 1,
+      "named": false,
+      "escrow_leaf": 48230.0,
+      "top_leaf": 65.0,
+      "spendable_leaf": 2145.0,
+      "claimed_at": {
+        "400": 65,
+        "800": 65
+      },
+      "claimed_400": 65
+    },
+    {
+      "year": 800,
+      "issued": 122631000,
+      "spendable": 4812000,
+      "protected": 113819000,
+      "upkeep": 4000000,
+      "top_purse": 65000,
+      "top_share": 0.013507896924355778,
+      "gini": 0.4080354668883347,
+      "claimed": 150,
+      "escrow": 112450000,
+      "commons": 0,
+      "reseated": 1800,
+      "waiting_deaths": 1730,
+      "pace": 4,
+      "named": false,
+      "escrow_leaf": 112450.0,
+      "top_leaf": 65.0,
+      "spendable_leaf": 4812.0,
+      "claimed_at": {
+        "400": 150,
+        "800": 150
+      },
+      "claimed_400": 150
+    },
+    {
+      "year": 800,
+      "issued": 122912500,
+      "spendable": 4075000,
+      "protected": 114837500,
+      "upkeep": 4000000,
+      "top_purse": 65000,
+      "top_share": 0.015950920245398775,
+      "gini": 0.4701431492842536,
+      "claimed": 150,
+      "escrow": 113750000,
+      "commons": 0,
+      "reseated": 1800,
+      "waiting_deaths": 1750,
+      "pace": 5,
+      "named": false,
+      "escrow_leaf": 113750.0,
+      "top_leaf": 65.0,
+      "spendable_leaf": 4075.0,
+      "claimed_at": {
+        "400": 150,
+        "800": 150
+      },
+      "claimed_400": 150
+    }
+  ],
+  "named_pace": 1,
+  "heirless_pace": 4,
+  "findings": [
+    {
+      "name": "a named heir keeps the line from ending in a drawer",
+      "result": "PASS",
+      "measured": "pace 1, named heir: escrow 0.0 Leaf, waiting deaths 0, reseated 1560",
+      "bar": "every death in 400 years is reseated the same morning, and escrow is empty",
+      "plain": "With the heir named before they sit, escrow at year 400 is 0.0 Leaf and every death is reseated the same morning.",
+      "reading": "The heir records a child at 30 even though the chair is still the parent's. The parent dies at 80, the child is about 50, and the child already has a child of their own. Layer 3's lineal book, which recorded a birth only for someone already seated, left 22,230 Leaf in escrow because the heir sat past 30 and had no child on the book. This run uses the same paper ages, not a life table. Waiting deaths 0. Reseated deaths 1560. The purse does stack: the richest purse is 400.0 Leaf and spendable Leaf is 49847.0. That stack is the lineal rule doing what it says, across generations, not a sideways gift.",
+      "warm": "Name the grandchild while the parent is still in the chair. The drawer stays empty. The purse, though, carries the years."
+    },
+    {
+      "name": "year-400 chairs under a named heir",
+      "result": "PASS",
+      "measured": "named heir, pace 1: 150 of 150 chairs held at year 400",
+      "bar": "one new claim a year, plus same-morning succession, holds all 150 chairs at year 400",
+      "plain": "A named heir and one new claim a year holds 150 of 150 chairs at year 400.",
+      "reading": "Succession puts the heir in the chair that just emptied, so a death does not ask the slow pace for a refill. The pace of one is only how fast an empty, never-held chair is offered. From year 2 that is one a year, and 150 is reached and then kept, because nobody's death leaves a chair waiting. The pace tried for the named heir is 1.",
+      "warm": "If the heir is already named, the town does not need a faster pace to survive a funeral. It needs the heir in the room."
+    },
+    {
+      "name": "year-400 refill when the line is not named",
+      "result": "PASS",
+      "measured": "no named heir: pace 1 holds 65 at year 400; year 800 still holds 150 at pace 4",
+      "bar": "without a named heir, name the smallest pace that still holds 150 chairs at year 800",
+      "plain": "Without a named heir, one claim a year holds 65 chairs at year 400. The smallest pace in this trial that still holds all 150 at year 800 is 4 a year.",
+      "reading": "Same ages, births recorded only for people already seated, so the line ends and the chair waits. The pace then has to replace the dead as well as fill what was never held. Year 400: 1 \u2192 65, 4 \u2192 150, 5 \u2192 150. Year 800: 1 \u2192 65, 4 \u2192 150, 5 \u2192 150. A stranger seated at 45 dies at 80, and the child who was already born then sits until 80, so a filled chair can be occupied for about 65 years before it waits. One hundred and fifty over 65 is about 2.3 emptyings a year, which is why four did not fall over by year 800 even though a 35-year reign alone would have suggested 4.29. The pace that still shows 150 at year 800 is 4. Pace 1 is the published slow fill, and it is not that number. Year-400 smallest among the trials was 4.",
+      "warm": "If nobody is named, size the refill by the long run, not by a year that has not yet felt every funeral. Naming the heir is the smaller change."
+    }
+  ],
+  "next": "Write one line for the signature morning and one line for a dark month in a veto count. Specs only."
+}

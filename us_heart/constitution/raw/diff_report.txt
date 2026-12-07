@@ -1,0 +1,16 @@
+7623 14698
+14
+('replace', 'its members for disorderly', '[[behaviour]]', 'GPO:behavior')
+('replace', 'indian tribes to establish', '[[an]]', 'GPO:a')
+('replace', 'absolutely necessary for executing', '[[it s]]', 'GPO:its')
+('replace', 'to the revision and', '[[controul]]', 'GPO:control')
+('replace', 'shall appoint ambassadors other', '[[public]]', 'GPO:pub8 this clause has been superseded by amendment xii 9 this clause has been affected by amendment x')
+('replace', 'which the united states', '[[shall]]', 'GPO:will')
+('delete', 'so ratifying the same', '[[the word the being interlined between the seventh and eighth lines of the first page the word thirty being partly written on an erazure in the fifteenth line of the first page the words is tried being interlined between the thirty second and thirty third lines of the first page and the word the being interlined between the forty third and forty fourth lines of the second page attest william jackson secretary]]', 'GPO:')
+('replace', 'seven and of the', '[[independance]]', 'GPO:independence')
+('replace', 'hereunto subscribed our names', '[[g]]', 'GPO:go')
+('replace', 'william few abr baldwin', '[[new hampshire john langdon nicholas gilman massachusetts nathaniel gorham rufus king connecticut wm saml johnson roger sherman new york alexander hamilton new jersey wil livingston david brearley wm paterson jona dayton pennsylvania]]', 'GPO:cprice sewell on prod1pc72 with hearing attest 11 19 dec 10 2007')
+('replace', 'or of the press', '[[or]]', 'GPO:of')
+('replace', 'of counsel for his', '[[defence]]', 'GPO:defense article vii')
+('replace', 'by a vote of', '[[two thirds]]', 'GPO:twothirds')
+('replace', 'years of a term', '[[to]]', 'GPO:of')

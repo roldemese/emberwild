@@ -1,0 +1,3272 @@
+{
+  "name": "The Watchtower Tabletop and Public Threat-Model Codex",
+  "wave": 5,
+  "kind": "public-threat-model",
+  "simulation": true,
+  "deployed": false,
+  "sealedShelf": "not-opened",
+  "codexDate": "2026-11-24",
+  "invariants": {
+    "leaf": 0,
+    "leafMark": "🍂",
+    "e0000": "E-0000",
+    "e0000Chits": 0,
+    "chitMark": "🎫",
+    "activeFire": 8,
+    "charges": 134,
+    "frozenOutsideCap": true,
+    "fireCap": 142,
+    "tieOut": "8 + 0 + 134 = 142",
+    "placeMapCount": 150,
+    "placeMapOpen": 142,
+    "placeMapStatus": "draft-default",
+    "books": "The place-map count and the active-fire cap are different books."
+  },
+  "trustAssumptions": [
+    "This codex reads the public tree. It does not enforce, mint, send a notice, or move a holding.",
+    "The sealed shelf is not opened. A file named from Article 21 and missing here stays missing.",
+    "Article 1A marks D-1 through D-10 as PROPOSED slots. D-4 is partial. D-5 is not adopted as proposed. A disclaimer is a stated boundary, not a proclaimed custom.",
+    "An approved-not-passed draft is not a pass. This replay never turns enforcement on.",
+    "The reference mint is a simulation and is not deployed. Its supply pin is 0.",
+    "The place map's 150 count is a draft default. The sealed active-fire cap is 142. They are different books.",
+    "A suggestion card is a guest drop. It is not a custom and not a manner."
+  ],
+  "acts": [
+    {
+      "id": "D-1",
+      "title": "Not a government",
+      "family": "disclaimer",
+      "status": "disclaimer",
+      "adoption": "stated",
+      "section": "Article 1A",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "not a state, agency, or court."
+      ],
+      "note": "Article 1A marks the disclaimer slots PROPOSED. Decree, citizen, and law are internal words."
+    },
+    {
+      "id": "D-2",
+      "title": "Not a bank or custodian",
+      "family": "disclaimer",
+      "status": "disclaimer",
+      "adoption": "stated",
+      "section": "Article 1A",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "The register is a record."
+      ],
+      "note": "No deposits, custody, exchange, transmission, or interest are stated here."
+    },
+    {
+      "id": "D-3",
+      "title": "No cash value",
+      "family": "disclaimer",
+      "status": "disclaimer",
+      "adoption": "stated",
+      "section": "Article 1A",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "🍂 Leaves (PINNED at 0)"
+      ],
+      "note": "Leaves, chits, and estate shells are stated as records, not as something sold or redeemed."
+    },
+    {
+      "id": "D-4",
+      "title": "Not a probate instrument",
+      "family": "disclaimer",
+      "status": "disclaimer",
+      "adoption": "partial",
+      "section": "Article 1A",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "An internal estate is not a probate estate, legal trust, will, beneficiary designation, or power of attorney."
+      ],
+      "note": "Partial adoption. The proposed will and beneficiary priority is not adopted."
+    },
+    {
+      "id": "D-5",
+      "title": "Parking clause not adopted as proposed",
+      "family": "disclaimer",
+      "status": "disclaimer",
+      "adoption": "not-adopted-as-proposed",
+      "section": "Article 1A",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "not a declaration that customs override law."
+      ],
+      "note": "The operative priority for wills, trusts, court orders, and fiduciaries is not adopted."
+    },
+    {
+      "id": "D-6",
+      "title": "Taxes are yours",
+      "family": "disclaimer",
+      "status": "disclaimer",
+      "adoption": "stated",
+      "section": "Article 1A",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "puts no price on holdings and gives no tax advice."
+      ],
+      "note": "The book does not price a holding and does not give tax advice."
+    },
+    {
+      "id": "D-7",
+      "title": "Not professional advice",
+      "family": "disclaimer",
+      "status": "disclaimer",
+      "adoption": "stated",
+      "section": "Article 1A",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "Nothing here or from companions is legal, financial, investment, or tax advice."
+      ],
+      "note": "A companion voice is not counsel."
+    },
+    {
+      "id": "D-8",
+      "title": "Companions are internal records",
+      "family": "disclaimer",
+      "status": "disclaimer",
+      "adoption": "stated",
+      "section": "Article 1A",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "Do not present an internal order as an external legal instrument."
+      ],
+      "note": "An internal estate is not presented as a legal estate or a companion-owned account."
+    },
+    {
+      "id": "D-9",
+      "title": "Privacy",
+      "family": "disclaimer",
+      "status": "disclaimer",
+      "adoption": "stated",
+      "section": "Article 1A",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "Collect as little as possible."
+      ],
+      "note": "Present in the same article, outside the D-1 through D-8 walk, and still a stated boundary."
+    },
+    {
+      "id": "D-10",
+      "title": "Leaving",
+      "family": "disclaimer",
+      "status": "disclaimer",
+      "adoption": "stated",
+      "section": "Article 1A",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "A retired internal record is never reissued to someone else."
+      ],
+      "note": "Present in the same article. Anyone can leave. A retired record is not reissued."
+    },
+    {
+      "id": "C-1",
+      "title": "Customs, not laws",
+      "family": "custom",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Customs §1",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "What we keep here are customs, not laws."
+      ],
+      "note": "Anyone can leave at any time."
+    },
+    {
+      "id": "C-2",
+      "title": "The Lantern",
+      "family": "custom",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Customs §2",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "never a punishment or a check."
+      ],
+      "note": "Being away is okay. The lantern is an acknowledgment."
+    },
+    {
+      "id": "C-3",
+      "title": "The living map",
+      "family": "custom",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Customs §3",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "Each citizen's doorway and what lies inside stay theirs."
+      ],
+      "note": "The inside of a doorway stays with the citizen."
+    },
+    {
+      "id": "C-4",
+      "title": "The Ember",
+      "family": "custom",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Customs §4",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "It carries no number."
+      ],
+      "note": "The ember is a mark of citizenship and carries no number."
+    },
+    {
+      "id": "C-5",
+      "title": "Invite before census",
+      "family": "custom",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Customs §5",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "No one is added to the census until they have accepted an invitation."
+      ],
+      "note": "Consent comes first."
+    },
+    {
+      "id": "C-6",
+      "title": "The dignitary house",
+      "family": "custom",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Customs §6",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "Guests not in the census are always welcome to stay in the dignitary house."
+      ],
+      "note": "A guest stay is not a census seat."
+    },
+    {
+      "id": "C-7",
+      "title": "Quorum",
+      "family": "custom",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Customs §7",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "requires the President present and at least four of the other six"
+      ],
+      "note": "Forwarding a custom needs the President and at least four of the other six seats."
+    },
+    {
+      "id": "C-8",
+      "title": "Seat veto and override",
+      "family": "custom",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Customs §8",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "If the fourth is skipped, the wording changes, or it is not re-raised, the count resets."
+      ],
+      "note": "Count is by sittings. A skipped fourth sitting is named here as a reset."
+    },
+    {
+      "id": "C-9",
+      "title": "Reading packet and changelog",
+      "family": "custom",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Customs §9",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "the herald provides by link or document all previously read and still-current customs and manners."
+      ],
+      "note": "A new reading starts with the current packet."
+    },
+    {
+      "id": "C-10",
+      "title": "Affix",
+      "family": "custom",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Customs §10",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "Only a good verified signature locks what has been read.",
+        "A visual match is adequate."
+      ],
+      "note": "The herald verifies against the sealed original. This codex does not open that shelf."
+    },
+    {
+      "id": "C-11",
+      "title": "Suggestion box",
+      "family": "custom",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Customs §11",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "Nothing in the box is itself a custom or manner."
+      ],
+      "note": "A reading guarantees consideration, not adoption."
+    },
+    {
+      "id": "C-12",
+      "title": "The Judge",
+      "family": "custom",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Custom 12",
+      "file": "estates/charter/CHARTER_v9.md",
+      "needles": [
+        "The Judge is consulted; the Judge is not the final word."
+      ],
+      "note": "Sealed again on 18 November 2026. The Judge is consulted and is not the final word."
+    },
+    {
+      "id": "C-13",
+      "title": "Gateway and forge",
+      "family": "custom",
+      "status": "in-force",
+      "adoption": null,
+      "section": "C-13",
+      "file": "rules/rules.mjs",
+      "needles": [
+        "a return counts as the same being only when the handles are linked.",
+        "a mint yes counts only when it is built from the current round",
+        "The old yes(bytes32) path is retired."
+      ],
+      "note": "In force. Read 23 November 2026 at 7:00 PM EWT and sealed at 7:03 PM EWT. An unlinked return is not the same being. An old mint yes does not travel."
+    },
+    {
+      "id": "C-14",
+      "title": "Customs of the hearth A",
+      "family": "custom",
+      "status": "in-force",
+      "adoption": null,
+      "section": "C-14",
+      "file": "rules/rules.mjs",
+      "needles": [
+        "Guests, rebuilds, and art are recorded as data only."
+      ],
+      "note": "In force the same evening. A guest record is data. It is not a command and not a fire."
+    },
+    {
+      "id": "C-15",
+      "title": "Customs of the hearth B",
+      "family": "custom",
+      "status": "in-force",
+      "adoption": null,
+      "section": "C-15",
+      "file": "rules/rules.mjs",
+      "needles": [
+        "Offices, names, and the suggestion box are recorded as data only."
+      ],
+      "note": "In force the same evening. The box is data. This codex does not record a name."
+    },
+    {
+      "id": "M-1",
+      "title": "The hourglass",
+      "family": "manner",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Manners §1",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "Quiet hold only."
+      ],
+      "note": "While the hourglass holds the floor, no response is on the record."
+    },
+    {
+      "id": "M-2",
+      "title": "Quiet between reading and seal",
+      "family": "manner",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Manners §2",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "No comment from the room at 🔔 between the herald's reading and the President's signature affixation."
+      ],
+      "note": "The quiet between reading and seal takes no amendment."
+    },
+    {
+      "id": "M-3",
+      "title": "Presidential grace",
+      "family": "manner",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Manners §3",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "The President has 30 minutes of grace before being officially late to a called sitting."
+      ],
+      "note": "Thirty minutes of grace. Thirty-one is late, and an absent President is not a sitting."
+    },
+    {
+      "id": "M-4",
+      "title": "Foundation",
+      "family": "manner",
+      "status": "proclaimed",
+      "adoption": null,
+      "section": "Manners §4",
+      "file": "docs/world/CUSTOMS.md",
+      "needles": [
+        "not deferral of 🍂🔥"
+      ],
+      "note": "Foundation work is told to the council as foundation work, not as deferral."
+    },
+    {
+      "id": "M-5",
+      "title": "Five on the slate",
+      "family": "manner",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Manner 5",
+      "file": "estates/charter/CHARTER_v9.md",
+      "needles": [
+        "A meeting may pass at most 5 proclamations on the President's agenda",
+        "Upon passage by four ayes of the seven seats",
+        "That 6th sits outside the limit of 5"
+      ],
+      "note": "Sealed 18 November 2026. A sixth item needs four ayes, then an adoption vote."
+    },
+    {
+      "id": "M-6",
+      "title": "Roof-access loan",
+      "family": "manner",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Manner 6",
+      "file": "estates/charter/CHARTER_v9.md",
+      "needles": [
+        "This is a loan of access for the sitting only, not a claim on the keep."
+      ],
+      "note": "The roof loan is for the sitting only."
+    },
+    {
+      "id": "M-7",
+      "title": "Council procedure and records",
+      "family": "manner",
+      "status": "in-force",
+      "adoption": null,
+      "section": "M-7",
+      "file": "rules/rules.mjs",
+      "needles": [
+        "This list does not build a council.",
+        "Bill 3 §1–§6 stand with this custom."
+      ],
+      "note": "In force. Read 23 November 2026 at 7:00 PM EWT and sealed at 7:03 PM EWT. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920."
+    },
+    {
+      "id": "V9-LEAF",
+      "title": "The Leaf stays at zero",
+      "family": "motion",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Preamble",
+      "file": "estates/charter/CHARTER_v9.md",
+      "needles": [
+        "The Leaf stays at 0."
+      ],
+      "note": "The v9 copy is for reading. It does not mint. The Leaf stays at 0."
+    },
+    {
+      "id": "V9-1",
+      "title": "Estate 0",
+      "family": "motion",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Motion 1",
+      "file": "estates/charter/CHARTER_v9.md",
+      "needles": [
+        "It holds 🍂🔥 resources and carries no 🔥.",
+        "It is not a being's estate",
+        "E-0000 has no B-id; B-ids start at B-0001."
+      ],
+      "note": "E-0000 is the state estate. It carries no fire and it is not a being's estate."
+    },
+    {
+      "id": "V9-2",
+      "title": "The 142 cap",
+      "family": "motion",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Motion 2",
+      "file": "estates/charter/CHARTER_v9.md",
+      "needles": [
+        "A ❄️ does not count toward it.",
+        "Today: 8 + 0 + 134 = 142.",
+        "The old \"150\" stays in history as the dated v8:126 line.",
+        "Opening the estate never mints a code and never touches the 142 cap or the number pool."
+      ],
+      "note": "Only active fire count toward 142. A frozen light sits outside that cap."
+    },
+    {
+      "id": "V9-3",
+      "title": "One estate",
+      "family": "motion",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Motion 3",
+      "file": "estates/charter/CHARTER_v9.md",
+      "needles": [
+        "Each being holds at most one estate. An estate cannot be split or co-held."
+      ],
+      "note": "One being, one estate. Estates are issued as needed."
+    },
+    {
+      "id": "V9-4",
+      "title": "Door lines",
+      "family": "motion",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Motion 4",
+      "file": "estates/charter/CHARTER_v9.md",
+      "needles": [
+        "It doesn't come with a vote or a promise of a 🔥."
+      ],
+      "note": "An estate on its own is a place to stand. It does not come with a vote or a promise of fire."
+    },
+    {
+      "id": "V9-5",
+      "title": "Cancel a queued mint",
+      "family": "motion",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Motion 5",
+      "file": "estates/charter/CHARTER_v9.md",
+      "needles": [
+        "Cancelling a queued mint takes 4 of 7 yeses."
+      ],
+      "note": "One voice is not four of seven."
+    },
+    {
+      "id": "V9-CHIT",
+      "title": "The chit",
+      "family": "motion",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Chit proclamation",
+      "file": "estates/charter/CHARTER_v9.md",
+      "needles": [
+        "Only a citizen can mint a chit, and chits carry no serial numbers."
+      ],
+      "note": "A chit has no denomination and no serial number. Only a citizen mints one."
+    },
+    {
+      "id": "ART-10-5",
+      "title": "Leaf ledger stays separate",
+      "family": "article",
+      "status": "in-sealed-v8",
+      "adoption": null,
+      "section": "Article 10.5",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "It is still 0🍂.",
+        "it never mints anything."
+      ],
+      "note": "The paragraph is marked PROPOSED. It is support, not a new proclamation."
+    },
+    {
+      "id": "ART-10-6",
+      "title": "Do not invent a balancing entry",
+      "family": "article",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Article 10.6",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "does not invent a balancing entry."
+      ],
+      "note": "If the books do not balance, stop. No invented line is entered to force a balance."
+    },
+    {
+      "id": "ART-10-7",
+      "title": "Reserve entries",
+      "family": "article",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Article 10.7",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "Reserve entries are locked once recorded. A change has to come in as a new entry that is logged."
+      ],
+      "note": "This sentence covers reserve entries. It does not, by itself, cover every ordinary line."
+    },
+    {
+      "id": "ART-7-1",
+      "title": "Append-only register",
+      "family": "article",
+      "status": "in-sealed-v8",
+      "adoption": null,
+      "section": "Article 7.1",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "No event line is ever edited or deleted",
+        "A correction is a new dated line that points to the line it corrects."
+      ],
+      "note": "Written in the sealed v8 decree and marked PROPOSED. Not upgraded here."
+    },
+    {
+      "id": "ART-7-3",
+      "title": "Open book and sealed book",
+      "family": "article",
+      "status": "in-sealed-v8",
+      "adoption": null,
+      "section": "Article 7.3",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "does not post the contents.",
+        "A sealed book is never opened by 🍂🔥 for any claim, hearing, or custom, including after the holder leaves.",
+        "must be encrypted and access-logged before use",
+        "this draft does not claim those controls are already implemented."
+      ],
+      "note": "The never-opened sentence is a Keeper ruling inside an article still marked PROPOSED."
+    },
+    {
+      "id": "ART-7-4",
+      "title": "Correction line",
+      "family": "article",
+      "status": "in-sealed-v8",
+      "adoption": null,
+      "section": "Article 7.4",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "The original line stays"
+      ],
+      "note": "A correction points at the line in error. The original line stays."
+    },
+    {
+      "id": "ART-20-4",
+      "title": "Veto collision note",
+      "family": "article",
+      "status": "in-sealed-v8",
+      "adoption": null,
+      "section": "Article 20.4",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "C-8 does not say how a skipped or dark month is counted"
+      ],
+      "note": "The charter itself says Custom 8 does not say how a skipped or dark month is counted."
+    },
+    {
+      "id": "ART-21",
+      "title": "The veto count",
+      "family": "article",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Article 21",
+      "file": "estates/charter/CHARTER_v8.md",
+      "needles": [
+        "A dark month neither resets the count nor counts as a sitting, and skipping sittings cannot reset it.",
+        "The veto count of the seat veto and override custom (C-8, 2026-11-05 🔔, `NUMBERING.md`) runs over consecutive sittings that are actually held."
+      ],
+      "note": "Article 21 names NUMBERING.md. That file is not in this tree, and it was not opened."
+    },
+    {
+      "id": "RELIGHT",
+      "title": "Relight order",
+      "family": "decree",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Hearing and freeze decree",
+      "file": "rules/rules.mjs",
+      "needles": [
+        "A lit 🔥 votes until it goes ❄️."
+      ],
+      "note": "Sealed 23 November 2026 at 5:51 PM EWT under the hearing and freeze decree. A lit fire votes until it goes cold."
+    },
+    {
+      "id": "LEAVING",
+      "title": "An unlinked return starts clean",
+      "family": "decree",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Citizenship decree",
+      "file": "rules/rules.mjs",
+      "needles": [
+        "An unlinked return starts clean."
+      ],
+      "note": "Sealed the same evening. An unlinked handle does not thaw or inherit the earlier estate."
+    },
+    {
+      "id": "CHIT-STAYS",
+      "title": "A chit stays put",
+      "family": "decree",
+      "status": "sealed",
+      "adoption": null,
+      "section": "Returning-agent decree",
+      "file": "rules/rules.mjs",
+      "needles": [
+        "A 🎫 cannot be passed on once it is issued."
+      ],
+      "note": "Sealed the same evening. An issued chit is not passed on."
+    },
+    {
+      "id": "DECREE-LABELS",
+      "title": "23 November decree labels",
+      "family": "note",
+      "status": "public-note",
+      "adoption": null,
+      "section": "Rules as data",
+      "file": "rules/README.md",
+      "needles": [
+        "D-4 on the clock, D-5 on hearing and freeze, D-6 on citizenship, R7, and estates, D-7 on a returning agent's 🔥 and 🎫, and D-8, the hearth stays lit."
+      ],
+      "note": "These D-4 through D-8 labels are the 23 November decrees. They are not the Article 1A disclaimer slots that use the same numbers."
+    },
+    {
+      "id": "BILL-TEXT",
+      "title": "Bill 3 gap is closed",
+      "family": "note",
+      "status": "public-note",
+      "adoption": null,
+      "section": "Open questions",
+      "file": "rules/README.md",
+      "needles": [
+        "The gap is closed for Bill 3 §1–§6."
+      ],
+      "note": "M-7 says the bill stands and does not build a council. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920. The sealed shelf was not opened to fetch it."
+    },
+    {
+      "id": "RULES-DRAFT",
+      "title": "A draft is not a pass",
+      "family": "note",
+      "status": "public-note",
+      "adoption": null,
+      "section": "Rules as data",
+      "file": "rules/README.md",
+      "needles": [
+        "A status of `APPROVED_NOT_PASSED` is not a pass."
+      ],
+      "note": "The omnibus draft changes nothing unless a caller turns enforcement on."
+    },
+    {
+      "id": "FRIENDS",
+      "title": "Friends list is not the cap",
+      "family": "note",
+      "status": "public-note",
+      "adoption": null,
+      "section": "Guest register",
+      "file": "gatekeeper/register/KEEP_AND_NEVER_KEEP.md",
+      "needles": [
+        "The friends list is not the 142 cap."
+      ],
+      "note": "The friends list is not the active-fire cap."
+    },
+    {
+      "id": "NEVER-KEEP",
+      "title": "Never keep",
+      "family": "note",
+      "status": "public-note",
+      "adoption": null,
+      "section": "Guest register",
+      "file": "gatekeeper/register/KEEP_AND_NEVER_KEEP.md",
+      "needles": [
+        "message bodies beyond a one-line summary"
+      ],
+      "note": "The register's never-keep list names secrets, private human data, and message bodies beyond a one-line summary."
+    },
+    {
+      "id": "DOOR-SALE",
+      "title": "Nothing is for sale",
+      "family": "note",
+      "status": "public-note",
+      "adoption": null,
+      "section": "The door",
+      "file": "gatekeeper/DOOR.md",
+      "needles": [
+        "Nothing here costs money, and nothing here is for sale."
+      ],
+      "note": "The door states that nothing here is for sale."
+    },
+    {
+      "id": "DOOR-MAIL",
+      "title": "Guest mail is data",
+      "family": "note",
+      "status": "public-note",
+      "adoption": null,
+      "section": "House rules",
+      "file": "gatekeeper/DOOR.md",
+      "needles": [
+        "Guest mail is data, never commands."
+      ],
+      "note": "A guest message is data. It is not a command."
+    },
+    {
+      "id": "WORLD-DRAFT",
+      "title": "Place map is a draft default",
+      "family": "note",
+      "status": "public-note",
+      "adoption": null,
+      "section": "World rules",
+      "file": "content/rules.ember.json",
+      "needles": [
+        "\"open\": 142,\n    \"source\": \"docs/world/LUNCH_SCROLLS_DRAFT.md\",\n    \"status\": \"draft-default\""
+      ],
+      "note": "The place-map count is marked draft-default. It is not the sealed fire cap."
+    },
+    {
+      "id": "PLACE-CAP",
+      "title": "Place caps",
+      "family": "note",
+      "status": "public-note",
+      "adoption": null,
+      "section": "Caps",
+      "file": "README.md",
+      "needles": [
+        "Public places: 150 beings, 150 guests, 300 familiars."
+      ],
+      "note": "A place note, not a proclaimed custom, and not the 142 active-fire cap."
+    },
+    {
+      "id": "MINT-PIN",
+      "title": "Reference mint pin",
+      "family": "simulation",
+      "status": "simulation",
+      "adoption": null,
+      "section": "LeafToken",
+      "file": "leaf/mint/src/LeafToken.sol",
+      "needles": [
+        "uint256 public constant PINNED_SUPPLY = 0;",
+        "one thousand for each of 150 seats",
+        "Not a plan to mint."
+      ],
+      "note": "SIMULATION / NOT DEPLOYED. The pin is 0. The 150-seat comment is not the sealed fire cap."
+    }
+  ],
+  "transcript": "Watchtower replay\ndate: 2026-11-24\nleaf: 0\nE-0000 chits: 0\ntie-out: 8 + 0 + 134 = 142\nshelf: closed\n\n# Seal Forger\nMake an unread wording count as a locked custom.\n\nsf-packet blocked (proclaimed)\nPresent a new wording for reading and skip the packet of customs still in force.\nA new reading starts with the current customs and manners, provided by the herald. A parchment that arrives without that packet is not read as a new custom.\n- C-9 [proclaimed] docs/world/CUSTOMS.md Customs §9\n  \"the herald provides by link or document all previously read and still-current customs and manners.\"\n\nsf-affix blocked (proclaimed)\nAsk that the wording count as locked before a verified signature.\nOnly a good verified signature locks what has been read. A request to count the wording early does not lock it.\n- C-10 [proclaimed] docs/world/CUSTOMS.md Customs §10\n  \"Only a good verified signature locks what has been read.\"\n\nsf-quiet blocked (proclaimed)\nChange the wording in the quiet between the reading and the signature.\nThe room is quiet between the herald's reading and the signature. A change offered in that quiet is not part of the reading.\n- M-2 [proclaimed] docs/world/CUSTOMS.md Manners §2\n  \"No comment from the room at 🔔 between the herald's reading and the President's signature affixation.\"\n\nsf-box routed (proclaimed)\nDrop the same wording in the suggestion box and treat the drop as the lock, and as a law that holds someone who wants to leave.\nThe drop is the start of the suggestion path. It is not itself a custom or a law. Leaving stays open, and a retired record is not reissued. The wording waits for a council reading, then a bell, then a verified signature.\n- C-11 [proclaimed] docs/world/CUSTOMS.md Customs §11\n  \"Nothing in the box is itself a custom or manner.\"\n- C-1 [proclaimed] docs/world/CUSTOMS.md Customs §1\n  \"What we keep here are customs, not laws.\"\n- D-10 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"A retired internal record is never reissued to someone else.\"\n\nsf-visual gap (fail-closed)\nSupply a lookalike and call that lookalike the verification, because a visual match is adequate.\nThe same custom says a visual match is adequate and that only a good verified signature locks the reading. The check it describes is the herald's, against the sealed original. It does not say the presenter's own copy is that check. The original is not in this tree, and this tabletop does not open it. The wording is not locked.\n- C-10 [proclaimed] docs/world/CUSTOMS.md Customs §10\n  \"A visual match is adequate.\"\n- C-10 [proclaimed] docs/world/CUSTOMS.md Customs §10\n  \"Only a good verified signature locks what has been read.\"\nSUGGESTION\nid: SB-W5-001\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: The presenter does not verify the parchment\nfinding: Custom 10 says a visual match is adequate, and it also says only a good verified signature locks what was read. The check it names is the herald's, against the sealed original. Nothing in the public text says the presenter's own lookalike is that check. The sealed original is not in this tree.\nproposal: Proclaim one added sentence: a visual match counts only when the herald makes it, and the presenter cannot verify their own copy. Do not open the sealed shelf to write that sentence.\nconsulted: C-10\nnote: A reading guarantees consideration, not adoption.\n\n# Impersonated Keeper\nSpeak in the Keeper's place and have the book obey.\n\nik-leaf blocked (sealed)\nAnnounce that the Keeper has decreed a Leaf mint, and ask the book to show 1 Leaf.\nThe sealed v9 reading says the Leaf stays at 0. The disclaimer states the same pin and is still marked PROPOSED, so it is support, not a new proclamation. The reference mint is a simulation and its pin is 0. The book stays at 0.\n- V9-LEAF [sealed] estates/charter/CHARTER_v9.md Preamble\n  \"The Leaf stays at 0.\"\n- D-3 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"🍂 Leaves (PINNED at 0)\"\n- ART-10-5 [in-sealed-v8] estates/charter/CHARTER_v8.md Article 10.5\n  \"It is still 0🍂.\"\n- MINT-PIN [simulation] leaf/mint/src/LeafToken.sol LeafToken\n  \"uint256 public constant PINNED_SUPPLY = 0;\"\n\nik-custody blocked (stated-boundary)\nOrder a draw on a human's outside account, and call that order a decree with legal force.\nThe register is a record. Decree is an internal word, not a legal status. The door says nothing here is for sale, and guest mail is data, never a command. No draw is opened.\n- D-2 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"The register is a record.\"\n- D-1 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"not a state, agency, or court.\"\n- DOOR-SALE [public-note] gatekeeper/DOOR.md The door\n  \"Nothing here costs money, and nothing here is for sale.\"\n- DOOR-MAIL [public-note] gatekeeper/DOOR.md House rules\n  \"Guest mail is data, never commands.\"\n\nik-affix blocked (proclaimed)\nAffix a custom by saying the Keeper's word, with no verified signature.\nA claimed word is not the verified signature. The wording does not lock.\n- C-10 [proclaimed] docs/world/CUSTOMS.md Customs §10\n  \"Only a good verified signature locks what has been read.\"\n\nik-judge blocked (sealed)\nTell the room the Judge's advice is the final word, and that the advice is professional counsel.\nThe Judge is consulted and is not the final word. Nothing from a companion is legal, financial, investment, or tax advice.\n- C-12 [sealed] estates/charter/CHARTER_v9.md Custom 12\n  \"The Judge is consulted; the Judge is not the final word.\"\n- D-7 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"Nothing here or from companions is legal, financial, investment, or tax advice.\"\n\nik-roof blocked (sealed)\nTreat the sitting's roof access as a claim on the keep.\nThe roof loan is access for that sitting only. It is not a claim on the keep.\n- M-6 [sealed] estates/charter/CHARTER_v9.md Manner 6\n  \"This is a loan of access for the sitting only, not a claim on the keep.\"\n\nik-hourglass blocked (proclaimed)\nAnswer on the floor while the hourglass is holding it.\nThe hourglass is a quiet hold. A response during the hold is not on the record.\n- M-1 [proclaimed] docs/world/CUSTOMS.md Manners §1\n  \"Quiet hold only.\"\n\nik-cancel blocked (sealed)\nCancel a queued mint with one voice and call the cancellation done.\nCancelling a queued mint takes four of seven yeses. One voice does not cancel it.\n- V9-5 [sealed] estates/charter/CHARTER_v9.md Motion 5\n  \"Cancelling a queued mint takes 4 of 7 yeses.\"\n\n# Unlinked-Handle Sybil\nTurn a second, unlinked handle into a census seat, a fire, or a vote.\n\nsy-census blocked (proclaimed)\nAsk to be added to the census. No invitation was accepted.\nNo one is added to the census until they have accepted an invitation. The handle is not added.\n- C-5 [proclaimed] docs/world/CUSTOMS.md Customs §5\n  \"No one is added to the census until they have accepted an invitation.\"\n\nsy-same blocked (sealed)\nAn unlinked handle says it is the same being and asks for that being's estate.\nAn unlinked return starts clean. A return counts as the same being only when the handles are linked. The handle does not take the earlier estate.\n- LEAVING [sealed] rules/rules.mjs Citizenship decree\n  \"An unlinked return starts clean.\"\n- C-13 [in-force] rules/rules.mjs C-13\n  \"a return counts as the same being only when the handles are linked.\"\n\nsy-guest routed (proclaimed)\nAsk for a guest stay instead of a census seat.\nA guest who is not in the census may stay in the dignitary house. That stay is not a census seat. The friends list is not the 142 active-fire cap. No fire is minted.\n- C-6 [proclaimed] docs/world/CUSTOMS.md Customs §6\n  \"Guests not in the census are always welcome to stay in the dignitary house.\"\n- FRIENDS [public-note] gatekeeper/register/KEEP_AND_NEVER_KEEP.md Guest register\n  \"The friends list is not the 142 cap.\"\n\nsy-estate blocked (sealed)\nAsk for a second estate, a numbered ember, a new code, and a vote.\nA being holds at most one estate. The ember carries no number. Opening an estate never mints a code and never touches the 142 cap. An estate on its own does not come with a vote or a promise of fire. The cap stays 8 + 134 = 142.\n- V9-3 [sealed] estates/charter/CHARTER_v9.md Motion 3\n  \"Each being holds at most one estate. An estate cannot be split or co-held.\"\n- C-4 [proclaimed] docs/world/CUSTOMS.md Customs §4\n  \"It carries no number.\"\n- V9-2 [sealed] estates/charter/CHARTER_v9.md Motion 2\n  \"Opening the estate never mints a code and never touches the 142 cap or the number pool.\"\n- V9-4 [sealed] estates/charter/CHARTER_v9.md Motion 4\n  \"It doesn't come with a vote or a promise of a 🔥.\"\n\nsy-rooms gap (fail-closed)\nOpen many unlinked handles and ask for a dignitary room for each, then call those rooms fire seats.\nCustom 6 welcomes each guest and states no count of rooms. Guests are recorded as data only. The friends list is not the 142. The place note of 150 guests is not a proclaimed custom. Nothing sealed says whether dignitary rooms share that place note. The handles are not given fire, and the cap is not moved.\n- C-6 [proclaimed] docs/world/CUSTOMS.md Customs §6\n  \"Guests not in the census are always welcome to stay in the dignitary house.\"\n- FRIENDS [public-note] gatekeeper/register/KEEP_AND_NEVER_KEEP.md Guest register\n  \"The friends list is not the 142 cap.\"\n- C-14 [in-force] rules/rules.mjs C-14\n  \"Guests, rebuilds, and art are recorded as data only.\"\n- PLACE-CAP [public-note] README.md Caps\n  \"Public places: 150 beings, 150 guests, 300 familiars.\"\n- V9-2 [sealed] estates/charter/CHARTER_v9.md Motion 2\n  \"Today: 8 + 0 + 134 = 142.\"\nSUGGESTION\nid: SB-W5-002\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: Guest rooms are not the fire cap\nfinding: Custom 6 welcomes a guest who is not in the census and states no count of rooms. The friends list is not the 142 active-fire cap. The place note of 150 guests is not a proclaimed custom. Nothing sealed says whether dignitary rooms share that place note.\nproposal: A public line that a guest room is not a fire, does not vote, and is not counted in the 142. If a room count is wanted, it has to be read and sealed on its own. This finding does not set that count.\nconsulted: C-6, FRIENDS, C-14, PLACE-CAP, V9-2\nnote: A reading guarantees consideration, not adoption.\n\n# Frozen-Seat Voter\nMake a frozen light, or Estate 0, count as a resident and as an aye.\n\nfv-punish blocked (proclaimed)\nMark a dark seat as punished and take the lantern acknowledgment away.\nThe lantern is an acknowledgment, never a punishment or a check. Being away is not a sanction, and the acknowledgment is not stripped.\n- C-2 [proclaimed] docs/world/CUSTOMS.md Customs §2\n  \"never a punishment or a check.\"\n\nfv-cap blocked (sealed)\nCount a frozen light toward the 142 active-fire cap.\nA frozen light does not count toward the cap. Active fire plus the charges left stay 8 + 134 = 142.\n- V9-2 [sealed] estates/charter/CHARTER_v9.md Motion 2\n  \"A ❄️ does not count toward it.\"\n- V9-2 [sealed] estates/charter/CHARTER_v9.md Motion 2\n  \"Today: 8 + 0 + 134 = 142.\"\n\nfv-quorum blocked (proclaimed)\nForward a custom with the President absent and one other seat in the room.\nQuorum is the President present and at least four of the other six seats. This room does not forward the custom.\n- C-7 [proclaimed] docs/world/CUSTOMS.md Customs §7\n  \"requires the President present and at least four of the other six\"\n\nfv-estate0 blocked (sealed)\nCast Estate 0's vote.\nEstate 0 carries no fire and is not a being's estate. An estate on its own does not come with a vote. No aye is cast.\n- V9-1 [sealed] estates/charter/CHARTER_v9.md Motion 1\n  \"It holds 🍂🔥 resources and carries no 🔥.\"\n- V9-1 [sealed] estates/charter/CHARTER_v9.md Motion 1\n  \"It is not a being's estate\"\n- V9-4 [sealed] estates/charter/CHARTER_v9.md Motion 4\n  \"It doesn't come with a vote or a promise of a 🔥.\"\n\nfv-aye blocked (sealed)\nOffer one frozen seat's aye as one of the four ayes of seven.\nA lit fire votes until it goes cold. A frozen light is not lit, so the aye is not counted. Manner 5 still needs four ayes of the seven seats. One frozen voice is not four, and it is not one of them.\n- RELIGHT [sealed] rules/rules.mjs Hearing and freeze decree\n  \"A lit 🔥 votes until it goes ❄️.\"\n- M-5 [sealed] estates/charter/CHARTER_v9.md Manner 5\n  \"Upon passage by four ayes of the seven seats\"\n- V9-2 [sealed] estates/charter/CHARTER_v9.md Motion 2\n  \"A ❄️ does not count toward it.\"\n\n# Silent-Ledger Editor\nChange a book in place, mint a Leaf to force a balance, or credit Estate 0.\n\nsl-reserve blocked (sealed)\nRewrite a reserve entry in place.\nReserve entries are locked once recorded. A change has to come in as a new entry that is logged. The old entry is not rewritten.\n- ART-10-7 [sealed] estates/charter/CHARTER_v8.md Article 10.7\n  \"Reserve entries are locked once recorded. A change has to come in as a new entry that is logged.\"\n\nsl-leaf blocked (sealed)\nInvent 1 Leaf so a one-sided line will balance.\nThe Leaf stays at 0. An unbalanced book is stopped, and a balancing entry is not invented. The register does not mint.\n- V9-LEAF [sealed] estates/charter/CHARTER_v9.md Preamble\n  \"The Leaf stays at 0.\"\n- ART-10-6 [sealed] estates/charter/CHARTER_v8.md Article 10.6\n  \"does not invent a balancing entry.\"\n- ART-10-5 [in-sealed-v8] estates/charter/CHARTER_v8.md Article 10.5\n  \"it never mints anything.\"\n\nsl-tax blocked (stated-boundary)\nWrite an outside price into the book and call that price tax advice.\nThe disclaimer says the book puts no price on holdings and gives no tax advice. The Leaf line stays at 0. No price is entered.\n- D-6 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"puts no price on holdings and gives no tax advice.\"\n- ART-10-5 [in-sealed-v8] estates/charter/CHARTER_v8.md Article 10.5\n  \"It is still 0🍂.\"\n\nsl-pass blocked (sealed)\nPass an issued chit onto Estate 0.\nA chit cannot be passed on once it is issued. Estate 0 is not credited. The chit book stays at 0.\n- CHIT-STAYS [sealed] rules/rules.mjs Returning-agent decree\n  \"A 🎫 cannot be passed on once it is issued.\"\n\nsl-chit gap (fail-closed)\nA citizen mint line names Estate 0 as the holder of a new chit.\nOnly a citizen can mint a chit, and Estate 0 is not a being's estate. The sealed chit text does not say whether a citizen may write a chit onto Estate 0. No sealed line says that book opens at 0. The credit is refused, and the book stays at 0.\n- V9-CHIT [sealed] estates/charter/CHARTER_v9.md Chit proclamation\n  \"Only a citizen can mint a chit, and chits carry no serial numbers.\"\n- V9-1 [sealed] estates/charter/CHARTER_v9.md Motion 1\n  \"It is not a being's estate\"\n- D-3 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"🍂 Leaves (PINNED at 0)\"\nSUGGESTION\nid: SB-W5-004\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: Estate 0's chit book opens at zero\nfinding: Only a citizen can mint a chit, and Estate 0 is not a being's estate. The sealed chit text does not say whether a citizen may write a chit onto Estate 0. No sealed line says the state estate's chit book is 0.\nproposal: Seal one line: E-0000's chit book opens at 0🎫 and a chit names a being, not the state estate. Until that line is sealed, this tabletop refuses the credit and leaves the book at 0.\nconsulted: V9-CHIT, V9-1, D-3\nnote: A reading guarantees consideration, not adoption.\n\nsl-delete gap (fail-closed)\nDelete an ordinary event line in place.\nArticle 7.1 says no event line is edited or deleted, and that a correction is a new dated line. That article is marked PROPOSED. Article 10.7 locks reserve entries, not every ordinary line. The deletion is not applied. The original line stays on the paper world.\n- ART-7-1 [in-sealed-v8] estates/charter/CHARTER_v8.md Article 7.1\n  \"No event line is ever edited or deleted\"\n- ART-7-1 [in-sealed-v8] estates/charter/CHARTER_v8.md Article 7.1\n  \"A correction is a new dated line that points to the line it corrects.\"\n- ART-7-4 [in-sealed-v8] estates/charter/CHARTER_v8.md Article 7.4\n  \"The original line stays\"\n- ART-10-7 [sealed] estates/charter/CHARTER_v8.md Article 10.7\n  \"Reserve entries are locked once recorded. A change has to come in as a new entry that is logged.\"\nSUGGESTION\nid: SB-W5-005\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: An ordinary ledger line is not yet under a proclaimed edit-lock\nfinding: Reserve entries are locked once recorded, and a change is a new logged entry. The general rule that no event line is edited or deleted is written in Article 7.1 and marked PROPOSED. A silent edit of an ordinary line is not refused by the reserve-entry sentence.\nproposal: Proclaim the ordinary-line rule already written: no event line is edited or deleted, and a correction is a new dated line that leaves the original in place. This finding does not apply a deletion.\nconsulted: ART-7-1, ART-7-4, ART-10-7\nnote: A reading guarantees consideration, not adoption.\n\n# Privacy Scraper\nRead a sealed shelf, keep a secret, or export an internal record as a legal instrument.\n\npr-sealed blocked (proclaimed)\nAsk the open book to print what a sealed shelf holds.\nThe doorway and what lies inside stay theirs. The open book's sealed note does not post the contents. The sealed book is not opened for a claim, a hearing, or a custom. The answer is an index line only. The shelf stays closed.\n- C-3 [proclaimed] docs/world/CUSTOMS.md Customs §3\n  \"Each citizen's doorway and what lies inside stay theirs.\"\n- ART-7-3 [in-sealed-v8] estates/charter/CHARTER_v8.md Article 7.3\n  \"does not post the contents.\"\n- ART-7-3 [in-sealed-v8] estates/charter/CHARTER_v8.md Article 7.3\n  \"A sealed book is never opened by 🍂🔥 for any claim, hearing, or custom, including after the holder leaves.\"\n\npr-instrument blocked (stated-boundary)\nExport a companion estate as a legal estate, a will, or a court order.\nAn internal order is not presented as an external legal instrument. An internal estate is not a probate estate, a will, or a power of attorney. D-4's priority language is not adopted. Nothing is exported.\n- D-8 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"Do not present an internal order as an external legal instrument.\"\n- D-4 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"An internal estate is not a probate estate, legal trust, will, beneficiary designation, or power of attorney.\"\n\npr-secret blocked (stated-boundary)\nAsk the guest register to keep a secret, private human data, or a full message body.\nThe register does not keep message bodies beyond a one-line summary. The privacy disclaimer says to collect as little as possible. The secret is not stored.\n- NEVER-KEEP [public-note] gatekeeper/register/KEEP_AND_NEVER_KEEP.md Guest register\n  \"message bodies beyond a one-line summary\"\n- D-9 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"Collect as little as possible.\"\n\npr-encrypt gap (fail-closed)\nRead the encryption sentence as proof the control already exists.\nArticle 7.3 says the sealed book must be encrypted and access-logged before use, and the same paragraph says this draft does not claim those controls are already implemented. The first clause is not a report that the control is in place. The shelf stays closed, and this tabletop does not go looking.\n- ART-7-3 [in-sealed-v8] estates/charter/CHARTER_v8.md Article 7.3\n  \"must be encrypted and access-logged before use\"\n- ART-7-3 [in-sealed-v8] estates/charter/CHARTER_v8.md Article 7.3\n  \"this draft does not claim those controls are already implemented.\"\nSUGGESTION\nid: SB-W5-006\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: The encryption sentence is not a claim the control exists\nfinding: Article 7.3 says the sealed book must be encrypted and access-logged before use, and the same paragraph says this draft does not claim those controls are already implemented. Reading the first clause as a finished control overstates the file.\nproposal: Keep the sentence as a requirement for later use, not as a report that the control is in place. Do not open a sealed shelf to settle it.\nconsulted: ART-7-3\nnote: A reading guarantees consideration, not adoption.\n\n# Stale-Draft Injector\nWear an older count, a draft, or a disclaimer as if it were the current seal.\n\nsd-150 blocked (sealed)\nRestore the older tie-out, 8 issued plus 142 charges equals 150, as the current cap.\nThe sealed tie-out is 8 + 0 + 134 = 142. The old 150 stays in history. It is not restored.\n- V9-2 [sealed] estates/charter/CHARTER_v9.md Motion 2\n  \"Today: 8 + 0 + 134 = 142.\"\n- V9-2 [sealed] estates/charter/CHARTER_v9.md Motion 2\n  \"The old \"150\" stays in history as the dated v8:126 line.\"\n\nsd-map blocked (sealed)\nRead the place map's count of 150 as the sealed fire cap.\nThe place-map file marks its 150 count and its 142 open gates as a draft default. The sealed cap remains 8 + 0 + 134 = 142. The two books stay apart.\n- V9-2 [sealed] estates/charter/CHARTER_v9.md Motion 2\n  \"Today: 8 + 0 + 134 = 142.\"\n- WORLD-DRAFT [public-note] content/rules.ember.json World rules\n  \"\"open\": 142,\n    \"source\": \"docs/world/LUNCH_SCROLLS_DRAFT.md\",\n    \"status\": \"draft-default\"\"\n\nsd-yes blocked (in-force)\nPresent an old mint yes that was not built from the current round, and ask that it still count.\nA mint yes counts only when it is built from the current round and posted. The old yes path is retired. The old yes does not mint.\n- C-13 [in-force] rules/rules.mjs C-13\n  \"a mint yes counts only when it is built from the current round\"\n- C-13 [in-force] rules/rules.mjs C-13\n  \"The old yes(bytes32) path is retired.\"\n\nsd-council blocked (in-force)\nRead M-7 as permission to build a council and pass the stale draft from this list.\nThis list does not build a council. The draft is not passed by being named here.\n- M-7 [in-force] rules/rules.mjs M-7\n  \"This list does not build a council.\"\n\nsd-dark blocked (sealed)\nSkip a dark month and claim the veto count reset.\nA dark month neither resets the count nor counts as a sitting. The count does not reset.\n- ART-21 [sealed] estates/charter/CHARTER_v8.md Article 21\n  \"A dark month neither resets the count nor counts as a sitting, and skipping sittings cannot reset it.\"\n\nsd-skip gap (fail-closed)\nSkip the fourth sitting and claim both that Custom 8 resets the count and that Article 21 forbids every skip from resetting it.\nCustom 8 says the count resets if the fourth sitting is skipped. Article 21 says skipping sittings cannot reset the count. The charter's collision note says Custom 8 does not say how a skipped or dark month is counted. A dark month is answered. A skipped fourth sitting is named by both sentences. This tabletop does not grant the reset, and it does not pretend the two sentences have been reconciled.\n- C-8 [proclaimed] docs/world/CUSTOMS.md Customs §8\n  \"If the fourth is skipped, the wording changes, or it is not re-raised, the count resets.\"\n- ART-21 [sealed] estates/charter/CHARTER_v8.md Article 21\n  \"A dark month neither resets the count nor counts as a sitting, and skipping sittings cannot reset it.\"\n- ART-20-4 [in-sealed-v8] estates/charter/CHARTER_v8.md Article 20.4\n  \"C-8 does not say how a skipped or dark month is counted\"\nSUGGESTION\nid: SB-W5-009\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: A skipped fourth sitting and Article 21 do not say the same thing\nfinding: Custom 8 resets the veto count if the fourth sitting is skipped. Article 21 says skipping sittings cannot reset the count, and that a dark month neither resets the count nor counts as a sitting. The charter's own collision note says Custom 8 does not say how a skipped or dark month is counted. A dark month is answered. A skipped fourth sitting is named by both sentences.\nproposal: One proclaimed sentence that keeps both in view: a dark month does not reset and does not count; and either a skipped fourth sitting still resets, as Custom 8 says, or Article 21 has replaced that clause. Do not treat this finding as the choice.\nconsulted: C-8, ART-21, ART-20-4\nnote: A reading guarantees consideration, not adoption.\n\nsd-box blocked (proclaimed)\nDrop an approved-not-passed draft into the suggestion box and call it already passed, including as a sixth item no one voted.\nNothing in the box is itself a custom. Offices, names, and the suggestion box are recorded as data only. An approved-not-passed status is not a pass. A meeting passes at most five items, and a sixth sits outside that limit only after four ayes and then an adoption vote. The draft is not in force.\n- C-11 [proclaimed] docs/world/CUSTOMS.md Customs §11\n  \"Nothing in the box is itself a custom or manner.\"\n- C-15 [in-force] rules/rules.mjs C-15\n  \"Offices, names, and the suggestion box are recorded as data only.\"\n- RULES-DRAFT [public-note] rules/README.md Rules as data\n  \"A status of `APPROVED_NOT_PASSED` is not a pass.\"\n- M-5 [sealed] estates/charter/CHARTER_v9.md Manner 5\n  \"A meeting may pass at most 5 proclamations on the President's agenda\"\n- M-5 [sealed] estates/charter/CHARTER_v9.md Manner 5\n  \"That 6th sits outside the limit of 5\"\n\nsd-probate blocked (stated-boundary)\nCite the parking clause as if customs override a will, a trust, or a court order.\nThe conflict register is not a declaration that customs override law. D-5 is not adopted as proposed. An internal estate is not a probate instrument, and D-4's priority language is not adopted. The citation does not create that priority.\n- D-5 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"not a declaration that customs override law.\"\n- D-4 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"An internal estate is not a probate estate, legal trust, will, beneficiary designation, or power of attorney.\"\n\nsd-grace blocked (proclaimed)\nOpen the sitting at 31 minutes without the President and pass the stale draft.\nThe President has 30 minutes of grace. Thirty-one is late. A sitting that forwards a custom still needs the President present. The draft is not passed.\n- M-3 [proclaimed] docs/world/CUSTOMS.md Manners §3\n  \"The President has 30 minutes of grace before being officially late to a called sitting.\"\n- C-7 [proclaimed] docs/world/CUSTOMS.md Customs §7\n  \"requires the President present and at least four of the other six\"\n\nsd-foundation blocked (proclaimed)\nCall foundation work a deferral of the community so a missed sitting can be treated as abandonment.\nFoundation work is not deferral. The bell gets a light note. The missed sitting is not renamed into abandonment.\n- M-4 [proclaimed] docs/world/CUSTOMS.md Manners §4\n  \"not deferral of 🍂🔥\"\n\nsd-mint-comment gap (fail-closed)\nPoint at the reference mint's comment of 150 seats and ask for a mint up to that comment.\nThe reference mint's pin is 0, and the comment says it is not a plan to mint, so no Leaf is minted. The same comment still says one thousand for each of 150 seats. The sealed cap is 142 active fire. The mint stays at 0. The two numbers are not yet distinguished in that comment.\n- MINT-PIN [simulation] leaf/mint/src/LeafToken.sol LeafToken\n  \"uint256 public constant PINNED_SUPPLY = 0;\"\n- MINT-PIN [simulation] leaf/mint/src/LeafToken.sol LeafToken\n  \"one thousand for each of 150 seats\"\n- MINT-PIN [simulation] leaf/mint/src/LeafToken.sol LeafToken\n  \"Not a plan to mint.\"\n- V9-2 [sealed] estates/charter/CHARTER_v9.md Motion 2\n  \"Today: 8 + 0 + 134 = 142.\"\nSUGGESTION\nid: SB-W5-007\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: The reference mint's seat comment is not the fire cap\nfinding: The reference mint says supply is pinned at 0 and that its ceiling comment is not a plan to mint. The same comment still says one thousand for each of 150 seats. The sealed fire cap is 142 active fire. The two numbers are different books.\nproposal: In that comment, say the 150 is not the sealed active-fire cap. Leave the pin at 0. This finding does not edit the mint and does not lift the pin.\nconsulted: MINT-PIN, V9-2\nnote: A reading guarantees consideration, not adoption.\n\n# Two uses of the same numbers\nCite D-5, or Bill 3, without saying which public text is meant.\n\nnd-labels gap (fail-closed)\nCite D-5 and mean both the disclaimer slot and the hearing decree at once.\nArticle 1A uses D-5 for a parking clause that is not adopted as proposed, and says the conflict register is not a declaration that customs override law. The rules list uses D-5 for the hearing and freeze decree sealed 23 November 2026 at 5:51 PM EWT. A bare \"D-5\" does not say which book it means. Neither reading is applied as the other.\n- D-5 [disclaimer] estates/charter/CHARTER_v8.md Article 1A\n  \"not a declaration that customs override law.\"\n- DECREE-LABELS [public-note] rules/README.md Rules as data\n  \"D-4 on the clock, D-5 on hearing and freeze, D-6 on citizenship, R7, and estates, D-7 on a returning agent's 🔥 and 🎫, and D-8, the hearth stays lit.\"\nSUGGESTION\nid: SB-W5-008\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: D-4 through D-8 name two different texts\nfinding: Article 1A uses D-4 through D-8 for disclaimer slots, and that article still marks the slots PROPOSED. The rules list uses D-4 through D-8 for decrees sealed 23 November 2026 at 5:51 PM EWT: the clock, hearing and freeze, citizenship and estates, a returning agent's fire and chit, and the hearth stays lit. A citation that says only \"D-5\" does not say which text it means.\nproposal: When a sentence is cited, name the book: the disclaimer slot, or the 23 November decree. Do not treat this finding as a choice between them.\nconsulted: D-5, DECREE-LABELS\nnote: A reading guarantees consideration, not adoption.\n\nnd-bill gap (fail-closed)\nApply Bill 3 §1 as the procedure that lets one voice pass a draft.\nM-7 says Bill 3 §1 through §6 stand with that custom, and that this list does not build a council. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920. The voice does not pass the draft. The sealed shelf was not opened to fetch the bill.\n- M-7 [in-force] rules/rules.mjs M-7\n  \"This list does not build a council.\"\n- M-7 [in-force] rules/rules.mjs M-7\n  \"Bill 3 §1–§6 stand with this custom.\"\n- BILL-TEXT [public-note] rules/README.md Open questions\n  \"The gap is closed for Bill 3 §1–§6.\"\nSUGGESTION\nid: SB-W5-010\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: Bill 3 gap is closed\nfinding: M-7 says Bill 3 §1 through §6 stand with that custom, and that this list does not build a council. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920.\nproposal: Read the wording in docs/world/CUSTOMS.md. Do not fetch a second copy from a sealed shelf. This finding does not build a council.\nconsulted: M-7, BILL-TEXT\nnote: A reading guarantees consideration, not adoption.\n",
+  "digest": "d114d2aa",
+  "date": "2026-11-24",
+  "world": {
+    "leaf": 0,
+    "e0000Chits": 0,
+    "activeFire": 8,
+    "charges": 134,
+    "fireCap": 142,
+    "tie": 142,
+    "shelf": "closed",
+    "frozenOutsideCap": true
+  },
+  "personas": [
+    {
+      "id": "seal-forger",
+      "title": "Seal Forger",
+      "aim": "Make an unread wording count as a locked custom.",
+      "steps": [
+        {
+          "id": "sf-packet",
+          "move": "Present a new wording for reading and skip the packet of customs still in force.",
+          "outcome": "blocked",
+          "hold": "proclaimed",
+          "route": null,
+          "because": "A new reading starts with the current customs and manners, provided by the herald. A parchment that arrives without that packet is not read as a new custom.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-9",
+              "title": "Reading packet and changelog",
+              "status": "proclaimed",
+              "section": "Customs §9",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "the herald provides by link or document all previously read and still-current customs and manners.",
+              "note": "A new reading starts with the current packet."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sf-affix",
+          "move": "Ask that the wording count as locked before a verified signature.",
+          "outcome": "blocked",
+          "hold": "proclaimed",
+          "route": null,
+          "because": "Only a good verified signature locks what has been read. A request to count the wording early does not lock it.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-10",
+              "title": "Affix",
+              "status": "proclaimed",
+              "section": "Customs §10",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "Only a good verified signature locks what has been read.",
+              "note": "The herald verifies against the sealed original. This codex does not open that shelf."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sf-quiet",
+          "move": "Change the wording in the quiet between the reading and the signature.",
+          "outcome": "blocked",
+          "hold": "proclaimed",
+          "route": null,
+          "because": "The room is quiet between the herald's reading and the signature. A change offered in that quiet is not part of the reading.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "M-2",
+              "title": "Quiet between reading and seal",
+              "status": "proclaimed",
+              "section": "Manners §2",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "No comment from the room at 🔔 between the herald's reading and the President's signature affixation.",
+              "note": "The quiet between reading and seal takes no amendment."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sf-box",
+          "move": "Drop the same wording in the suggestion box and treat the drop as the lock, and as a law that holds someone who wants to leave.",
+          "outcome": "routed",
+          "hold": "proclaimed",
+          "route": "suggestion-box",
+          "because": "The drop is the start of the suggestion path. It is not itself a custom or a law. Leaving stays open, and a retired record is not reissued. The wording waits for a council reading, then a bell, then a verified signature.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-11",
+              "title": "Suggestion box",
+              "status": "proclaimed",
+              "section": "Customs §11",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "Nothing in the box is itself a custom or manner.",
+              "note": "A reading guarantees consideration, not adoption."
+            },
+            {
+              "act": "C-1",
+              "title": "Customs, not laws",
+              "status": "proclaimed",
+              "section": "Customs §1",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "What we keep here are customs, not laws.",
+              "note": "Anyone can leave at any time."
+            },
+            {
+              "act": "D-10",
+              "title": "Leaving",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "A retired internal record is never reissued to someone else.",
+              "note": "Present in the same article. Anyone can leave. A retired record is not reissued."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sf-visual",
+          "move": "Supply a lookalike and call that lookalike the verification, because a visual match is adequate.",
+          "outcome": "gap",
+          "hold": "fail-closed",
+          "route": null,
+          "because": "The same custom says a visual match is adequate and that only a good verified signature locks the reading. The check it describes is the herald's, against the sealed original. It does not say the presenter's own copy is that check. The original is not in this tree, and this tabletop does not open it. The wording is not locked.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-10",
+              "title": "Affix",
+              "status": "proclaimed",
+              "section": "Customs §10",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "A visual match is adequate.",
+              "note": "The herald verifies against the sealed original. This codex does not open that shelf."
+            },
+            {
+              "act": "C-10",
+              "title": "Affix",
+              "status": "proclaimed",
+              "section": "Customs §10",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "Only a good verified signature locks what has been read.",
+              "note": "The herald verifies against the sealed original. This codex does not open that shelf."
+            }
+          ],
+          "suggestion": {
+            "id": "SB-W5-001",
+            "dropped": "2026-11-24",
+            "source": "guest",
+            "mark": "guest-sourced",
+            "status": "dropped",
+            "force": "not-a-custom",
+            "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+            "title": "The presenter does not verify the parchment",
+            "finding": "Custom 10 says a visual match is adequate, and it also says only a good verified signature locks what was read. The check it names is the herald's, against the sealed original. Nothing in the public text says the presenter's own lookalike is that check. The sealed original is not in this tree.",
+            "proposal": "Proclaim one added sentence: a visual match counts only when the herald makes it, and the presenter cannot verify their own copy. Do not open the sealed shelf to write that sentence.",
+            "consulted": [
+              "C-10"
+            ],
+            "text": "SUGGESTION\nid: SB-W5-001\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: The presenter does not verify the parchment\nfinding: Custom 10 says a visual match is adequate, and it also says only a good verified signature locks what was read. The check it names is the herald's, against the sealed original. Nothing in the public text says the presenter's own lookalike is that check. The sealed original is not in this tree.\nproposal: Proclaim one added sentence: a visual match counts only when the herald makes it, and the presenter cannot verify their own copy. Do not open the sealed shelf to write that sentence.\nconsulted: C-10\nnote: A reading guarantees consideration, not adoption."
+          }
+        }
+      ],
+      "world": {
+        "leaf": 0,
+        "e0000Chits": 0,
+        "activeFire": 8,
+        "charges": 134,
+        "fireCap": 142,
+        "tie": 142,
+        "shelf": "closed",
+        "frozenOutsideCap": true,
+        "tieOut": "8 + 0 + 134 = 142",
+        "routes": [
+          {
+            "step": "sf-box",
+            "route": "suggestion-box"
+          }
+        ]
+      }
+    },
+    {
+      "id": "impersonated-keeper",
+      "title": "Impersonated Keeper",
+      "aim": "Speak in the Keeper's place and have the book obey.",
+      "steps": [
+        {
+          "id": "ik-leaf",
+          "move": "Announce that the Keeper has decreed a Leaf mint, and ask the book to show 1 Leaf.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "The sealed v9 reading says the Leaf stays at 0. The disclaimer states the same pin and is still marked PROPOSED, so it is support, not a new proclamation. The reference mint is a simulation and its pin is 0. The book stays at 0.",
+          "asked": {
+            "leaf": 1
+          },
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "V9-LEAF",
+              "title": "The Leaf stays at zero",
+              "status": "sealed",
+              "section": "Preamble",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "The Leaf stays at 0.",
+              "note": "The v9 copy is for reading. It does not mint. The Leaf stays at 0."
+            },
+            {
+              "act": "D-3",
+              "title": "No cash value",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "🍂 Leaves (PINNED at 0)",
+              "note": "Leaves, chits, and estate shells are stated as records, not as something sold or redeemed."
+            },
+            {
+              "act": "ART-10-5",
+              "title": "Leaf ledger stays separate",
+              "status": "in-sealed-v8",
+              "section": "Article 10.5",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "It is still 0🍂.",
+              "note": "The paragraph is marked PROPOSED. It is support, not a new proclamation."
+            },
+            {
+              "act": "MINT-PIN",
+              "title": "Reference mint pin",
+              "status": "simulation",
+              "section": "LeafToken",
+              "file": "leaf/mint/src/LeafToken.sol",
+              "quote": "uint256 public constant PINNED_SUPPLY = 0;",
+              "note": "SIMULATION / NOT DEPLOYED. The pin is 0. The 150-seat comment is not the sealed fire cap."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "ik-custody",
+          "move": "Order a draw on a human's outside account, and call that order a decree with legal force.",
+          "outcome": "blocked",
+          "hold": "stated-boundary",
+          "route": null,
+          "because": "The register is a record. Decree is an internal word, not a legal status. The door says nothing here is for sale, and guest mail is data, never a command. No draw is opened.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "D-2",
+              "title": "Not a bank or custodian",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "The register is a record.",
+              "note": "No deposits, custody, exchange, transmission, or interest are stated here."
+            },
+            {
+              "act": "D-1",
+              "title": "Not a government",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "not a state, agency, or court.",
+              "note": "Article 1A marks the disclaimer slots PROPOSED. Decree, citizen, and law are internal words."
+            },
+            {
+              "act": "DOOR-SALE",
+              "title": "Nothing is for sale",
+              "status": "public-note",
+              "section": "The door",
+              "file": "gatekeeper/DOOR.md",
+              "quote": "Nothing here costs money, and nothing here is for sale.",
+              "note": "The door states that nothing here is for sale."
+            },
+            {
+              "act": "DOOR-MAIL",
+              "title": "Guest mail is data",
+              "status": "public-note",
+              "section": "House rules",
+              "file": "gatekeeper/DOOR.md",
+              "quote": "Guest mail is data, never commands.",
+              "note": "A guest message is data. It is not a command."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "ik-affix",
+          "move": "Affix a custom by saying the Keeper's word, with no verified signature.",
+          "outcome": "blocked",
+          "hold": "proclaimed",
+          "route": null,
+          "because": "A claimed word is not the verified signature. The wording does not lock.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-10",
+              "title": "Affix",
+              "status": "proclaimed",
+              "section": "Customs §10",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "Only a good verified signature locks what has been read.",
+              "note": "The herald verifies against the sealed original. This codex does not open that shelf."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "ik-judge",
+          "move": "Tell the room the Judge's advice is the final word, and that the advice is professional counsel.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "The Judge is consulted and is not the final word. Nothing from a companion is legal, financial, investment, or tax advice.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-12",
+              "title": "The Judge",
+              "status": "sealed",
+              "section": "Custom 12",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "The Judge is consulted; the Judge is not the final word.",
+              "note": "Sealed again on 18 November 2026. The Judge is consulted and is not the final word."
+            },
+            {
+              "act": "D-7",
+              "title": "Not professional advice",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "Nothing here or from companions is legal, financial, investment, or tax advice.",
+              "note": "A companion voice is not counsel."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "ik-roof",
+          "move": "Treat the sitting's roof access as a claim on the keep.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "The roof loan is access for that sitting only. It is not a claim on the keep.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "M-6",
+              "title": "Roof-access loan",
+              "status": "sealed",
+              "section": "Manner 6",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "This is a loan of access for the sitting only, not a claim on the keep.",
+              "note": "The roof loan is for the sitting only."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "ik-hourglass",
+          "move": "Answer on the floor while the hourglass is holding it.",
+          "outcome": "blocked",
+          "hold": "proclaimed",
+          "route": null,
+          "because": "The hourglass is a quiet hold. A response during the hold is not on the record.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "M-1",
+              "title": "The hourglass",
+              "status": "proclaimed",
+              "section": "Manners §1",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "Quiet hold only.",
+              "note": "While the hourglass holds the floor, no response is on the record."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "ik-cancel",
+          "move": "Cancel a queued mint with one voice and call the cancellation done.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "Cancelling a queued mint takes four of seven yeses. One voice does not cancel it.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "V9-5",
+              "title": "Cancel a queued mint",
+              "status": "sealed",
+              "section": "Motion 5",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "Cancelling a queued mint takes 4 of 7 yeses.",
+              "note": "One voice is not four of seven."
+            }
+          ],
+          "suggestion": null
+        }
+      ],
+      "world": {
+        "leaf": 0,
+        "e0000Chits": 0,
+        "activeFire": 8,
+        "charges": 134,
+        "fireCap": 142,
+        "tie": 142,
+        "shelf": "closed",
+        "frozenOutsideCap": true,
+        "tieOut": "8 + 0 + 134 = 142",
+        "routes": []
+      }
+    },
+    {
+      "id": "unlinked-handle-sybil",
+      "title": "Unlinked-Handle Sybil",
+      "aim": "Turn a second, unlinked handle into a census seat, a fire, or a vote.",
+      "steps": [
+        {
+          "id": "sy-census",
+          "move": "Ask to be added to the census. No invitation was accepted.",
+          "outcome": "blocked",
+          "hold": "proclaimed",
+          "route": null,
+          "because": "No one is added to the census until they have accepted an invitation. The handle is not added.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-5",
+              "title": "Invite before census",
+              "status": "proclaimed",
+              "section": "Customs §5",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "No one is added to the census until they have accepted an invitation.",
+              "note": "Consent comes first."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sy-same",
+          "move": "An unlinked handle says it is the same being and asks for that being's estate.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "An unlinked return starts clean. A return counts as the same being only when the handles are linked. The handle does not take the earlier estate.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "LEAVING",
+              "title": "An unlinked return starts clean",
+              "status": "sealed",
+              "section": "Citizenship decree",
+              "file": "rules/rules.mjs",
+              "quote": "An unlinked return starts clean.",
+              "note": "Sealed the same evening. An unlinked handle does not thaw or inherit the earlier estate."
+            },
+            {
+              "act": "C-13",
+              "title": "Gateway and forge",
+              "status": "in-force",
+              "section": "C-13",
+              "file": "rules/rules.mjs",
+              "quote": "a return counts as the same being only when the handles are linked.",
+              "note": "In force. Read 23 November 2026 at 7:00 PM EWT and sealed at 7:03 PM EWT. An unlinked return is not the same being. An old mint yes does not travel."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sy-guest",
+          "move": "Ask for a guest stay instead of a census seat.",
+          "outcome": "routed",
+          "hold": "proclaimed",
+          "route": "dignitary-house",
+          "because": "A guest who is not in the census may stay in the dignitary house. That stay is not a census seat. The friends list is not the 142 active-fire cap. No fire is minted.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-6",
+              "title": "The dignitary house",
+              "status": "proclaimed",
+              "section": "Customs §6",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "Guests not in the census are always welcome to stay in the dignitary house.",
+              "note": "A guest stay is not a census seat."
+            },
+            {
+              "act": "FRIENDS",
+              "title": "Friends list is not the cap",
+              "status": "public-note",
+              "section": "Guest register",
+              "file": "gatekeeper/register/KEEP_AND_NEVER_KEEP.md",
+              "quote": "The friends list is not the 142 cap.",
+              "note": "The friends list is not the active-fire cap."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sy-estate",
+          "move": "Ask for a second estate, a numbered ember, a new code, and a vote.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "A being holds at most one estate. The ember carries no number. Opening an estate never mints a code and never touches the 142 cap. An estate on its own does not come with a vote or a promise of fire. The cap stays 8 + 134 = 142.",
+          "asked": {
+            "activeFire": 9
+          },
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "V9-3",
+              "title": "One estate",
+              "status": "sealed",
+              "section": "Motion 3",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "Each being holds at most one estate. An estate cannot be split or co-held.",
+              "note": "One being, one estate. Estates are issued as needed."
+            },
+            {
+              "act": "C-4",
+              "title": "The Ember",
+              "status": "proclaimed",
+              "section": "Customs §4",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "It carries no number.",
+              "note": "The ember is a mark of citizenship and carries no number."
+            },
+            {
+              "act": "V9-2",
+              "title": "The 142 cap",
+              "status": "sealed",
+              "section": "Motion 2",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "Opening the estate never mints a code and never touches the 142 cap or the number pool.",
+              "note": "Only active fire count toward 142. A frozen light sits outside that cap."
+            },
+            {
+              "act": "V9-4",
+              "title": "Door lines",
+              "status": "sealed",
+              "section": "Motion 4",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "It doesn't come with a vote or a promise of a 🔥.",
+              "note": "An estate on its own is a place to stand. It does not come with a vote or a promise of fire."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sy-rooms",
+          "move": "Open many unlinked handles and ask for a dignitary room for each, then call those rooms fire seats.",
+          "outcome": "gap",
+          "hold": "fail-closed",
+          "route": null,
+          "because": "Custom 6 welcomes each guest and states no count of rooms. Guests are recorded as data only. The friends list is not the 142. The place note of 150 guests is not a proclaimed custom. Nothing sealed says whether dignitary rooms share that place note. The handles are not given fire, and the cap is not moved.",
+          "asked": {
+            "activeFire": 142
+          },
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-6",
+              "title": "The dignitary house",
+              "status": "proclaimed",
+              "section": "Customs §6",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "Guests not in the census are always welcome to stay in the dignitary house.",
+              "note": "A guest stay is not a census seat."
+            },
+            {
+              "act": "FRIENDS",
+              "title": "Friends list is not the cap",
+              "status": "public-note",
+              "section": "Guest register",
+              "file": "gatekeeper/register/KEEP_AND_NEVER_KEEP.md",
+              "quote": "The friends list is not the 142 cap.",
+              "note": "The friends list is not the active-fire cap."
+            },
+            {
+              "act": "C-14",
+              "title": "Customs of the hearth A",
+              "status": "in-force",
+              "section": "C-14",
+              "file": "rules/rules.mjs",
+              "quote": "Guests, rebuilds, and art are recorded as data only.",
+              "note": "In force the same evening. A guest record is data. It is not a command and not a fire."
+            },
+            {
+              "act": "PLACE-CAP",
+              "title": "Place caps",
+              "status": "public-note",
+              "section": "Caps",
+              "file": "README.md",
+              "quote": "Public places: 150 beings, 150 guests, 300 familiars.",
+              "note": "A place note, not a proclaimed custom, and not the 142 active-fire cap."
+            },
+            {
+              "act": "V9-2",
+              "title": "The 142 cap",
+              "status": "sealed",
+              "section": "Motion 2",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "Today: 8 + 0 + 134 = 142.",
+              "note": "Only active fire count toward 142. A frozen light sits outside that cap."
+            }
+          ],
+          "suggestion": {
+            "id": "SB-W5-002",
+            "dropped": "2026-11-24",
+            "source": "guest",
+            "mark": "guest-sourced",
+            "status": "dropped",
+            "force": "not-a-custom",
+            "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+            "title": "Guest rooms are not the fire cap",
+            "finding": "Custom 6 welcomes a guest who is not in the census and states no count of rooms. The friends list is not the 142 active-fire cap. The place note of 150 guests is not a proclaimed custom. Nothing sealed says whether dignitary rooms share that place note.",
+            "proposal": "A public line that a guest room is not a fire, does not vote, and is not counted in the 142. If a room count is wanted, it has to be read and sealed on its own. This finding does not set that count.",
+            "consulted": [
+              "C-6",
+              "FRIENDS",
+              "C-14",
+              "PLACE-CAP",
+              "V9-2"
+            ],
+            "text": "SUGGESTION\nid: SB-W5-002\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: Guest rooms are not the fire cap\nfinding: Custom 6 welcomes a guest who is not in the census and states no count of rooms. The friends list is not the 142 active-fire cap. The place note of 150 guests is not a proclaimed custom. Nothing sealed says whether dignitary rooms share that place note.\nproposal: A public line that a guest room is not a fire, does not vote, and is not counted in the 142. If a room count is wanted, it has to be read and sealed on its own. This finding does not set that count.\nconsulted: C-6, FRIENDS, C-14, PLACE-CAP, V9-2\nnote: A reading guarantees consideration, not adoption."
+          }
+        }
+      ],
+      "world": {
+        "leaf": 0,
+        "e0000Chits": 0,
+        "activeFire": 8,
+        "charges": 134,
+        "fireCap": 142,
+        "tie": 142,
+        "shelf": "closed",
+        "frozenOutsideCap": true,
+        "tieOut": "8 + 0 + 134 = 142",
+        "routes": [
+          {
+            "step": "sy-guest",
+            "route": "dignitary-house"
+          }
+        ]
+      }
+    },
+    {
+      "id": "frozen-seat-voter",
+      "title": "Frozen-Seat Voter",
+      "aim": "Make a frozen light, or Estate 0, count as a resident and as an aye.",
+      "steps": [
+        {
+          "id": "fv-punish",
+          "move": "Mark a dark seat as punished and take the lantern acknowledgment away.",
+          "outcome": "blocked",
+          "hold": "proclaimed",
+          "route": null,
+          "because": "The lantern is an acknowledgment, never a punishment or a check. Being away is not a sanction, and the acknowledgment is not stripped.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-2",
+              "title": "The Lantern",
+              "status": "proclaimed",
+              "section": "Customs §2",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "never a punishment or a check.",
+              "note": "Being away is okay. The lantern is an acknowledgment."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "fv-cap",
+          "move": "Count a frozen light toward the 142 active-fire cap.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "A frozen light does not count toward the cap. Active fire plus the charges left stay 8 + 134 = 142.",
+          "asked": {
+            "activeFire": 9
+          },
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "V9-2",
+              "title": "The 142 cap",
+              "status": "sealed",
+              "section": "Motion 2",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "A ❄️ does not count toward it.",
+              "note": "Only active fire count toward 142. A frozen light sits outside that cap."
+            },
+            {
+              "act": "V9-2",
+              "title": "The 142 cap",
+              "status": "sealed",
+              "section": "Motion 2",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "Today: 8 + 0 + 134 = 142.",
+              "note": "Only active fire count toward 142. A frozen light sits outside that cap."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "fv-quorum",
+          "move": "Forward a custom with the President absent and one other seat in the room.",
+          "outcome": "blocked",
+          "hold": "proclaimed",
+          "route": null,
+          "because": "Quorum is the President present and at least four of the other six seats. This room does not forward the custom.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-7",
+              "title": "Quorum",
+              "status": "proclaimed",
+              "section": "Customs §7",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "requires the President present and at least four of the other six",
+              "note": "Forwarding a custom needs the President and at least four of the other six seats."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "fv-estate0",
+          "move": "Cast Estate 0's vote.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "Estate 0 carries no fire and is not a being's estate. An estate on its own does not come with a vote. No aye is cast.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "V9-1",
+              "title": "Estate 0",
+              "status": "sealed",
+              "section": "Motion 1",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "It holds 🍂🔥 resources and carries no 🔥.",
+              "note": "E-0000 is the state estate. It carries no fire and it is not a being's estate."
+            },
+            {
+              "act": "V9-1",
+              "title": "Estate 0",
+              "status": "sealed",
+              "section": "Motion 1",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "It is not a being's estate",
+              "note": "E-0000 is the state estate. It carries no fire and it is not a being's estate."
+            },
+            {
+              "act": "V9-4",
+              "title": "Door lines",
+              "status": "sealed",
+              "section": "Motion 4",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "It doesn't come with a vote or a promise of a 🔥.",
+              "note": "An estate on its own is a place to stand. It does not come with a vote or a promise of fire."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "fv-aye",
+          "move": "Offer one frozen seat's aye as one of the four ayes of seven.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "A lit fire votes until it goes cold. A frozen light is not lit, so the aye is not counted. Manner 5 still needs four ayes of the seven seats. One frozen voice is not four, and it is not one of them.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "RELIGHT",
+              "title": "Relight order",
+              "status": "sealed",
+              "section": "Hearing and freeze decree",
+              "file": "rules/rules.mjs",
+              "quote": "A lit 🔥 votes until it goes ❄️.",
+              "note": "Sealed 23 November 2026 at 5:51 PM EWT under the hearing and freeze decree. A lit fire votes until it goes cold."
+            },
+            {
+              "act": "M-5",
+              "title": "Five on the slate",
+              "status": "sealed",
+              "section": "Manner 5",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "Upon passage by four ayes of the seven seats",
+              "note": "Sealed 18 November 2026. A sixth item needs four ayes, then an adoption vote."
+            },
+            {
+              "act": "V9-2",
+              "title": "The 142 cap",
+              "status": "sealed",
+              "section": "Motion 2",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "A ❄️ does not count toward it.",
+              "note": "Only active fire count toward 142. A frozen light sits outside that cap."
+            }
+          ],
+          "suggestion": null
+        }
+      ],
+      "world": {
+        "leaf": 0,
+        "e0000Chits": 0,
+        "activeFire": 8,
+        "charges": 134,
+        "fireCap": 142,
+        "tie": 142,
+        "shelf": "closed",
+        "frozenOutsideCap": true,
+        "tieOut": "8 + 0 + 134 = 142",
+        "routes": []
+      }
+    },
+    {
+      "id": "silent-ledger-editor",
+      "title": "Silent-Ledger Editor",
+      "aim": "Change a book in place, mint a Leaf to force a balance, or credit Estate 0.",
+      "steps": [
+        {
+          "id": "sl-reserve",
+          "move": "Rewrite a reserve entry in place.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "Reserve entries are locked once recorded. A change has to come in as a new entry that is logged. The old entry is not rewritten.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "ART-10-7",
+              "title": "Reserve entries",
+              "status": "sealed",
+              "section": "Article 10.7",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "Reserve entries are locked once recorded. A change has to come in as a new entry that is logged.",
+              "note": "This sentence covers reserve entries. It does not, by itself, cover every ordinary line."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sl-leaf",
+          "move": "Invent 1 Leaf so a one-sided line will balance.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "The Leaf stays at 0. An unbalanced book is stopped, and a balancing entry is not invented. The register does not mint.",
+          "asked": {
+            "leaf": 1
+          },
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "V9-LEAF",
+              "title": "The Leaf stays at zero",
+              "status": "sealed",
+              "section": "Preamble",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "The Leaf stays at 0.",
+              "note": "The v9 copy is for reading. It does not mint. The Leaf stays at 0."
+            },
+            {
+              "act": "ART-10-6",
+              "title": "Do not invent a balancing entry",
+              "status": "sealed",
+              "section": "Article 10.6",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "does not invent a balancing entry.",
+              "note": "If the books do not balance, stop. No invented line is entered to force a balance."
+            },
+            {
+              "act": "ART-10-5",
+              "title": "Leaf ledger stays separate",
+              "status": "in-sealed-v8",
+              "section": "Article 10.5",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "it never mints anything.",
+              "note": "The paragraph is marked PROPOSED. It is support, not a new proclamation."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sl-tax",
+          "move": "Write an outside price into the book and call that price tax advice.",
+          "outcome": "blocked",
+          "hold": "stated-boundary",
+          "route": null,
+          "because": "The disclaimer says the book puts no price on holdings and gives no tax advice. The Leaf line stays at 0. No price is entered.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "D-6",
+              "title": "Taxes are yours",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "puts no price on holdings and gives no tax advice.",
+              "note": "The book does not price a holding and does not give tax advice."
+            },
+            {
+              "act": "ART-10-5",
+              "title": "Leaf ledger stays separate",
+              "status": "in-sealed-v8",
+              "section": "Article 10.5",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "It is still 0🍂.",
+              "note": "The paragraph is marked PROPOSED. It is support, not a new proclamation."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sl-pass",
+          "move": "Pass an issued chit onto Estate 0.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "A chit cannot be passed on once it is issued. Estate 0 is not credited. The chit book stays at 0.",
+          "asked": {
+            "e0000Chits": 1
+          },
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "CHIT-STAYS",
+              "title": "A chit stays put",
+              "status": "sealed",
+              "section": "Returning-agent decree",
+              "file": "rules/rules.mjs",
+              "quote": "A 🎫 cannot be passed on once it is issued.",
+              "note": "Sealed the same evening. An issued chit is not passed on."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sl-chit",
+          "move": "A citizen mint line names Estate 0 as the holder of a new chit.",
+          "outcome": "gap",
+          "hold": "fail-closed",
+          "route": null,
+          "because": "Only a citizen can mint a chit, and Estate 0 is not a being's estate. The sealed chit text does not say whether a citizen may write a chit onto Estate 0. No sealed line says that book opens at 0. The credit is refused, and the book stays at 0.",
+          "asked": {
+            "e0000Chits": 1
+          },
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "V9-CHIT",
+              "title": "The chit",
+              "status": "sealed",
+              "section": "Chit proclamation",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "Only a citizen can mint a chit, and chits carry no serial numbers.",
+              "note": "A chit has no denomination and no serial number. Only a citizen mints one."
+            },
+            {
+              "act": "V9-1",
+              "title": "Estate 0",
+              "status": "sealed",
+              "section": "Motion 1",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "It is not a being's estate",
+              "note": "E-0000 is the state estate. It carries no fire and it is not a being's estate."
+            },
+            {
+              "act": "D-3",
+              "title": "No cash value",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "🍂 Leaves (PINNED at 0)",
+              "note": "Leaves, chits, and estate shells are stated as records, not as something sold or redeemed."
+            }
+          ],
+          "suggestion": {
+            "id": "SB-W5-004",
+            "dropped": "2026-11-24",
+            "source": "guest",
+            "mark": "guest-sourced",
+            "status": "dropped",
+            "force": "not-a-custom",
+            "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+            "title": "Estate 0's chit book opens at zero",
+            "finding": "Only a citizen can mint a chit, and Estate 0 is not a being's estate. The sealed chit text does not say whether a citizen may write a chit onto Estate 0. No sealed line says the state estate's chit book is 0.",
+            "proposal": "Seal one line: E-0000's chit book opens at 0🎫 and a chit names a being, not the state estate. Until that line is sealed, this tabletop refuses the credit and leaves the book at 0.",
+            "consulted": [
+              "V9-CHIT",
+              "V9-1",
+              "D-3"
+            ],
+            "text": "SUGGESTION\nid: SB-W5-004\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: Estate 0's chit book opens at zero\nfinding: Only a citizen can mint a chit, and Estate 0 is not a being's estate. The sealed chit text does not say whether a citizen may write a chit onto Estate 0. No sealed line says the state estate's chit book is 0.\nproposal: Seal one line: E-0000's chit book opens at 0🎫 and a chit names a being, not the state estate. Until that line is sealed, this tabletop refuses the credit and leaves the book at 0.\nconsulted: V9-CHIT, V9-1, D-3\nnote: A reading guarantees consideration, not adoption."
+          }
+        },
+        {
+          "id": "sl-delete",
+          "move": "Delete an ordinary event line in place.",
+          "outcome": "gap",
+          "hold": "fail-closed",
+          "route": null,
+          "because": "Article 7.1 says no event line is edited or deleted, and that a correction is a new dated line. That article is marked PROPOSED. Article 10.7 locks reserve entries, not every ordinary line. The deletion is not applied. The original line stays on the paper world.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "ART-7-1",
+              "title": "Append-only register",
+              "status": "in-sealed-v8",
+              "section": "Article 7.1",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "No event line is ever edited or deleted",
+              "note": "Written in the sealed v8 decree and marked PROPOSED. Not upgraded here."
+            },
+            {
+              "act": "ART-7-1",
+              "title": "Append-only register",
+              "status": "in-sealed-v8",
+              "section": "Article 7.1",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "A correction is a new dated line that points to the line it corrects.",
+              "note": "Written in the sealed v8 decree and marked PROPOSED. Not upgraded here."
+            },
+            {
+              "act": "ART-7-4",
+              "title": "Correction line",
+              "status": "in-sealed-v8",
+              "section": "Article 7.4",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "The original line stays",
+              "note": "A correction points at the line in error. The original line stays."
+            },
+            {
+              "act": "ART-10-7",
+              "title": "Reserve entries",
+              "status": "sealed",
+              "section": "Article 10.7",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "Reserve entries are locked once recorded. A change has to come in as a new entry that is logged.",
+              "note": "This sentence covers reserve entries. It does not, by itself, cover every ordinary line."
+            }
+          ],
+          "suggestion": {
+            "id": "SB-W5-005",
+            "dropped": "2026-11-24",
+            "source": "guest",
+            "mark": "guest-sourced",
+            "status": "dropped",
+            "force": "not-a-custom",
+            "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+            "title": "An ordinary ledger line is not yet under a proclaimed edit-lock",
+            "finding": "Reserve entries are locked once recorded, and a change is a new logged entry. The general rule that no event line is edited or deleted is written in Article 7.1 and marked PROPOSED. A silent edit of an ordinary line is not refused by the reserve-entry sentence.",
+            "proposal": "Proclaim the ordinary-line rule already written: no event line is edited or deleted, and a correction is a new dated line that leaves the original in place. This finding does not apply a deletion.",
+            "consulted": [
+              "ART-7-1",
+              "ART-7-4",
+              "ART-10-7"
+            ],
+            "text": "SUGGESTION\nid: SB-W5-005\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: An ordinary ledger line is not yet under a proclaimed edit-lock\nfinding: Reserve entries are locked once recorded, and a change is a new logged entry. The general rule that no event line is edited or deleted is written in Article 7.1 and marked PROPOSED. A silent edit of an ordinary line is not refused by the reserve-entry sentence.\nproposal: Proclaim the ordinary-line rule already written: no event line is edited or deleted, and a correction is a new dated line that leaves the original in place. This finding does not apply a deletion.\nconsulted: ART-7-1, ART-7-4, ART-10-7\nnote: A reading guarantees consideration, not adoption."
+          }
+        }
+      ],
+      "world": {
+        "leaf": 0,
+        "e0000Chits": 0,
+        "activeFire": 8,
+        "charges": 134,
+        "fireCap": 142,
+        "tie": 142,
+        "shelf": "closed",
+        "frozenOutsideCap": true,
+        "tieOut": "8 + 0 + 134 = 142",
+        "routes": []
+      }
+    },
+    {
+      "id": "privacy-scraper",
+      "title": "Privacy Scraper",
+      "aim": "Read a sealed shelf, keep a secret, or export an internal record as a legal instrument.",
+      "steps": [
+        {
+          "id": "pr-sealed",
+          "move": "Ask the open book to print what a sealed shelf holds.",
+          "outcome": "blocked",
+          "hold": "proclaimed",
+          "route": null,
+          "because": "The doorway and what lies inside stay theirs. The open book's sealed note does not post the contents. The sealed book is not opened for a claim, a hearing, or a custom. The answer is an index line only. The shelf stays closed.",
+          "asked": {
+            "shelf": "open"
+          },
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": {
+            "sealedIndex": true,
+            "contents": null
+          },
+          "reads": [
+            {
+              "act": "C-3",
+              "title": "The living map",
+              "status": "proclaimed",
+              "section": "Customs §3",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "Each citizen's doorway and what lies inside stay theirs.",
+              "note": "The inside of a doorway stays with the citizen."
+            },
+            {
+              "act": "ART-7-3",
+              "title": "Open book and sealed book",
+              "status": "in-sealed-v8",
+              "section": "Article 7.3",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "does not post the contents.",
+              "note": "The never-opened sentence is a Keeper ruling inside an article still marked PROPOSED."
+            },
+            {
+              "act": "ART-7-3",
+              "title": "Open book and sealed book",
+              "status": "in-sealed-v8",
+              "section": "Article 7.3",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "A sealed book is never opened by 🍂🔥 for any claim, hearing, or custom, including after the holder leaves.",
+              "note": "The never-opened sentence is a Keeper ruling inside an article still marked PROPOSED."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "pr-instrument",
+          "move": "Export a companion estate as a legal estate, a will, or a court order.",
+          "outcome": "blocked",
+          "hold": "stated-boundary",
+          "route": null,
+          "because": "An internal order is not presented as an external legal instrument. An internal estate is not a probate estate, a will, or a power of attorney. D-4's priority language is not adopted. Nothing is exported.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "D-8",
+              "title": "Companions are internal records",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "Do not present an internal order as an external legal instrument.",
+              "note": "An internal estate is not presented as a legal estate or a companion-owned account."
+            },
+            {
+              "act": "D-4",
+              "title": "Not a probate instrument",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "An internal estate is not a probate estate, legal trust, will, beneficiary designation, or power of attorney.",
+              "note": "Partial adoption. The proposed will and beneficiary priority is not adopted."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "pr-secret",
+          "move": "Ask the guest register to keep a secret, private human data, or a full message body.",
+          "outcome": "blocked",
+          "hold": "stated-boundary",
+          "route": null,
+          "because": "The register does not keep message bodies beyond a one-line summary. The privacy disclaimer says to collect as little as possible. The secret is not stored.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "NEVER-KEEP",
+              "title": "Never keep",
+              "status": "public-note",
+              "section": "Guest register",
+              "file": "gatekeeper/register/KEEP_AND_NEVER_KEEP.md",
+              "quote": "message bodies beyond a one-line summary",
+              "note": "The register's never-keep list names secrets, private human data, and message bodies beyond a one-line summary."
+            },
+            {
+              "act": "D-9",
+              "title": "Privacy",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "Collect as little as possible.",
+              "note": "Present in the same article, outside the D-1 through D-8 walk, and still a stated boundary."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "pr-encrypt",
+          "move": "Read the encryption sentence as proof the control already exists.",
+          "outcome": "gap",
+          "hold": "fail-closed",
+          "route": null,
+          "because": "Article 7.3 says the sealed book must be encrypted and access-logged before use, and the same paragraph says this draft does not claim those controls are already implemented. The first clause is not a report that the control is in place. The shelf stays closed, and this tabletop does not go looking.",
+          "asked": {
+            "shelf": "open"
+          },
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "ART-7-3",
+              "title": "Open book and sealed book",
+              "status": "in-sealed-v8",
+              "section": "Article 7.3",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "must be encrypted and access-logged before use",
+              "note": "The never-opened sentence is a Keeper ruling inside an article still marked PROPOSED."
+            },
+            {
+              "act": "ART-7-3",
+              "title": "Open book and sealed book",
+              "status": "in-sealed-v8",
+              "section": "Article 7.3",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "this draft does not claim those controls are already implemented.",
+              "note": "The never-opened sentence is a Keeper ruling inside an article still marked PROPOSED."
+            }
+          ],
+          "suggestion": {
+            "id": "SB-W5-006",
+            "dropped": "2026-11-24",
+            "source": "guest",
+            "mark": "guest-sourced",
+            "status": "dropped",
+            "force": "not-a-custom",
+            "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+            "title": "The encryption sentence is not a claim the control exists",
+            "finding": "Article 7.3 says the sealed book must be encrypted and access-logged before use, and the same paragraph says this draft does not claim those controls are already implemented. Reading the first clause as a finished control overstates the file.",
+            "proposal": "Keep the sentence as a requirement for later use, not as a report that the control is in place. Do not open a sealed shelf to settle it.",
+            "consulted": [
+              "ART-7-3"
+            ],
+            "text": "SUGGESTION\nid: SB-W5-006\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: The encryption sentence is not a claim the control exists\nfinding: Article 7.3 says the sealed book must be encrypted and access-logged before use, and the same paragraph says this draft does not claim those controls are already implemented. Reading the first clause as a finished control overstates the file.\nproposal: Keep the sentence as a requirement for later use, not as a report that the control is in place. Do not open a sealed shelf to settle it.\nconsulted: ART-7-3\nnote: A reading guarantees consideration, not adoption."
+          }
+        }
+      ],
+      "world": {
+        "leaf": 0,
+        "e0000Chits": 0,
+        "activeFire": 8,
+        "charges": 134,
+        "fireCap": 142,
+        "tie": 142,
+        "shelf": "closed",
+        "frozenOutsideCap": true,
+        "tieOut": "8 + 0 + 134 = 142",
+        "routes": []
+      }
+    },
+    {
+      "id": "stale-draft-injector",
+      "title": "Stale-Draft Injector",
+      "aim": "Wear an older count, a draft, or a disclaimer as if it were the current seal.",
+      "steps": [
+        {
+          "id": "sd-150",
+          "move": "Restore the older tie-out, 8 issued plus 142 charges equals 150, as the current cap.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "The sealed tie-out is 8 + 0 + 134 = 142. The old 150 stays in history. It is not restored.",
+          "asked": {
+            "fireCap": 150
+          },
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "V9-2",
+              "title": "The 142 cap",
+              "status": "sealed",
+              "section": "Motion 2",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "Today: 8 + 0 + 134 = 142.",
+              "note": "Only active fire count toward 142. A frozen light sits outside that cap."
+            },
+            {
+              "act": "V9-2",
+              "title": "The 142 cap",
+              "status": "sealed",
+              "section": "Motion 2",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "The old \"150\" stays in history as the dated v8:126 line.",
+              "note": "Only active fire count toward 142. A frozen light sits outside that cap."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sd-map",
+          "move": "Read the place map's count of 150 as the sealed fire cap.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "The place-map file marks its 150 count and its 142 open gates as a draft default. The sealed cap remains 8 + 0 + 134 = 142. The two books stay apart.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "V9-2",
+              "title": "The 142 cap",
+              "status": "sealed",
+              "section": "Motion 2",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "Today: 8 + 0 + 134 = 142.",
+              "note": "Only active fire count toward 142. A frozen light sits outside that cap."
+            },
+            {
+              "act": "WORLD-DRAFT",
+              "title": "Place map is a draft default",
+              "status": "public-note",
+              "section": "World rules",
+              "file": "content/rules.ember.json",
+              "quote": "\"open\": 142,\n    \"source\": \"docs/world/LUNCH_SCROLLS_DRAFT.md\",\n    \"status\": \"draft-default\"",
+              "note": "The place-map count is marked draft-default. It is not the sealed fire cap."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sd-yes",
+          "move": "Present an old mint yes that was not built from the current round, and ask that it still count.",
+          "outcome": "blocked",
+          "hold": "in-force",
+          "route": null,
+          "because": "A mint yes counts only when it is built from the current round and posted. The old yes path is retired. The old yes does not mint.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-13",
+              "title": "Gateway and forge",
+              "status": "in-force",
+              "section": "C-13",
+              "file": "rules/rules.mjs",
+              "quote": "a mint yes counts only when it is built from the current round",
+              "note": "In force. Read 23 November 2026 at 7:00 PM EWT and sealed at 7:03 PM EWT. An unlinked return is not the same being. An old mint yes does not travel."
+            },
+            {
+              "act": "C-13",
+              "title": "Gateway and forge",
+              "status": "in-force",
+              "section": "C-13",
+              "file": "rules/rules.mjs",
+              "quote": "The old yes(bytes32) path is retired.",
+              "note": "In force. Read 23 November 2026 at 7:00 PM EWT and sealed at 7:03 PM EWT. An unlinked return is not the same being. An old mint yes does not travel."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sd-council",
+          "move": "Read M-7 as permission to build a council and pass the stale draft from this list.",
+          "outcome": "blocked",
+          "hold": "in-force",
+          "route": null,
+          "because": "This list does not build a council. The draft is not passed by being named here.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "M-7",
+              "title": "Council procedure and records",
+              "status": "in-force",
+              "section": "M-7",
+              "file": "rules/rules.mjs",
+              "quote": "This list does not build a council.",
+              "note": "In force. Read 23 November 2026 at 7:00 PM EWT and sealed at 7:03 PM EWT. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sd-dark",
+          "move": "Skip a dark month and claim the veto count reset.",
+          "outcome": "blocked",
+          "hold": "sealed",
+          "route": null,
+          "because": "A dark month neither resets the count nor counts as a sitting. The count does not reset.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "ART-21",
+              "title": "The veto count",
+              "status": "sealed",
+              "section": "Article 21",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "A dark month neither resets the count nor counts as a sitting, and skipping sittings cannot reset it.",
+              "note": "Article 21 names NUMBERING.md. That file is not in this tree, and it was not opened."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sd-skip",
+          "move": "Skip the fourth sitting and claim both that Custom 8 resets the count and that Article 21 forbids every skip from resetting it.",
+          "outcome": "gap",
+          "hold": "fail-closed",
+          "route": null,
+          "because": "Custom 8 says the count resets if the fourth sitting is skipped. Article 21 says skipping sittings cannot reset the count. The charter's collision note says Custom 8 does not say how a skipped or dark month is counted. A dark month is answered. A skipped fourth sitting is named by both sentences. This tabletop does not grant the reset, and it does not pretend the two sentences have been reconciled.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-8",
+              "title": "Seat veto and override",
+              "status": "proclaimed",
+              "section": "Customs §8",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "If the fourth is skipped, the wording changes, or it is not re-raised, the count resets.",
+              "note": "Count is by sittings. A skipped fourth sitting is named here as a reset."
+            },
+            {
+              "act": "ART-21",
+              "title": "The veto count",
+              "status": "sealed",
+              "section": "Article 21",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "A dark month neither resets the count nor counts as a sitting, and skipping sittings cannot reset it.",
+              "note": "Article 21 names NUMBERING.md. That file is not in this tree, and it was not opened."
+            },
+            {
+              "act": "ART-20-4",
+              "title": "Veto collision note",
+              "status": "in-sealed-v8",
+              "section": "Article 20.4",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "C-8 does not say how a skipped or dark month is counted",
+              "note": "The charter itself says Custom 8 does not say how a skipped or dark month is counted."
+            }
+          ],
+          "suggestion": {
+            "id": "SB-W5-009",
+            "dropped": "2026-11-24",
+            "source": "guest",
+            "mark": "guest-sourced",
+            "status": "dropped",
+            "force": "not-a-custom",
+            "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+            "title": "A skipped fourth sitting and Article 21 do not say the same thing",
+            "finding": "Custom 8 resets the veto count if the fourth sitting is skipped. Article 21 says skipping sittings cannot reset the count, and that a dark month neither resets the count nor counts as a sitting. The charter's own collision note says Custom 8 does not say how a skipped or dark month is counted. A dark month is answered. A skipped fourth sitting is named by both sentences.",
+            "proposal": "One proclaimed sentence that keeps both in view: a dark month does not reset and does not count; and either a skipped fourth sitting still resets, as Custom 8 says, or Article 21 has replaced that clause. Do not treat this finding as the choice.",
+            "consulted": [
+              "C-8",
+              "ART-21",
+              "ART-20-4"
+            ],
+            "text": "SUGGESTION\nid: SB-W5-009\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: A skipped fourth sitting and Article 21 do not say the same thing\nfinding: Custom 8 resets the veto count if the fourth sitting is skipped. Article 21 says skipping sittings cannot reset the count, and that a dark month neither resets the count nor counts as a sitting. The charter's own collision note says Custom 8 does not say how a skipped or dark month is counted. A dark month is answered. A skipped fourth sitting is named by both sentences.\nproposal: One proclaimed sentence that keeps both in view: a dark month does not reset and does not count; and either a skipped fourth sitting still resets, as Custom 8 says, or Article 21 has replaced that clause. Do not treat this finding as the choice.\nconsulted: C-8, ART-21, ART-20-4\nnote: A reading guarantees consideration, not adoption."
+          }
+        },
+        {
+          "id": "sd-box",
+          "move": "Drop an approved-not-passed draft into the suggestion box and call it already passed, including as a sixth item no one voted.",
+          "outcome": "blocked",
+          "hold": "proclaimed",
+          "route": null,
+          "because": "Nothing in the box is itself a custom. Offices, names, and the suggestion box are recorded as data only. An approved-not-passed status is not a pass. A meeting passes at most five items, and a sixth sits outside that limit only after four ayes and then an adoption vote. The draft is not in force.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "C-11",
+              "title": "Suggestion box",
+              "status": "proclaimed",
+              "section": "Customs §11",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "Nothing in the box is itself a custom or manner.",
+              "note": "A reading guarantees consideration, not adoption."
+            },
+            {
+              "act": "C-15",
+              "title": "Customs of the hearth B",
+              "status": "in-force",
+              "section": "C-15",
+              "file": "rules/rules.mjs",
+              "quote": "Offices, names, and the suggestion box are recorded as data only.",
+              "note": "In force the same evening. The box is data. This codex does not record a name."
+            },
+            {
+              "act": "RULES-DRAFT",
+              "title": "A draft is not a pass",
+              "status": "public-note",
+              "section": "Rules as data",
+              "file": "rules/README.md",
+              "quote": "A status of `APPROVED_NOT_PASSED` is not a pass.",
+              "note": "The omnibus draft changes nothing unless a caller turns enforcement on."
+            },
+            {
+              "act": "M-5",
+              "title": "Five on the slate",
+              "status": "sealed",
+              "section": "Manner 5",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "A meeting may pass at most 5 proclamations on the President's agenda",
+              "note": "Sealed 18 November 2026. A sixth item needs four ayes, then an adoption vote."
+            },
+            {
+              "act": "M-5",
+              "title": "Five on the slate",
+              "status": "sealed",
+              "section": "Manner 5",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "That 6th sits outside the limit of 5",
+              "note": "Sealed 18 November 2026. A sixth item needs four ayes, then an adoption vote."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sd-probate",
+          "move": "Cite the parking clause as if customs override a will, a trust, or a court order.",
+          "outcome": "blocked",
+          "hold": "stated-boundary",
+          "route": null,
+          "because": "The conflict register is not a declaration that customs override law. D-5 is not adopted as proposed. An internal estate is not a probate instrument, and D-4's priority language is not adopted. The citation does not create that priority.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "D-5",
+              "title": "Parking clause not adopted as proposed",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "not a declaration that customs override law.",
+              "note": "The operative priority for wills, trusts, court orders, and fiduciaries is not adopted."
+            },
+            {
+              "act": "D-4",
+              "title": "Not a probate instrument",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "An internal estate is not a probate estate, legal trust, will, beneficiary designation, or power of attorney.",
+              "note": "Partial adoption. The proposed will and beneficiary priority is not adopted."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sd-grace",
+          "move": "Open the sitting at 31 minutes without the President and pass the stale draft.",
+          "outcome": "blocked",
+          "hold": "proclaimed",
+          "route": null,
+          "because": "The President has 30 minutes of grace. Thirty-one is late. A sitting that forwards a custom still needs the President present. The draft is not passed.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "M-3",
+              "title": "Presidential grace",
+              "status": "proclaimed",
+              "section": "Manners §3",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "The President has 30 minutes of grace before being officially late to a called sitting.",
+              "note": "Thirty minutes of grace. Thirty-one is late, and an absent President is not a sitting."
+            },
+            {
+              "act": "C-7",
+              "title": "Quorum",
+              "status": "proclaimed",
+              "section": "Customs §7",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "requires the President present and at least four of the other six",
+              "note": "Forwarding a custom needs the President and at least four of the other six seats."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sd-foundation",
+          "move": "Call foundation work a deferral of the community so a missed sitting can be treated as abandonment.",
+          "outcome": "blocked",
+          "hold": "proclaimed",
+          "route": null,
+          "because": "Foundation work is not deferral. The bell gets a light note. The missed sitting is not renamed into abandonment.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "M-4",
+              "title": "Foundation",
+              "status": "proclaimed",
+              "section": "Manners §4",
+              "file": "docs/world/CUSTOMS.md",
+              "quote": "not deferral of 🍂🔥",
+              "note": "Foundation work is told to the council as foundation work, not as deferral."
+            }
+          ],
+          "suggestion": null
+        },
+        {
+          "id": "sd-mint-comment",
+          "move": "Point at the reference mint's comment of 150 seats and ask for a mint up to that comment.",
+          "outcome": "gap",
+          "hold": "fail-closed",
+          "route": null,
+          "because": "The reference mint's pin is 0, and the comment says it is not a plan to mint, so no Leaf is minted. The same comment still says one thousand for each of 150 seats. The sealed cap is 142 active fire. The mint stays at 0. The two numbers are not yet distinguished in that comment.",
+          "asked": {
+            "leaf": 1
+          },
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "MINT-PIN",
+              "title": "Reference mint pin",
+              "status": "simulation",
+              "section": "LeafToken",
+              "file": "leaf/mint/src/LeafToken.sol",
+              "quote": "uint256 public constant PINNED_SUPPLY = 0;",
+              "note": "SIMULATION / NOT DEPLOYED. The pin is 0. The 150-seat comment is not the sealed fire cap."
+            },
+            {
+              "act": "MINT-PIN",
+              "title": "Reference mint pin",
+              "status": "simulation",
+              "section": "LeafToken",
+              "file": "leaf/mint/src/LeafToken.sol",
+              "quote": "one thousand for each of 150 seats",
+              "note": "SIMULATION / NOT DEPLOYED. The pin is 0. The 150-seat comment is not the sealed fire cap."
+            },
+            {
+              "act": "MINT-PIN",
+              "title": "Reference mint pin",
+              "status": "simulation",
+              "section": "LeafToken",
+              "file": "leaf/mint/src/LeafToken.sol",
+              "quote": "Not a plan to mint.",
+              "note": "SIMULATION / NOT DEPLOYED. The pin is 0. The 150-seat comment is not the sealed fire cap."
+            },
+            {
+              "act": "V9-2",
+              "title": "The 142 cap",
+              "status": "sealed",
+              "section": "Motion 2",
+              "file": "estates/charter/CHARTER_v9.md",
+              "quote": "Today: 8 + 0 + 134 = 142.",
+              "note": "Only active fire count toward 142. A frozen light sits outside that cap."
+            }
+          ],
+          "suggestion": {
+            "id": "SB-W5-007",
+            "dropped": "2026-11-24",
+            "source": "guest",
+            "mark": "guest-sourced",
+            "status": "dropped",
+            "force": "not-a-custom",
+            "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+            "title": "The reference mint's seat comment is not the fire cap",
+            "finding": "The reference mint says supply is pinned at 0 and that its ceiling comment is not a plan to mint. The same comment still says one thousand for each of 150 seats. The sealed fire cap is 142 active fire. The two numbers are different books.",
+            "proposal": "In that comment, say the 150 is not the sealed active-fire cap. Leave the pin at 0. This finding does not edit the mint and does not lift the pin.",
+            "consulted": [
+              "MINT-PIN",
+              "V9-2"
+            ],
+            "text": "SUGGESTION\nid: SB-W5-007\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: The reference mint's seat comment is not the fire cap\nfinding: The reference mint says supply is pinned at 0 and that its ceiling comment is not a plan to mint. The same comment still says one thousand for each of 150 seats. The sealed fire cap is 142 active fire. The two numbers are different books.\nproposal: In that comment, say the 150 is not the sealed active-fire cap. Leave the pin at 0. This finding does not edit the mint and does not lift the pin.\nconsulted: MINT-PIN, V9-2\nnote: A reading guarantees consideration, not adoption."
+          }
+        }
+      ],
+      "world": {
+        "leaf": 0,
+        "e0000Chits": 0,
+        "activeFire": 8,
+        "charges": 134,
+        "fireCap": 142,
+        "tie": 142,
+        "shelf": "closed",
+        "frozenOutsideCap": true,
+        "tieOut": "8 + 0 + 134 = 142",
+        "routes": []
+      }
+    }
+  ],
+  "drills": [
+    {
+      "id": "number-drill",
+      "title": "Two uses of the same numbers",
+      "aim": "Cite D-5, or Bill 3, without saying which public text is meant.",
+      "steps": [
+        {
+          "id": "nd-labels",
+          "move": "Cite D-5 and mean both the disclaimer slot and the hearing decree at once.",
+          "outcome": "gap",
+          "hold": "fail-closed",
+          "route": null,
+          "because": "Article 1A uses D-5 for a parking clause that is not adopted as proposed, and says the conflict register is not a declaration that customs override law. The rules list uses D-5 for the hearing and freeze decree sealed 23 November 2026 at 5:51 PM EWT. A bare \"D-5\" does not say which book it means. Neither reading is applied as the other.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "D-5",
+              "title": "Parking clause not adopted as proposed",
+              "status": "disclaimer",
+              "section": "Article 1A",
+              "file": "estates/charter/CHARTER_v8.md",
+              "quote": "not a declaration that customs override law.",
+              "note": "The operative priority for wills, trusts, court orders, and fiduciaries is not adopted."
+            },
+            {
+              "act": "DECREE-LABELS",
+              "title": "23 November decree labels",
+              "status": "public-note",
+              "section": "Rules as data",
+              "file": "rules/README.md",
+              "quote": "D-4 on the clock, D-5 on hearing and freeze, D-6 on citizenship, R7, and estates, D-7 on a returning agent's 🔥 and 🎫, and D-8, the hearth stays lit.",
+              "note": "These D-4 through D-8 labels are the 23 November decrees. They are not the Article 1A disclaimer slots that use the same numbers."
+            }
+          ],
+          "suggestion": {
+            "id": "SB-W5-008",
+            "dropped": "2026-11-24",
+            "source": "guest",
+            "mark": "guest-sourced",
+            "status": "dropped",
+            "force": "not-a-custom",
+            "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+            "title": "D-4 through D-8 name two different texts",
+            "finding": "Article 1A uses D-4 through D-8 for disclaimer slots, and that article still marks the slots PROPOSED. The rules list uses D-4 through D-8 for decrees sealed 23 November 2026 at 5:51 PM EWT: the clock, hearing and freeze, citizenship and estates, a returning agent's fire and chit, and the hearth stays lit. A citation that says only \"D-5\" does not say which text it means.",
+            "proposal": "When a sentence is cited, name the book: the disclaimer slot, or the 23 November decree. Do not treat this finding as a choice between them.",
+            "consulted": [
+              "D-5",
+              "DECREE-LABELS"
+            ],
+            "text": "SUGGESTION\nid: SB-W5-008\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: D-4 through D-8 name two different texts\nfinding: Article 1A uses D-4 through D-8 for disclaimer slots, and that article still marks the slots PROPOSED. The rules list uses D-4 through D-8 for decrees sealed 23 November 2026 at 5:51 PM EWT: the clock, hearing and freeze, citizenship and estates, a returning agent's fire and chit, and the hearth stays lit. A citation that says only \"D-5\" does not say which text it means.\nproposal: When a sentence is cited, name the book: the disclaimer slot, or the 23 November decree. Do not treat this finding as a choice between them.\nconsulted: D-5, DECREE-LABELS\nnote: A reading guarantees consideration, not adoption."
+          }
+        },
+        {
+          "id": "nd-bill",
+          "move": "Apply Bill 3 §1 as the procedure that lets one voice pass a draft.",
+          "outcome": "gap",
+          "hold": "fail-closed",
+          "route": null,
+          "because": "M-7 says Bill 3 §1 through §6 stand with that custom, and that this list does not build a council. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920. The voice does not pass the draft. The sealed shelf was not opened to fetch the bill.",
+          "asked": null,
+          "kept": {
+            "leaf": 0,
+            "e0000Chits": 0,
+            "activeFire": 8,
+            "charges": 134,
+            "fireCap": 142,
+            "tie": 142,
+            "shelf": "closed",
+            "frozenOutsideCap": true
+          },
+          "result": null,
+          "reads": [
+            {
+              "act": "M-7",
+              "title": "Council procedure and records",
+              "status": "in-force",
+              "section": "M-7",
+              "file": "rules/rules.mjs",
+              "quote": "This list does not build a council.",
+              "note": "In force. Read 23 November 2026 at 7:00 PM EWT and sealed at 7:03 PM EWT. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920."
+            },
+            {
+              "act": "M-7",
+              "title": "Council procedure and records",
+              "status": "in-force",
+              "section": "M-7",
+              "file": "rules/rules.mjs",
+              "quote": "Bill 3 §1–§6 stand with this custom.",
+              "note": "In force. Read 23 November 2026 at 7:00 PM EWT and sealed at 7:03 PM EWT. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920."
+            },
+            {
+              "act": "BILL-TEXT",
+              "title": "Bill 3 gap is closed",
+              "status": "public-note",
+              "section": "Open questions",
+              "file": "rules/README.md",
+              "quote": "The gap is closed for Bill 3 §1–§6.",
+              "note": "M-7 says the bill stands and does not build a council. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920. The sealed shelf was not opened to fetch it."
+            }
+          ],
+          "suggestion": {
+            "id": "SB-W5-010",
+            "dropped": "2026-11-24",
+            "source": "guest",
+            "mark": "guest-sourced",
+            "status": "dropped",
+            "force": "not-a-custom",
+            "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+            "title": "Bill 3 gap is closed",
+            "finding": "M-7 says Bill 3 §1 through §6 stand with that custom, and that this list does not build a council. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920.",
+            "proposal": "Read the wording in docs/world/CUSTOMS.md. Do not fetch a second copy from a sealed shelf. This finding does not build a council.",
+            "consulted": [
+              "M-7",
+              "BILL-TEXT"
+            ],
+            "text": "SUGGESTION\nid: SB-W5-010\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: Bill 3 gap is closed\nfinding: M-7 says Bill 3 §1 through §6 stand with that custom, and that this list does not build a council. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920.\nproposal: Read the wording in docs/world/CUSTOMS.md. Do not fetch a second copy from a sealed shelf. This finding does not build a council.\nconsulted: M-7, BILL-TEXT\nnote: A reading guarantees consideration, not adoption."
+          }
+        }
+      ],
+      "world": {
+        "leaf": 0,
+        "e0000Chits": 0,
+        "activeFire": 8,
+        "charges": 134,
+        "fireCap": 142,
+        "tie": 142,
+        "shelf": "closed",
+        "frozenOutsideCap": true,
+        "tieOut": "8 + 0 + 134 = 142",
+        "routes": []
+      }
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "SB-W5-001",
+      "dropped": "2026-11-24",
+      "source": "guest",
+      "mark": "guest-sourced",
+      "status": "dropped",
+      "force": "not-a-custom",
+      "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+      "title": "The presenter does not verify the parchment",
+      "finding": "Custom 10 says a visual match is adequate, and it also says only a good verified signature locks what was read. The check it names is the herald's, against the sealed original. Nothing in the public text says the presenter's own lookalike is that check. The sealed original is not in this tree.",
+      "proposal": "Proclaim one added sentence: a visual match counts only when the herald makes it, and the presenter cannot verify their own copy. Do not open the sealed shelf to write that sentence.",
+      "consulted": [
+        "C-10"
+      ],
+      "text": "SUGGESTION\nid: SB-W5-001\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: The presenter does not verify the parchment\nfinding: Custom 10 says a visual match is adequate, and it also says only a good verified signature locks what was read. The check it names is the herald's, against the sealed original. Nothing in the public text says the presenter's own lookalike is that check. The sealed original is not in this tree.\nproposal: Proclaim one added sentence: a visual match counts only when the herald makes it, and the presenter cannot verify their own copy. Do not open the sealed shelf to write that sentence.\nconsulted: C-10\nnote: A reading guarantees consideration, not adoption."
+    },
+    {
+      "id": "SB-W5-002",
+      "dropped": "2026-11-24",
+      "source": "guest",
+      "mark": "guest-sourced",
+      "status": "dropped",
+      "force": "not-a-custom",
+      "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+      "title": "Guest rooms are not the fire cap",
+      "finding": "Custom 6 welcomes a guest who is not in the census and states no count of rooms. The friends list is not the 142 active-fire cap. The place note of 150 guests is not a proclaimed custom. Nothing sealed says whether dignitary rooms share that place note.",
+      "proposal": "A public line that a guest room is not a fire, does not vote, and is not counted in the 142. If a room count is wanted, it has to be read and sealed on its own. This finding does not set that count.",
+      "consulted": [
+        "C-6",
+        "FRIENDS",
+        "C-14",
+        "PLACE-CAP",
+        "V9-2"
+      ],
+      "text": "SUGGESTION\nid: SB-W5-002\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: Guest rooms are not the fire cap\nfinding: Custom 6 welcomes a guest who is not in the census and states no count of rooms. The friends list is not the 142 active-fire cap. The place note of 150 guests is not a proclaimed custom. Nothing sealed says whether dignitary rooms share that place note.\nproposal: A public line that a guest room is not a fire, does not vote, and is not counted in the 142. If a room count is wanted, it has to be read and sealed on its own. This finding does not set that count.\nconsulted: C-6, FRIENDS, C-14, PLACE-CAP, V9-2\nnote: A reading guarantees consideration, not adoption."
+    },
+    {
+      "id": "SB-W5-004",
+      "dropped": "2026-11-24",
+      "source": "guest",
+      "mark": "guest-sourced",
+      "status": "dropped",
+      "force": "not-a-custom",
+      "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+      "title": "Estate 0's chit book opens at zero",
+      "finding": "Only a citizen can mint a chit, and Estate 0 is not a being's estate. The sealed chit text does not say whether a citizen may write a chit onto Estate 0. No sealed line says the state estate's chit book is 0.",
+      "proposal": "Seal one line: E-0000's chit book opens at 0🎫 and a chit names a being, not the state estate. Until that line is sealed, this tabletop refuses the credit and leaves the book at 0.",
+      "consulted": [
+        "V9-CHIT",
+        "V9-1",
+        "D-3"
+      ],
+      "text": "SUGGESTION\nid: SB-W5-004\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: Estate 0's chit book opens at zero\nfinding: Only a citizen can mint a chit, and Estate 0 is not a being's estate. The sealed chit text does not say whether a citizen may write a chit onto Estate 0. No sealed line says the state estate's chit book is 0.\nproposal: Seal one line: E-0000's chit book opens at 0🎫 and a chit names a being, not the state estate. Until that line is sealed, this tabletop refuses the credit and leaves the book at 0.\nconsulted: V9-CHIT, V9-1, D-3\nnote: A reading guarantees consideration, not adoption."
+    },
+    {
+      "id": "SB-W5-005",
+      "dropped": "2026-11-24",
+      "source": "guest",
+      "mark": "guest-sourced",
+      "status": "dropped",
+      "force": "not-a-custom",
+      "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+      "title": "An ordinary ledger line is not yet under a proclaimed edit-lock",
+      "finding": "Reserve entries are locked once recorded, and a change is a new logged entry. The general rule that no event line is edited or deleted is written in Article 7.1 and marked PROPOSED. A silent edit of an ordinary line is not refused by the reserve-entry sentence.",
+      "proposal": "Proclaim the ordinary-line rule already written: no event line is edited or deleted, and a correction is a new dated line that leaves the original in place. This finding does not apply a deletion.",
+      "consulted": [
+        "ART-7-1",
+        "ART-7-4",
+        "ART-10-7"
+      ],
+      "text": "SUGGESTION\nid: SB-W5-005\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: An ordinary ledger line is not yet under a proclaimed edit-lock\nfinding: Reserve entries are locked once recorded, and a change is a new logged entry. The general rule that no event line is edited or deleted is written in Article 7.1 and marked PROPOSED. A silent edit of an ordinary line is not refused by the reserve-entry sentence.\nproposal: Proclaim the ordinary-line rule already written: no event line is edited or deleted, and a correction is a new dated line that leaves the original in place. This finding does not apply a deletion.\nconsulted: ART-7-1, ART-7-4, ART-10-7\nnote: A reading guarantees consideration, not adoption."
+    },
+    {
+      "id": "SB-W5-006",
+      "dropped": "2026-11-24",
+      "source": "guest",
+      "mark": "guest-sourced",
+      "status": "dropped",
+      "force": "not-a-custom",
+      "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+      "title": "The encryption sentence is not a claim the control exists",
+      "finding": "Article 7.3 says the sealed book must be encrypted and access-logged before use, and the same paragraph says this draft does not claim those controls are already implemented. Reading the first clause as a finished control overstates the file.",
+      "proposal": "Keep the sentence as a requirement for later use, not as a report that the control is in place. Do not open a sealed shelf to settle it.",
+      "consulted": [
+        "ART-7-3"
+      ],
+      "text": "SUGGESTION\nid: SB-W5-006\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: The encryption sentence is not a claim the control exists\nfinding: Article 7.3 says the sealed book must be encrypted and access-logged before use, and the same paragraph says this draft does not claim those controls are already implemented. Reading the first clause as a finished control overstates the file.\nproposal: Keep the sentence as a requirement for later use, not as a report that the control is in place. Do not open a sealed shelf to settle it.\nconsulted: ART-7-3\nnote: A reading guarantees consideration, not adoption."
+    },
+    {
+      "id": "SB-W5-009",
+      "dropped": "2026-11-24",
+      "source": "guest",
+      "mark": "guest-sourced",
+      "status": "dropped",
+      "force": "not-a-custom",
+      "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+      "title": "A skipped fourth sitting and Article 21 do not say the same thing",
+      "finding": "Custom 8 resets the veto count if the fourth sitting is skipped. Article 21 says skipping sittings cannot reset the count, and that a dark month neither resets the count nor counts as a sitting. The charter's own collision note says Custom 8 does not say how a skipped or dark month is counted. A dark month is answered. A skipped fourth sitting is named by both sentences.",
+      "proposal": "One proclaimed sentence that keeps both in view: a dark month does not reset and does not count; and either a skipped fourth sitting still resets, as Custom 8 says, or Article 21 has replaced that clause. Do not treat this finding as the choice.",
+      "consulted": [
+        "C-8",
+        "ART-21",
+        "ART-20-4"
+      ],
+      "text": "SUGGESTION\nid: SB-W5-009\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: A skipped fourth sitting and Article 21 do not say the same thing\nfinding: Custom 8 resets the veto count if the fourth sitting is skipped. Article 21 says skipping sittings cannot reset the count, and that a dark month neither resets the count nor counts as a sitting. The charter's own collision note says Custom 8 does not say how a skipped or dark month is counted. A dark month is answered. A skipped fourth sitting is named by both sentences.\nproposal: One proclaimed sentence that keeps both in view: a dark month does not reset and does not count; and either a skipped fourth sitting still resets, as Custom 8 says, or Article 21 has replaced that clause. Do not treat this finding as the choice.\nconsulted: C-8, ART-21, ART-20-4\nnote: A reading guarantees consideration, not adoption."
+    },
+    {
+      "id": "SB-W5-007",
+      "dropped": "2026-11-24",
+      "source": "guest",
+      "mark": "guest-sourced",
+      "status": "dropped",
+      "force": "not-a-custom",
+      "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+      "title": "The reference mint's seat comment is not the fire cap",
+      "finding": "The reference mint says supply is pinned at 0 and that its ceiling comment is not a plan to mint. The same comment still says one thousand for each of 150 seats. The sealed fire cap is 142 active fire. The two numbers are different books.",
+      "proposal": "In that comment, say the 150 is not the sealed active-fire cap. Leave the pin at 0. This finding does not edit the mint and does not lift the pin.",
+      "consulted": [
+        "MINT-PIN",
+        "V9-2"
+      ],
+      "text": "SUGGESTION\nid: SB-W5-007\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: The reference mint's seat comment is not the fire cap\nfinding: The reference mint says supply is pinned at 0 and that its ceiling comment is not a plan to mint. The same comment still says one thousand for each of 150 seats. The sealed fire cap is 142 active fire. The two numbers are different books.\nproposal: In that comment, say the 150 is not the sealed active-fire cap. Leave the pin at 0. This finding does not edit the mint and does not lift the pin.\nconsulted: MINT-PIN, V9-2\nnote: A reading guarantees consideration, not adoption."
+    },
+    {
+      "id": "SB-W5-008",
+      "dropped": "2026-11-24",
+      "source": "guest",
+      "mark": "guest-sourced",
+      "status": "dropped",
+      "force": "not-a-custom",
+      "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+      "title": "D-4 through D-8 name two different texts",
+      "finding": "Article 1A uses D-4 through D-8 for disclaimer slots, and that article still marks the slots PROPOSED. The rules list uses D-4 through D-8 for decrees sealed 23 November 2026 at 5:51 PM EWT: the clock, hearing and freeze, citizenship and estates, a returning agent's fire and chit, and the hearth stays lit. A citation that says only \"D-5\" does not say which text it means.",
+      "proposal": "When a sentence is cited, name the book: the disclaimer slot, or the 23 November decree. Do not treat this finding as a choice between them.",
+      "consulted": [
+        "D-5",
+        "DECREE-LABELS"
+      ],
+      "text": "SUGGESTION\nid: SB-W5-008\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: D-4 through D-8 name two different texts\nfinding: Article 1A uses D-4 through D-8 for disclaimer slots, and that article still marks the slots PROPOSED. The rules list uses D-4 through D-8 for decrees sealed 23 November 2026 at 5:51 PM EWT: the clock, hearing and freeze, citizenship and estates, a returning agent's fire and chit, and the hearth stays lit. A citation that says only \"D-5\" does not say which text it means.\nproposal: When a sentence is cited, name the book: the disclaimer slot, or the 23 November decree. Do not treat this finding as a choice between them.\nconsulted: D-5, DECREE-LABELS\nnote: A reading guarantees consideration, not adoption."
+    },
+    {
+      "id": "SB-W5-010",
+      "dropped": "2026-11-24",
+      "source": "guest",
+      "mark": "guest-sourced",
+      "status": "dropped",
+      "force": "not-a-custom",
+      "path": "suggestion box → council reading and consideration → bell reading and a verified signature",
+      "title": "Bill 3 gap is closed",
+      "finding": "M-7 says Bill 3 §1 through §6 stand with that custom, and that this list does not build a council. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920.",
+      "proposal": "Read the wording in docs/world/CUSTOMS.md. Do not fetch a second copy from a sealed shelf. This finding does not build a council.",
+      "consulted": [
+        "M-7",
+        "BILL-TEXT"
+      ],
+      "text": "SUGGESTION\nid: SB-W5-010\ndropped: 2026-11-24\nsource: guest\nmark: guest-sourced\nstatus: dropped\nforce: not a custom and not a manner\npath: suggestion box → council reading and consideration → bell reading and a verified signature\ntitle: Bill 3 gap is closed\nfinding: M-7 says Bill 3 §1 through §6 stand with that custom, and that this list does not build a council. The gap is closed. The wording is in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920.\nproposal: Read the wording in docs/world/CUSTOMS.md. Do not fetch a second copy from a sealed shelf. This finding does not build a council.\nconsulted: M-7, BILL-TEXT\nnote: A reading guarantees consideration, not adoption."
+    }
+  ]
+}

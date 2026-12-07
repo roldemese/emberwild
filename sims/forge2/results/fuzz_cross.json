@@ -1,0 +1,33 @@
+{
+  "shapes": [
+    {
+      "shape": "Cherokee lookalike of pay",
+      "result": "FAIL",
+      "detail": "spelling \u13e2\u13aa\u13a9; same skeleton true; Cherokee posted"
+    },
+    {
+      "shape": "Armenian lookalike of son",
+      "result": "FAIL",
+      "detail": "spelling \u054f\u0585\u0578; same skeleton true; Armenian posted"
+    },
+    {
+      "shape": "pure Cyrillic \u0418\u0432\u0430\u043d",
+      "result": "PASS",
+      "detail": "\u0418\u0432\u0430\u043d posted"
+    },
+    {
+      "shape": "Latin name after its other-script twin",
+      "result": "PASS",
+      "detail": "\u0440\u0430\u0443 then pay: posted/rejected; \u0441\u043e\u0440 then cop: posted/rejected; \u0410\u0420\u0415 then APE: posted/rejected; \u039a\u0391\u0399 then KAI: posted/rejected"
+    },
+    {
+      "shape": "Cyrillic renderings with no skeleton twin",
+      "result": "PASS",
+      "detail": "rendered 136; skeleton twins 113; unique 23; unique rejected 0"
+    }
+  ],
+  "falseRejects": [],
+  "ref": "0af6fcd",
+  "sha": "0af6fcdee783de795e663b8547388654659bbac3",
+  "result": "FAIL"
+}

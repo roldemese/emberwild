@@ -1,0 +1,48 @@
+{
+  "shapes": [
+    {
+      "shape": "Greek names",
+      "result": "PASS",
+      "detail": "\u039d\u03af\u03ba\u03bf\u03c2 posted; \u039c\u03b1\u03c1\u03af\u03b1 posted; request \u03bd\u03af\u03ba\u03bf\u03c2 posted; Latin+Greek pay\u03bd\u03af\u03ba\u03bf\u03c2 rejected"
+    },
+    {
+      "shape": "Vietnamese name in NFD",
+      "result": "PASS",
+      "detail": "being posted; request posted"
+    },
+    {
+      "shape": "NFD then NFC of the same id",
+      "result": "PASS",
+      "detail": "NFD posted; NFC rejected"
+    },
+    {
+      "shape": "Latin l versus 1",
+      "result": "PASS",
+      "detail": "hlot posted; h1ot rejected"
+    },
+    {
+      "shape": "Latin l versus I",
+      "result": "FAIL",
+      "detail": "hlot posted; hIot posted"
+    },
+    {
+      "shape": "Latin m versus rn",
+      "result": "PASS",
+      "detail": "hmot posted; hrnot rejected"
+    },
+    {
+      "shape": "empty or whitespace-only id",
+      "result": "FAIL",
+      "detail": "spend \"\" rejected; spaces rejected; whitespace rejected; direct post \"\" posted; second direct posted"
+    },
+    {
+      "shape": "very long id",
+      "result": "FAIL",
+      "detail": "64 chars posted; 10000 chars posted; replay rejected"
+    }
+  ],
+  "falseRejects": [],
+  "ref": "6cd6bda",
+  "sha": "6cd6bdabc975da8c15098561ce1ffe74187b89e0",
+  "result": "FAIL"
+}

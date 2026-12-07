@@ -1,0 +1,34 @@
+{
+  "simulation": true,
+  "label": "SIMULATION",
+  "layer": 15,
+  "title": "Top share under a named heir",
+  "leaf_issued": 0,
+  "world_leaf": 0,
+  "sideways_top_share": 0.8657886071781363,
+  "named_top_share": 0.008024555138724496,
+  "sideways_top_leaf": 13147.0,
+  "named_top_leaf": 400.0,
+  "named_spendable_leaf": 49847.0,
+  "findings": [
+    {
+      "name": "sideways top share, fresh",
+      "result": "FAIL",
+      "measured": "top share 0.8658; richest purse 13147.0 Leaf; spendable 15185.0 Leaf",
+      "bar": "a sideways gift keeps the top spendable share under one half",
+      "plain": "The sideways book, run again, still puts 0.8658 of spendable Leaf in one purse.",
+      "reading": "Consolidate, 400 years, the same rules as layer 3. A death pays the purse to kin who already sit. Richest purse 13147.0 Leaf. Spendable 15185.0 Leaf. Top share 0.8658, which is the layer 3 consolidate figure run again rather than copied. One being, one seat. The concentration is the gift, not a second chair.",
+      "warm": "The sideways gift still piles most of the spendable Leaf into one purse. Rerunning it did not make it gentle."
+    },
+    {
+      "name": "named-heir top share",
+      "result": "PASS",
+      "measured": "top share 0.0080; richest purse 400.0 Leaf; spendable 49847.0 Leaf; chairs 150",
+      "bar": "lineal succession with a named heir keeps the top spendable share under 5 percent",
+      "plain": "Under lineal inheritance with a named heir, the top share is 0.0080, against 0.8658 sideways.",
+      "reading": "The heir is recorded at 30, before they sit. The purse follows that heir onto the one chair. It does not slide to a sibling who already sits. At year 400 the richest purse is 400.0 Leaf, which is one Leaf for each year of the oldest line. Spendable Leaf is 49847.0. Top share 0.0080. Chairs held: 150 of 150. Escrow 0.0 Leaf. The drop from 0.8658 to 0.0080 is the difference between paying the purse sideways and paying it down the one line. The oldest line still holds 400 Leaf. That is a stack. It is not the sideways share of the spendable Leaf.",
+      "warm": "Name the heir and the pile stops sliding sideways. The oldest chair still holds its years. It no longer holds everyone else's."
+    }
+  ],
+  "next": "Update compare.md so Nessie has these four results beside Forge II."
+}

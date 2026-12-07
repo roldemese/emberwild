@@ -1,0 +1,193 @@
+{
+  "formatVersion": 1,
+  "status": "PROPOSED",
+  "role": "backup",
+  "kind": "fold-down",
+  "note": "PROPOSED backup. A fold-down map, like a battle bridge. It stays separate from the live map and does not replace it. Live ids are the source of truth. The backup is built up over time. On this map the stores, the House, the strongbox, the workshop, and the forge share one building. Plot 0 is the state's estate. It holds no fire and cannot vote. Plot 2 is the Keeper's household estate. Estates are issued as needed. There is no fixed estate count. The backup renders the issued estates, currently 0 through 8, and grows when another estate is issued. An estate may be held without a fire.",
+  "fireSeatCap": 142,
+  "combined": {
+    "id": "market-hall",
+    "status": "PROPOSED",
+    "label": "Market hall"
+  },
+  "shopKind": {
+    "status": "PROPOSED",
+    "match": [
+      "store",
+      "shop",
+      "bakery",
+      "coffee",
+      "coffeehouse",
+      "strongbox",
+      "workshop",
+      "forge",
+      "storehouse"
+    ],
+    "exclude": [
+      "guest-house",
+      "counting-house"
+    ]
+  },
+  "shops": {
+    "village/bs-0": "market-hall",
+    "village/bs-1": "market-hall",
+    "village/bs-5": "market-hall",
+    "village/bs-9": "market-hall",
+    "village/storehouse-note": "market-hall",
+    "pet-store": "market-hall",
+    "forge-workspace": "market-hall"
+  },
+  "estates": {
+    "estate-001": 1,
+    "estate-002": 2,
+    "estate-003": 3,
+    "estate-004": 4,
+    "estate-005": 5,
+    "estate-006": 6,
+    "estate-007": 7,
+    "estate-008": 8
+  },
+  "seats": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8
+  },
+  "places": {
+    "keep": {
+      "landmark": "hearth"
+    },
+    "village": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "town-hall": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "refuge-bridge": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "gate-tower": {
+      "landmark": "gate"
+    },
+    "estate-grove": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "boathouse": {
+      "landmark": "lagoon"
+    },
+    "lagoon": {
+      "landmark": "lagoon"
+    },
+    "gallery": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "orchard": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "judges-ring": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "judges-hall": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "registry": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "proving-room": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "envoy-gate": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "library": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "clock-library": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "counting-house": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "crypto-hall": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "leaf-mint": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "theater": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "orchard-sack": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "pet-store": {
+      "landmark": "market-hall"
+    },
+    "guest-house": {
+      "landmark": "white-house"
+    },
+    "forge-workspace": {
+      "landmark": "market-hall"
+    },
+    "wilds": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "starfleet-uss-dean": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "lantern-study": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "waiting-room": {
+      "folded": true,
+      "placeholder": "folded"
+    },
+    "fallback-unavailable": {
+      "folded": true,
+      "placeholder": "folded"
+    }
+  },
+  "stateEstate": {
+    "id": "estate-000",
+    "plot": 0,
+    "label": "the state's estate",
+    "fire": false,
+    "vote": false
+  },
+  "issued": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

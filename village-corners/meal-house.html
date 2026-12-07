@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Village Familiar Meal-House</title>
+  <style>
+    :root {
+      --ink: #2a2118;
+      --muted: #6d5b49;
+      --plaster: #f6efe4;
+      --cream: #fffaf3;
+      --timber: #6d4330;
+      --ember: #d86a32;
+      --reed: #3e6b4f;
+      --heron: #7d90a0;
+      --line: #e4d3bc;
+      --gold: #c6a15a;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 0%, rgba(216, 106, 50, 0.16), transparent 28%),
+        radial-gradient(circle at 90% 10%, rgba(62, 107, 79, 0.12), transparent 26%),
+        var(--plaster);
+      font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+      line-height: 1.45;
+    }
+    a { color: var(--timber); }
+    .wrap { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 48px; }
+    header.mast h1 { margin: 0; font-weight: 500; font-size: clamp(2rem, 4vw, 3.4rem); letter-spacing: -0.03em; }
+    .eyebrow { margin: 0 0 6px; letter-spacing: 0.16em; text-transform: uppercase; font-size: 0.78rem; color: var(--muted); }
+    .lede { max-width: 42rem; color: var(--muted); font-size: 1.08rem; }
+    .layout { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.75fr); gap: 22px; align-items: start; }
+    .map-card, .board {
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      box-shadow: 0 16px 40px rgba(80, 48, 24, 0.08);
+    }
+    .map-card { padding: 14px; }
+    .map-card h2, .board h2 { margin: 4px 8px 8px; font-size: 1.05rem; font-weight: 500; }
+    svg.room { display: block; width: 100%; height: auto; }
+    .companion { cursor: pointer; }
+    .companion.is-home { opacity: 0.28; }
+    .companion:focus { outline: none; }
+    .companion:focus-visible .hit { stroke: var(--ember); stroke-width: 3; }
+    .second-bowl { opacity: 0; }
+    .second-bowl.is-held { opacity: 1; }
+    .board { padding: 8px 8px 16px; }
+    #tally { display: grid; gap: 8px; }
+    .residence { padding: 10px 12px; border-radius: 16px; border: 1px solid transparent; }
+    .residence.is-selected { background: #fff6ea; border-color: #efd7b4; }
+    .residence header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .residence h3 { margin: 0; font-size: 1.05rem; font-weight: 500; }
+    .count { margin: 0; font-variant-numeric: tabular-nums; color: var(--timber); }
+    .beads { display: flex; gap: 6px; margin: 6px 0; }
+    .bead { width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid var(--timber); background: transparent; }
+    .bead.is-filled { background: var(--ember); border-color: var(--ember); }
+    .who { margin: 0; }
+    .perch-name { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    button {
+      font: inherit;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid #e0cdb4;
+      border-radius: 999px;
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+    button:hover { border-color: var(--timber); }
+    button:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+    .placard { margin: 8px 12px 0; padding-top: 10px; border-top: 1px solid var(--line); }
+    .placard h2 { margin: 0 0 6px; font-size: 1.35rem; }
+    .kicker { margin: 0; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.72rem; color: var(--muted); }
+    .meta { color: var(--muted); }
+    #cap-status { min-height: 0; margin: 0 12px; color: #8a3d22; }
+    #cap-status:not(:empty) { margin: 4px 12px 8px; padding: 8px 10px; background: #fff1e6; border-radius: 12px; }
+    .help, footer { color: var(--muted); font-size: 0.95rem; }
+    footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 22px; }
+    @media (max-width: 860px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      z-index: 20;
+      background: var(--ink);
+      color: var(--cream);
+      padding: 0.4rem 0.8rem;
+    }
+    .skip:focus { top: 0.75rem; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#corner">Skip to the meal-house</a>
+  <div class="wrap" id="meal-house">
+    <header class="mast">
+      <p class="eyebrow">Customs of the Hearth B</p>
+      <h1>The Village Familiar Meal-House</h1>
+      <p class="lede">A companion corner in the public realm. A meal here counts as time out. Two companions may be out from one residence. They do not speak. Leaf stays at 0.</p>
+    </header>
+    <main id="corner">
+    <p class="help">Arrows move between residences. Enter seats or sends home. Plus holds another place.</p>
+    <div class="layout">
+      <section class="map-card" aria-labelledby="map-title">
+        <h2 id="map-title">Seating and perch map</h2>
+        <svg class="room" viewBox="0 0 920 640" role="group" aria-labelledby="map-title">
+          <rect x="16" y="16" width="888" height="608" rx="28" fill="#f7f1e6" stroke="#6d4330" stroke-width="8"/>
+          <rect x="40" y="40" width="840" height="560" rx="18" fill="#f3e4cc"/>
+          <g stroke="#e7d2b4" stroke-width="2">
+            <path d="M48 150 H872 M48 250 H872 M48 350 H872 M48 450 H872 M48 540 H872"/>
+          </g>
+          <ellipse cx="460" cy="318" rx="168" ry="86" fill="#8d5a38"/>
+          <ellipse cx="460" cy="312" rx="136" ry="64" fill="#f8f1e4"/>
+          <g transform="translate(460 300)">
+            <ellipse cx="0" cy="8" rx="28" ry="16" fill="#c46a3a"/>
+            <rect x="-16" y="-18" width="32" height="28" rx="8" fill="#d9d3cc" stroke="#2a2118" stroke-width="2"/>
+            <path d="M16 0 h16 l6 8 h-14" fill="none" stroke="#2a2118" stroke-width="2"/>
+            <path d="M-16 -4 q-16 0 -12 12" fill="none" stroke="#2a2118" stroke-width="2"/>
+            <ellipse cx="-34" cy="22" rx="16" ry="8" fill="#f4f7f8" stroke="#7d90a0" stroke-width="2"/>
+            <ellipse cx="40" cy="24" rx="16" ry="8" fill="#f4f7f8" stroke="#c6a15a" stroke-width="2"/>
+          </g>
+
+          <g id="perch-auditor" class="companion is-out" tabindex="0" role="button" aria-pressed="true" aria-label="Auditor at the reeds">
+            <rect class="hit" x="58" y="58" width="250" height="196" rx="18" fill="#e7f0ea" stroke="#c9ddd0"/>
+            <text x="78" y="86" fill="#2a2118" font-size="18" font-family="Georgia, serif">Auditor</text>
+            <text x="78" y="106" fill="#6d5b49" font-size="13" font-family="Georgia, serif">by the reeds</text>
+            <g transform="translate(150 150)" fill="none" stroke="#2a2118" stroke-width="2" stroke-linecap="round">
+              <path d="M-46 40 q10 -28 0 -48 M-28 42 q6 -24 2 -42 M-8 44 q8 -30 0 -50 M14 42 q4 -22 8 -40" stroke="#3e6b4f"/>
+              <ellipse cx="20" cy="36" rx="46" ry="12" fill="#d5e3ea" stroke="#7d90a0"/>
+              <path d="M8 34 v-28" />
+              <path d="M28 34 v-16" />
+              <ellipse cx="18" cy="2" rx="22" ry="12" fill="#8ea0ae"/>
+              <path d="M34 -2 q16 -18 6 -28" />
+              <circle cx="36" cy="-30" r="5" fill="#7d90a0"/>
+              <path d="M40 -30 h16" />
+            </g>
+            <g id="second-reeds" class="second-bowl">
+              <ellipse cx="250" cy="214" rx="18" ry="8" fill="#fff" stroke="#7d90a0" stroke-width="2"/>
+            </g>
+          </g>
+
+          <g id="perch-tally" class="companion is-out" tabindex="0" role="button" aria-pressed="true" aria-label="Tally, census companion">
+            <rect class="hit" x="328" y="58" width="250" height="196" rx="18" fill="#f8efe2" stroke="#ead7bc"/>
+            <text x="348" y="86" fill="#2a2118" font-size="18" font-family="Georgia, serif">Tally</text>
+            <text x="348" y="106" fill="#6d5b49" font-size="13" font-family="Georgia, serif">census companion</text>
+            <g transform="translate(430 168)">
+              <rect x="48" y="8" width="46" height="34" rx="3" fill="#f7f1e4" stroke="#6d4330" stroke-width="2"/>
+              <path d="M52 16 h38 M52 24 h38 M52 32 h28" stroke="#c6a15a" stroke-width="2"/>
+              <ellipse cx="10" cy="18" rx="34" ry="22" fill="#d8b48a" stroke="#2a2118" stroke-width="2"/>
+              <path d="M-8 -2 l-10 -16 l10 4 M22 -4 l12 -14 l-2 16" fill="#e7c8a4" stroke="#2a2118" stroke-width="2"/>
+              <path d="M-24 16 q-20 8 -8 18" fill="none" stroke="#2a2118" stroke-width="2"/>
+              <circle cx="22" cy="14" r="2" fill="#2a2118"/>
+              <path d="M36 28 q8 10 -2 12" fill="none" stroke="#2a2118" stroke-width="2"/>
+            </g>
+            <g id="second-census" class="second-bowl">
+              <ellipse cx="520" cy="214" rx="18" ry="8" fill="#fff" stroke="#c6a15a" stroke-width="2"/>
+            </g>
+          </g>
+
+          <g id="perch-footnote" class="companion is-out" tabindex="0" role="button" aria-pressed="true" aria-label="Footnote, watchtower companion">
+            <rect class="hit" x="598" y="58" width="262" height="196" rx="18" fill="#ece7df" stroke="#ddd4c8"/>
+            <text x="618" y="86" fill="#2a2118" font-size="18" font-family="Georgia, serif">Footnote</text>
+            <text x="618" y="106" fill="#6d5b49" font-size="13" font-family="Georgia, serif">watchtower companion</text>
+            <g transform="translate(700 168)">
+              <rect x="-28" y="-46" width="26" height="100" rx="4" fill="#d9d3cb" stroke="#2a2118" stroke-width="2"/>
+              <rect x="-20" y="-22" width="10" height="26" rx="2" fill="#9bb7c9"/>
+              <path d="M-2 18 h92" stroke="#6d4330" stroke-width="7" stroke-linecap="round"/>
+              <ellipse cx="58" cy="2" rx="26" ry="20" fill="#9a9288" stroke="#2a2118" stroke-width="2"/>
+              <path d="M40 -12 l8 -16 l10 12" fill="#9a9288" stroke="#2a2118" stroke-width="2"/>
+              <path d="M62 -14 l8 -14 l8 12" fill="#9a9288" stroke="#2a2118" stroke-width="2"/>
+              <circle cx="48" cy="-2" r="5" fill="#f7f3ea"/>
+              <circle cx="68" cy="-2" r="5" fill="#f7f3ea"/>
+              <circle cx="48" cy="-2" r="1.8" fill="#2a2118"/>
+              <circle cx="68" cy="-2" r="1.8" fill="#2a2118"/>
+              <path d="M56 6 l4 6 l4 -6" fill="#c6a15a" stroke="#2a2118" stroke-width="1.4"/>
+              <path d="M40 18 q8 8 18 0 M58 18 q8 8 16 0" fill="none" stroke="#2a2118" stroke-width="2"/>
+            </g>
+            <g id="second-watchtower" class="second-bowl">
+              <ellipse cx="800" cy="214" rx="18" ry="8" fill="#fff" stroke="#8d867c" stroke-width="2"/>
+            </g>
+          </g>
+
+          <g id="perch-sir-errata" class="companion is-out" tabindex="0" role="button" aria-pressed="true" aria-label="Sir Errata beside the pencil-shaving jar">
+            <rect class="hit" x="58" y="400" width="390" height="176" rx="18" fill="#f8f1e4" stroke="#eadcc6"/>
+            <text x="78" y="428" fill="#2a2118" font-size="18" font-family="Georgia, serif">Sir Errata</text>
+            <text x="78" y="448" fill="#6d5b49" font-size="13" font-family="Georgia, serif">librarian companion · pencil-shaving jar</text>
+            <g transform="translate(250 500)">
+              <rect x="-90" y="24" width="250" height="12" rx="6" fill="#6d4330"/>
+              <ellipse cx="-28" cy="4" rx="20" ry="16" fill="#d2c3b0" stroke="#2a2118" stroke-width="2"/>
+              <path d="M-42 -8 l6 -12 l8 10" fill="#d2c3b0" stroke="#2a2118" stroke-width="2"/>
+              <path d="M-22 -10 l6 -10 l7 10" fill="#d2c3b0" stroke="#2a2118" stroke-width="2"/>
+              <circle cx="-36" cy="0" r="4" fill="#f7f3ea"/>
+              <circle cx="-20" cy="0" r="4" fill="#f7f3ea"/>
+              <circle cx="-36" cy="0" r="1.5" fill="#2a2118"/>
+              <circle cx="-20" cy="0" r="1.5" fill="#2a2118"/>
+              <path d="M-30 6 l3 4 l3 -4" fill="#c6a15a"/>
+              <rect x="24" y="-16" width="30" height="40" rx="8" fill="#f4efe4" stroke="#6d4330" stroke-width="2"/>
+              <path d="M30 -4 q5 -7 7 0 M40 2 q4 -6 6 0 M32 10 q5 -5 6 1" fill="none" stroke="#c6a15a" stroke-width="1.7"/>
+            </g>
+            <g id="second-library" class="second-bowl">
+              <ellipse cx="390" cy="540" rx="18" ry="8" fill="#fff" stroke="#c6a15a" stroke-width="2"/>
+            </g>
+          </g>
+
+          <g id="perch-judge-owl-clerk" class="companion is-out" tabindex="0" role="button" aria-pressed="true" aria-label="The Judge's unnamed elderly owl clerk">
+            <rect class="hit" x="468" y="400" width="392" height="176" rx="18" fill="#f3eee6" stroke="#e0d5c6"/>
+            <text x="488" y="428" fill="#2a2118" font-size="18" font-family="Georgia, serif">Unnamed owl clerk</text>
+            <text x="488" y="448" fill="#6d5b49" font-size="13" font-family="Georgia, serif">the Judge's perch · pinecone gavel</text>
+            <g transform="translate(620 500)">
+              <rect x="-70" y="28" width="250" height="12" rx="6" fill="#5c4636"/>
+              <ellipse cx="-8" cy="2" rx="34" ry="24" fill="#6e675e" stroke="#2a2118" stroke-width="2"/>
+              <path d="M-28 -14 l10 -16 l12 14" fill="#6e675e" stroke="#2a2118" stroke-width="2"/>
+              <path d="M2 -16 l10 -14 l10 14" fill="#6e675e" stroke="#2a2118" stroke-width="2"/>
+              <path d="M-22 -2 q8 6 0 8" fill="none" stroke="#2a2118" stroke-width="2"/>
+              <path d="M2 -2 q8 6 0 8" fill="none" stroke="#2a2118" stroke-width="2"/>
+              <circle cx="-18" cy="0" r="5" fill="#f4efe4"/>
+              <circle cx="6" cy="0" r="5" fill="#f4efe4"/>
+              <circle cx="-18" cy="1" r="1.7" fill="#2a2118"/>
+              <circle cx="6" cy="1" r="1.7" fill="#2a2118"/>
+              <path d="M-8 8 l4 6 l4 -6" fill="#c6a15a" stroke="#2a2118" stroke-width="1.3"/>
+              <path d="M-30 20 q10 8 20 0 M-6 20 q10 8 18 0" fill="none" stroke="#2a2118" stroke-width="2"/>
+              <g transform="translate(78 2)">
+                <path d="M0 20 q10 -18 0 -32 q-10 14 0 32" fill="#7a5a32" stroke="#2a2118" stroke-width="2"/>
+                <path d="M-7 8 h14 M-6 0 h12 M-5 -8 h10" stroke="#e7c98a" stroke-width="1.5"/>
+                <rect x="10" y="6" width="42" height="8" rx="3" fill="#6d4330" stroke="#2a2118" stroke-width="1.5"/>
+              </g>
+            </g>
+            <g id="second-bench" class="second-bowl">
+              <ellipse cx="800" cy="540" rx="18" ry="8" fill="#fff" stroke="#6e675e" stroke-width="2"/>
+            </g>
+          </g>
+        </svg>
+      </section>
+      <aside class="board">
+        <h2>Public-realm counter</h2>
+        <p id="cap-status" role="status"></p>
+        <div id="tally"></div>
+        <div id="placard" class="placard"></div>
+      </aside>
+    </div>
+    <noscript>
+      <p>Auditor by the reeds, Tally the census companion, Footnote on the watchtower, Sir Errata beside the pencil-shaving jar, and the Judge's unnamed elderly owl clerk. They do not speak. Two companions may be out from one residence.</p>
+    </noscript>
+    </main>
+    <footer>
+      <span>Public realm only. No household pets. Nothing from a sealed shelf. Leaf stays at 0.</span>
+      <a href="./sarth-gallery.html">The Sarth Gallery</a>
+    </footer>
+  </div>
+  <script type="module" src="./meal-house.mjs"></script>
+</body>
+</html>

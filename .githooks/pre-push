@@ -1,0 +1,36 @@
+#!/bin/sh
+# A push to main runs preflight and the privacy scan on the commits being pushed.
+# History already listed in MAIN_PUSH_BASELINE.md does not block. That list expires
+# at the Dec 21, 2026 publish. Any new failure refuses the push.
+set -e
+root=$(git rev-parse --show-toplevel)
+cd "$root"
+baseline="$root/.githooks/MAIN_PUSH_BASELINE.md"
+status=0
+zeros=0000000000000000000000000000000000000000
+while IFS=' ' read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$remote_ref" = "refs/heads/main" ] || continue
+  if [ "$local_sha" = "$zeros" ]; then
+    echo "pre-push: deleting main is refused" >&2
+    exit 1
+  fi
+  if [ "$remote_sha" = "$zeros" ]; then
+    range=$local_sha
+  else
+    range="${remote_sha}..${local_sha}"
+  fi
+  echo "pre-push: checking $range before it reaches main" >&2
+  if ! npm run preflight -- --commits "$range" --accept-baseline "$baseline"; then
+    echo "pre-push: preflight failed" >&2
+    status=1
+  fi
+  if ! npm run privacy; then
+    echo "pre-push: privacy scan failed" >&2
+    status=1
+  fi
+  if ! node "$root/scripts/push-gate.mjs" --append-check --range "$range" --baseline "$baseline" --root "$root"; then
+    echo "pre-push: a new append-only finding is in the commits being pushed" >&2
+    status=1
+  fi
+done
+exit "$status"

@@ -1,0 +1,20 @@
+{
+  "d9": false,
+  "d10": false,
+  "d11": false,
+  "d12": false,
+  "m8": true,
+  "c16": true,
+  "c17": false,
+  "familiars": true,
+  "familiarsAmendment": true,
+  "legitimacy": false,
+  "q1CouncilPosts": false,
+  "q1JudgeSigns": false,
+  "q1StrikeSentence": false,
+  "q7HoldUntilYear1": false,
+  "q7KeeperCopy": false,
+  "q7DoNotCopy": false,
+  "q11SevenOfSeven": false,
+  "q11UnanimityOfSeated": false
+}

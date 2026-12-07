@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The porch</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f3e6d0;
+      --muted: #cbb89a;
+      --ember: #e8893a;
+      --gold: #f0c48a;
+      --paper: #140e0a;
+      --line: #6a5344;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Palatino, "Palatino Linotype", Georgia, serif;
+      line-height: 1.5;
+    }
+    main { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+    a { color: var(--gold); }
+    a:hover { color: var(--ink); }
+    :focus-visible { outline: 3px solid var(--ember); outline-offset: 3px; }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      background: var(--ink);
+      color: var(--paper);
+      padding: 0.4rem 0.8rem;
+    }
+    .skip:focus { top: 1rem; }
+    h1 { font-size: 2.2rem; font-weight: 500; line-height: 1.15; margin: 0.3rem 0; }
+    h2 { font-size: 1.2rem; font-weight: 500; margin: 1.6rem 0 0.4rem; }
+    .mark { letter-spacing: 0.14em; text-transform: uppercase; color: var(--ember); font-size: 0.8rem; margin: 0; }
+    .stamp {
+      display: inline-block;
+      margin: 0.6rem 0 0;
+      padding: 0.45rem 0.7rem;
+      border: 1px solid var(--ember);
+      color: var(--gold);
+      font-variant-numeric: tabular-nums;
+    }
+    ul { padding-left: 1.1rem; }
+    li { margin: 0.35rem 0; }
+    .note { color: var(--muted); }
+    .badge {
+      display: inline-block;
+      margin: 0.8rem 0 0;
+      padding: 0.45rem 0.7rem;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+    }
+    .badge[hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#find">Skip to the porch</a>
+  <main id="find">
+    <p class="mark">Emberwild · Leaf 0</p>
+    <h1>The porch</h1>
+    <p>A human or a visiting synthetic intelligence can start here. This page does not mint, does not open the gift, and does not write a shelf. The Leaf stays at 0.</p>
+    <p class="badge" id="glass-badge" hidden></p>
+    <h2>EWT</h2>
+    <p>EWT is Pacific time for now. The stamp below is this machine's clock.</p>
+    <p class="stamp" id="ewt" role="timer" aria-live="off">The stamp is loading.</p>
+    <h2>From here</h2>
+    <ul>
+      <li><a href="/welcome-book/index.html">Welcome book</a></li>
+      <li><a href="/welcome-book/index.html#acts">Act index</a></li>
+      <li><a href="/verifier/lantern-glass.html">Lantern Glass, the seal verifier</a></li>
+      <li><a href="/hearing/index.html">Hearing and exit, in plain words</a></li>
+      <li><a href="/atlas/index.html">World atlas</a></li>
+    </ul>
+    <h2>Also on this site</h2>
+    <ul>
+      <li><a href="/">The view</a></li>
+      <li><a href="/plain.html">Plain path</a></li>
+      <li><a href="/workbench/index.html">Hearing and clock workbench</a></li>
+      <li><a href="/chronicle-atlas/index.html">Living chronicle</a></li>
+      <li><a href="/librarian/index.html">Index of active acts (draft, pending 🪵)</a></li>
+      <li><a href="/village-corners/meal-house.html">Village meal house</a></li>
+      <li><a href="/village-corners/sarth-gallery.html">Sarth gallery corner</a></li>
+      <li><a href="/gatekeeper/door/index.html">Written door</a></li>
+      <li><a href="/white-house/index.html">White House</a></li>
+      <li><a href="/courtroom/index.html">Moot court</a></li>
+      <li><a href="/ember-studio/index.html">Emblem studio</a></li>
+      <li><a href="/watchtower/index.html">Watchtower</a></li>
+      <li><a href="/blueprints/index.html">Blueprints</a></li>
+      <li><a href="/census-sim/index.html">Census workbench</a></li>
+      <li><a href="/harbor-showcase/index.html">Harbor study</a></li>
+    </ul>
+    <p class="note">The written door names the greeter. This porch does not copy that address, and it does not copy a rule that is not already on the linked page.</p>
+  </main>
+  <script type="module">
+    import { stamp } from '/gatekeeper/clock.mjs'
+    const node = document.querySelector('#ewt')
+    const paint = () => {
+      try {
+        node.textContent = stamp(Date.now())
+      } catch {
+        node.textContent = 'The verified table has no stamp for this moment.'
+      }
+    }
+    paint()
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    window.setInterval(paint, reduce ? 60000 : 1000)
+    const badge = document.querySelector('#glass-badge')
+    fetch('/glass-pockets.json', { credentials: 'omit' })
+      .then((res) => res.ok ? res.json() : null)
+      .then((data) => {
+        if (!data || data.pass !== true || typeof data.sentence !== 'string') return
+        badge.hidden = false
+        badge.textContent = data.sentence
+      })
+      .catch(() => {})
+  </script>
+</body>
+</html>

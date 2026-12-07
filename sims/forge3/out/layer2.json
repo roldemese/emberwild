@@ -1,0 +1,171 @@
+{
+  "simulation": true,
+  "label": "SIMULATION",
+  "layer": 2,
+  "title": "Treasury days against the $500 ceiling",
+  "leaf_issued": 0,
+  "world_leaf": 0,
+  "file_dollars": 122650000000,
+  "file_millions": 122650,
+  "books": {
+    "days": 1143,
+    "first": "2022-04-18",
+    "last": "2026-11-06",
+    "identity_worst_millions": 1,
+    "open_close_breaks": 0,
+    "books_ok": true
+  },
+  "thin_days": 25,
+  "fat_days": 1118,
+  "longest_thin_run": 20,
+  "longest_thin_end": "2023-06-12",
+  "worst": {
+    "date": "2023-06-01",
+    "open": 48512,
+    "deposits": 207439,
+    "withdrawals": 233059,
+    "close": 22892
+  },
+  "best": {
+    "date": "2026-10-27",
+    "open": 1020700,
+    "deposits": 321642,
+    "withdrawals": 289813,
+    "close": 1052530
+  },
+  "per_person_cents_on_worst": 9332,
+  "windows": [
+    {
+      "start": "2023-05-16",
+      "end": "2023-06-05",
+      "days": 14,
+      "thin_days": 14,
+      "min_close": 22892,
+      "min_date": "2023-06-01",
+      "min_short_millions": 99758,
+      "max_withdrawal": 233059,
+      "max_withdrawal_date": "2023-06-01",
+      "name": "debt-ceiling neighborhood"
+    },
+    {
+      "start": "2023-03-08",
+      "end": "2023-03-17",
+      "days": 8,
+      "thin_days": 0,
+      "min_close": 208074,
+      "min_date": "2023-03-10",
+      "min_short_millions": -85424,
+      "max_withdrawal": 186629,
+      "max_withdrawal_date": "2023-03-14",
+      "name": "SVB week"
+    },
+    {
+      "start": "2025-10-01",
+      "end": "2025-11-30",
+      "days": 40,
+      "thin_days": 0,
+      "min_close": 794054,
+      "min_date": "2025-10-08",
+      "min_short_millions": -671404,
+      "max_withdrawal": 363847,
+      "max_withdrawal_date": "2025-10-31",
+      "name": "appropriations lapse, autumn 2025"
+    },
+    {
+      "start": "2026-11-06",
+      "end": "2026-11-06",
+      "days": 1,
+      "thin_days": 0,
+      "min_close": 910313,
+      "min_date": "2026-11-06",
+      "min_short_millions": -787663,
+      "max_withdrawal": 27568,
+      "max_withdrawal_date": "2026-11-06",
+      "name": "latest published day"
+    }
+  ],
+  "findings": [
+    {
+      "name": "the extract keeps its own books",
+      "result": "PASS",
+      "measured": "1143 days, identity within 1 million, open-to-prior-close breaks 0",
+      "bar": "opening plus deposits minus withdrawals matches the close within one reported million, and each open equals the prior close",
+      "plain": "The public cash file reconciles. 1143 days, 2022-04-18 through 2026-11-06, and every open matches the previous close.",
+      "reading": "Figures are millions of dollars. The daily identity is off by at most $1 million, which is the grain of the table, not a missing billion. 766 days match exactly and the rest are plus or minus one. The next business day's opening balance equals the prior close on every pair, weekends included. The extract starts 18 April 2022. A request back to 2008 returned this same span, so March 2020 is not replayed.",
+      "warm": "I trust this tape enough to lean on it. I do not trust it for a crisis it does not contain."
+    },
+    {
+      "name": "thinnest day can pay the ceiling",
+      "result": "FAIL",
+      "measured": "2023-06-01 close 22,892 million against a file of 122,650 million",
+      "bar": "TGA close on the thinnest day is at least the $122.65 billion ceiling",
+      "plain": "On 2023-06-01 the Treasury General Account closed at $22.892 billion. The ceiling is $122.65 billion. Paying it on top of that day's real withdrawals would have closed $99.758 billion below zero.",
+      "reading": "The ceiling is 245.3 million adult citizens times $500, from layer 1, with nobody subtracted. Adding it to the day's withdrawals leaves close minus the file. That close was $22.892 billion. The file is $122.650 billion. The hole is $99.758 billion. This is an end-of-day test. The statement does not publish the low point during the day, so the close can hide a thinner hour. It cannot prove a fatter one. The \u00b1$1 million grain does not touch a hole of this size.",
+      "warm": "That day could not have carried the envelope. Do not picture the floor coming out of the operating cash on a thin afternoon."
+    },
+    {
+      "name": "thinnest close, per adult citizen",
+      "result": "FAIL",
+      "measured": "$93.32 per adult citizen against $500",
+      "bar": "the thinnest closing balance is at least $500 per adult citizen",
+      "plain": "Spread across every adult citizen, the thinnest close was $93.32. The floor is $500.",
+      "reading": "$22,892,000,000 divided by 245,300,000 is $93.32, with the remainder dropped. The whole account, not a spare slice of it, was about ninety-three dollars a person. The envelope is more than five times that.",
+      "warm": "Put beside the kitchen table, the thin day is not a smaller version of the same gift. It is a different number."
+    },
+    {
+      "name": "a fat day can fund a segregated reserve",
+      "result": "PASS",
+      "measured": "2026-10-27 close 1,052,530 million, spare 929,880 million after the file",
+      "bar": "at least one published close could have funded the ceiling and still ended at zero or above",
+      "plain": "The fattest close, 2026-10-27, was $1,052.530 billion. Setting the ceiling aside that day would have left $929.880 billion.",
+      "reading": "1,118 of 1,143 days close at or above the file. 25 days do not. The longest run of days that cannot carry it is 20 business days, ending 2023-06-12. A segregated reserve is the paper-bridge rule: dollars or Treasury bills, not lent, not the operating account. Funding it is itself a withdrawal, so it has to happen on a day the close can bear, and then it has to sit. This replay does not move the money. It counts the days.",
+      "warm": "There are fat days enough to fill a jar, and thin days when the jar must already be full. The rule we already wrote \u2014 separate, never lent \u2014 is the one that survives this tape."
+    },
+    {
+      "name": "quiet days move less than the file",
+      "result": "FAIL",
+      "measured": "smallest withdrawals 8,315 million on 2026-07-03; largest 582,555 million on 2026-04-30",
+      "bar": "every published day already moves at least the ceiling in withdrawals",
+      "plain": "The quietest day moved $8.315 billion out. The ceiling is larger. The busiest day moved $582.555 billion.",
+      "reading": "Smallest withdrawals: 2026-07-03, $8,315,000,000. Largest: 2026-04-30, $582,555,000,000. The file is smaller than the busiest day and larger than the quiet ones. Being able to push a large payment on a fat day is not the same as having the cash on a thin day. Both facts are in the tape. Forge II's window-count work is a different question and is not repeated here.",
+      "warm": "Some days the pipes are wide. The jar is still the jar. Do not confuse a busy Thursday with a full account."
+    },
+    {
+      "name": "debt-ceiling neighborhood",
+      "result": "FAIL",
+      "measured": "min close 22,892 million on 2023-06-01; thin days 14 of 14",
+      "bar": "every day in the window closes at or above the ceiling",
+      "plain": "debt-ceiling neighborhood cannot carry the ceiling. The low close is $22.892 billion on 2023-06-01, short $99.758 billion.",
+      "reading": "Window 2023-05-16 to 2023-06-05, 14 published days, 14 of them under the file. Largest withdrawals in the window: $233.059 billion on 2023-06-01. End of day only.",
+      "warm": "A named crisis is just a stretch of this tape. The name does not add cash, and it does not take any away."
+    },
+    {
+      "name": "SVB week",
+      "result": "PASS",
+      "measured": "min close 208,074 million on 2023-03-10; thin days 0 of 8",
+      "bar": "every day in the window closes at or above the ceiling",
+      "plain": "SVB week stays above the ceiling. The low close is $208.074 billion on 2023-03-10.",
+      "reading": "Window 2023-03-08 to 2023-03-17, 8 published days, 0 of them under the file. Largest withdrawals in the window: $186.629 billion on 2023-03-14. End of day only.",
+      "warm": "A named crisis is just a stretch of this tape. The name does not add cash, and it does not take any away."
+    },
+    {
+      "name": "appropriations lapse, autumn 2025",
+      "result": "PASS",
+      "measured": "min close 794,054 million on 2025-10-08; thin days 0 of 40",
+      "bar": "every day in the window closes at or above the ceiling",
+      "plain": "appropriations lapse, autumn 2025 stays above the ceiling. The low close is $794.054 billion on 2025-10-08.",
+      "reading": "Window 2025-10-01 to 2025-11-30, 40 published days, 0 of them under the file. Largest withdrawals in the window: $363.847 billion on 2025-10-31. End of day only.",
+      "warm": "A named crisis is just a stretch of this tape. The name does not add cash, and it does not take any away."
+    },
+    {
+      "name": "latest published day",
+      "result": "PASS",
+      "measured": "min close 910,313 million on 2026-11-06; thin days 0 of 1",
+      "bar": "every day in the window closes at or above the ceiling",
+      "plain": "latest published day stays above the ceiling. The low close is $910.313 billion on 2026-11-06.",
+      "reading": "Window 2026-11-06 to 2026-11-06, 1 published days, 0 of them under the file. Largest withdrawals in the window: $27.568 billion on 2026-11-06. End of day only.",
+      "warm": "A named crisis is just a stretch of this tape. The name does not add cash, and it does not take any away."
+    }
+  ],
+  "next": "The dollar jar and the Leaf book are different shelves. The next layer is what a death does to Leaf across generations, with the backlog staying locked and nothing burned."
+}

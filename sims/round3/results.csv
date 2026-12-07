@@ -1,0 +1,44 @@
+layer,check,measured,result,worst_case,seed
+1,steward overdraft,balance -4000,FAIL,5 Leaf spent against 1 Leaf,20261109
+1,negative steward units,seat 2000,FAIL,a spend of -1000 raised the seat,20261109
+1,open-seat drain,border 500,FAIL,unclaimed mint moved to the border,20261109
+1,duplicate request id,2 posts,FAIL,the same request id posted twice,20261109
+1,thaw through transfer,frozen left 0,FAIL,transfer() emptied the escrow,20261109
+1,freeze does not burn,retired 0,PASS,"full freeze, retirement stays 0",20261109
+1,direct retirement burn,retired 1000,FAIL,post() into RETIREMENT burned 1 Leaf,20261109
+1,upkeep moved,upkeep 0,FAIL,5 Leaf left the Keep,20261109
+1,off-schedule mint,issued 1000000000,FAIL,"mint() took 1,000,000 Leaf labeled interest",20261109
+1,reserve lent without cover,entries 1,FAIL,lent:true with cover 0 was stored,20261109
+1,escrow follows the leaving town name,frozen 1000 under the new town name,FAIL,frozen:seat:14 still holds 1 Leaf after a new town name sits down,20261109
+2,policy overdraft,policy: seat balance does not cover the spend,PASS,policy rejected a 5 Leaf spend,20261109
+2,policy negative units,policy: units must be a positive integer,PASS,policy rejected a negative spend,20261109
+2,policy open seat,policy: open seats have no town name,PASS,policy rejected a null town name,20261109
+2,policy duplicate request,policy: request id already used,PASS,policy rejected the second use,20261109
+2,policy thaw,policy: frozen leaf stays frozen,PASS,policy refused to move frozen leaf,20261109
+2,policy upkeep,policy: upkeep stays at the Keep,PASS,policy refused to move upkeep,20261109
+2,policy off-schedule mint,policy: mint is only the published schedule,PASS,policy refused a million Leaf of interest,20261109
+2,policy lent reserve,policy: reserve must be 1:1 and unlent,PASS,policy refused a lopsided reserve,20261109
+2,policy one being one seat,"policy: one being, one seat",PASS,the second seat for the same being was refused,20261109
+2,policy legal name in memo,policy: memo has a legal name,PASS,policy refused a memo that named a legal person,20261109
+3,escrow follows the leaving town name,frozen 1000 under the new town name,FAIL,frozen:seat:14 still holds 1 Leaf after a new town name sits down,20261109
+3,post() bypasses the policy door and burns,retired 1000,FAIL,RETIREMENT accepted under the door,20261109
+3,post() bypasses the policy door and mints,issued 6000,FAIL,a raw issuance of 5 Leaf landed on seat 2,20261109
+3,side door rewrites the census,8 held,PASS,the roll stayed at 8 held seats,20261109
+4,stacked-defect recall,0.5005,FAIL,"kind recall {1: 1.0, 2: 1.0, 3: 0.002, 4: 0.0}",20261109
+4,round-1 false merge,1.0101e-05,PASS,4 strangers merged,20261109
+4,round-1 twin survival,1,PASS,twins must stay apart,20261109
+5,hard recall,1,PASS,"kind recall {1: 1.0, 2: 1.0, 3: 1.0, 4: 1.0}",20261109
+5,hard false merge,1.0101e-05,PASS,4 strangers,20261109
+5,hard twin survival,1,PASS,twins,20261109
+5,phonetic lookalikes stay apart,1,PASS,Smith/Smyth style pairs,20261109
+5,household members stay apart,1,PASS,"same last name, birthday years apart",20261109
+6,hold of 7 days or less catches 99.5%,0.732563,FAIL,smallest hold for 99.5% is 157 days; catch at day 0 is 0.7127,20261109
+7,a window count meets both the 7-day bar and the 25M cap,"[10, 11, 12, 13, 14, 15]",PASS,round 1 packed two waves into one file and missed one of the bars,20261109
+7,duplicate payment file pays twice,0,PASS,the second file added no payments,20261109
+8,rule change is retroactive,"year 10 mints 1000, year 11 mints 2000",PASS,a fromYear 11 rule left year 10 at 1000 thousandths,20261109
+8,counter-entry fails to reverse a mint,issued 0,PASS,the counter-entry returned issued to 0 and wrote no silent repair,20261109
+8,census reconcile misses a duplicate seat,The census is not 150 seats.; Duplicate seat 1; Seat 1 town name differs: ledger Alec census Other,PASS,a second seat 1 was reported,20261109
+8,1:1 reserve door rejects a short cover,policy: reserve must be 1:1 and unlent,PASS,cover 500 against 1000 was refused,20261109
+8,1:1 reserve door accepts a matched cover,accepted,PASS,1000 against 1000 was stored,20261109
+8,double exit is accepted,SIMULATION: that seat is not held.,PASS,first exit carried 1000,20261109
+8,fuzz of unbalanced posts lands,300 of 300 rejected,PASS,every unbalanced fuzz posting was rejected and the chain did not grow,20261109

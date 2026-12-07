@@ -1,0 +1,36 @@
+{
+  "simulation": true,
+  "engineEdited": false,
+  "leaf": 0,
+  "main": "6eb1b03912a04268d3b6245202267b8d67ef6cbd",
+  "guards": "fdaac16c1f9f4f83c03db2175b43cc352474283b",
+  "note": "Read-only single samples beside the 625,000 post() run. Throwaway ledgers.",
+  "mainResults": {
+    "overdraft": "rejected",
+    "negative": "rejected",
+    "openSeat": "posted 500",
+    "duplicateExact": "posted",
+    "duplicateCase": "posted",
+    "duplicateSuffix": "posted",
+    "thaw": "posted",
+    "upkeepLoot": "posted",
+    "mintInterest": "posted",
+    "reserveLent": "posted",
+    "postMint": "posted",
+    "postBurn": "posted"
+  },
+  "guardsResults": {
+    "overdraft": "rejected",
+    "negative": "rejected",
+    "openSeat": "rejected",
+    "duplicateExact": "rejected",
+    "duplicateCase": "posted",
+    "duplicateSuffix": "posted",
+    "thaw": "rejected",
+    "upkeepLoot": "posted",
+    "mintInterest": "rejected",
+    "reserveLent": "rejected",
+    "postMint": "posted",
+    "postBurn": "rejected"
+  }
+}

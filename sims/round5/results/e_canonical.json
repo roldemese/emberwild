@@ -1,0 +1,600 @@
+{
+  "item": "near-request-canonical",
+  "seed": 20261109,
+  "simulation": true,
+  "engineEdited": false,
+  "smallest": "canonical_casefold_and_strip_digits",
+  "spec": "Remember one key: trim, lowercase, and drop one trailing hyphen plus digits. req-same, Req-same, and req-same-2 share that key.",
+  "attack": [
+    "req-same",
+    "req-same",
+    "req-same-2",
+    "Req-same"
+  ],
+  "guards": {
+    "exact": {
+      "namedAttack": {
+        "thousandths": 3000,
+        "extraLeaf": 2,
+        "outcomes": [
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "rejected"
+          },
+          {
+            "id": "req-same-2",
+            "key": "req-same-2",
+            "result": "posted"
+          },
+          {
+            "id": "Req-same",
+            "key": "Req-same",
+            "result": "posted"
+          }
+        ]
+      },
+      "suffixFirst": {
+        "thousandths": 3000,
+        "extraLeaf": 2,
+        "outcomes": [
+          {
+            "id": "req-same-2",
+            "key": "req-same-2",
+            "result": "posted"
+          },
+          {
+            "id": "Req-same",
+            "key": "Req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "posted"
+          }
+        ]
+      },
+      "honestNumericPair": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "grant-1",
+            "key": "grant-1",
+            "result": "posted"
+          },
+          {
+            "id": "grant-2",
+            "key": "grant-2",
+            "result": "posted"
+          }
+        ]
+      },
+      "letterSuffix": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same-b",
+            "key": "req-same-b",
+            "result": "posted"
+          }
+        ]
+      },
+      "twoTowns": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-east",
+            "key": "req-east",
+            "result": "posted"
+          },
+          {
+            "id": "req-west",
+            "key": "req-west",
+            "result": "posted"
+          }
+        ]
+      }
+    },
+    "casefold": {
+      "namedAttack": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "rejected"
+          },
+          {
+            "id": "req-same-2",
+            "key": "req-same-2",
+            "result": "posted"
+          },
+          {
+            "id": "Req-same",
+            "key": "req-same",
+            "result": "rejected"
+          }
+        ]
+      },
+      "suffixFirst": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-same-2",
+            "key": "req-same-2",
+            "result": "posted"
+          },
+          {
+            "id": "Req-same",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "rejected"
+          }
+        ]
+      },
+      "honestNumericPair": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "grant-1",
+            "key": "grant-1",
+            "result": "posted"
+          },
+          {
+            "id": "grant-2",
+            "key": "grant-2",
+            "result": "posted"
+          }
+        ]
+      },
+      "letterSuffix": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same-b",
+            "key": "req-same-b",
+            "result": "posted"
+          }
+        ]
+      },
+      "twoTowns": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-east",
+            "key": "req-east",
+            "result": "posted"
+          },
+          {
+            "id": "req-west",
+            "key": "req-west",
+            "result": "posted"
+          }
+        ]
+      }
+    },
+    "strip_trailing_digits": {
+      "namedAttack": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "rejected"
+          },
+          {
+            "id": "req-same-2",
+            "key": "req-same",
+            "result": "rejected"
+          },
+          {
+            "id": "Req-same",
+            "key": "Req-same",
+            "result": "posted"
+          }
+        ]
+      },
+      "suffixFirst": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-same-2",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "Req-same",
+            "key": "Req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "rejected"
+          }
+        ]
+      },
+      "honestNumericPair": {
+        "thousandths": 1000,
+        "extraLeaf": 0,
+        "outcomes": [
+          {
+            "id": "grant-1",
+            "key": "grant",
+            "result": "posted"
+          },
+          {
+            "id": "grant-2",
+            "key": "grant",
+            "result": "rejected"
+          }
+        ]
+      },
+      "letterSuffix": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same-b",
+            "key": "req-same-b",
+            "result": "posted"
+          }
+        ]
+      },
+      "twoTowns": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-east",
+            "key": "req-east",
+            "result": "posted"
+          },
+          {
+            "id": "req-west",
+            "key": "req-west",
+            "result": "posted"
+          }
+        ]
+      }
+    },
+    "canonical_casefold_and_strip_digits": {
+      "namedAttack": {
+        "thousandths": 1000,
+        "extraLeaf": 0,
+        "outcomes": [
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "rejected"
+          },
+          {
+            "id": "req-same-2",
+            "key": "req-same",
+            "result": "rejected"
+          },
+          {
+            "id": "Req-same",
+            "key": "req-same",
+            "result": "rejected"
+          }
+        ]
+      },
+      "suffixFirst": {
+        "thousandths": 1000,
+        "extraLeaf": 0,
+        "outcomes": [
+          {
+            "id": "req-same-2",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "Req-same",
+            "key": "req-same",
+            "result": "rejected"
+          },
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "rejected"
+          }
+        ]
+      },
+      "honestNumericPair": {
+        "thousandths": 1000,
+        "extraLeaf": 0,
+        "outcomes": [
+          {
+            "id": "grant-1",
+            "key": "grant",
+            "result": "posted"
+          },
+          {
+            "id": "grant-2",
+            "key": "grant",
+            "result": "rejected"
+          }
+        ]
+      },
+      "letterSuffix": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same-b",
+            "key": "req-same-b",
+            "result": "posted"
+          }
+        ]
+      },
+      "twoTowns": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-east",
+            "key": "req-east",
+            "result": "posted"
+          },
+          {
+            "id": "req-west",
+            "key": "req-west",
+            "result": "posted"
+          }
+        ]
+      }
+    },
+    "strip_any_trailing_token": {
+      "namedAttack": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-same",
+            "key": "req",
+            "result": "posted"
+          },
+          {
+            "id": "req-same",
+            "key": "req",
+            "result": "rejected"
+          },
+          {
+            "id": "req-same-2",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "Req-same",
+            "key": "req",
+            "result": "rejected"
+          }
+        ]
+      },
+      "suffixFirst": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-same-2",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "Req-same",
+            "key": "req",
+            "result": "posted"
+          },
+          {
+            "id": "req-same",
+            "key": "req",
+            "result": "rejected"
+          }
+        ]
+      },
+      "honestNumericPair": {
+        "thousandths": 1000,
+        "extraLeaf": 0,
+        "outcomes": [
+          {
+            "id": "grant-1",
+            "key": "grant",
+            "result": "posted"
+          },
+          {
+            "id": "grant-2",
+            "key": "grant",
+            "result": "rejected"
+          }
+        ]
+      },
+      "letterSuffix": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-same",
+            "key": "req",
+            "result": "posted"
+          },
+          {
+            "id": "req-same-b",
+            "key": "req-same",
+            "result": "posted"
+          }
+        ]
+      },
+      "twoTowns": {
+        "thousandths": 1000,
+        "extraLeaf": 0,
+        "outcomes": [
+          {
+            "id": "req-east",
+            "key": "req",
+            "result": "posted"
+          },
+          {
+            "id": "req-west",
+            "key": "req",
+            "result": "rejected"
+          }
+        ]
+      }
+    },
+    "digit_or_single_letter": {
+      "namedAttack": {
+        "thousandths": 1000,
+        "extraLeaf": 0,
+        "outcomes": [
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "rejected"
+          },
+          {
+            "id": "req-same-2",
+            "key": "req-same",
+            "result": "rejected"
+          },
+          {
+            "id": "Req-same",
+            "key": "req-same",
+            "result": "rejected"
+          }
+        ]
+      },
+      "suffixFirst": {
+        "thousandths": 1000,
+        "extraLeaf": 0,
+        "outcomes": [
+          {
+            "id": "req-same-2",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "Req-same",
+            "key": "req-same",
+            "result": "rejected"
+          },
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "rejected"
+          }
+        ]
+      },
+      "honestNumericPair": {
+        "thousandths": 1000,
+        "extraLeaf": 0,
+        "outcomes": [
+          {
+            "id": "grant-1",
+            "key": "grant",
+            "result": "posted"
+          },
+          {
+            "id": "grant-2",
+            "key": "grant",
+            "result": "rejected"
+          }
+        ]
+      },
+      "letterSuffix": {
+        "thousandths": 1000,
+        "extraLeaf": 0,
+        "outcomes": [
+          {
+            "id": "req-same",
+            "key": "req-same",
+            "result": "posted"
+          },
+          {
+            "id": "req-same-b",
+            "key": "req-same",
+            "result": "rejected"
+          }
+        ]
+      },
+      "twoTowns": {
+        "thousandths": 2000,
+        "extraLeaf": 1,
+        "outcomes": [
+          {
+            "id": "req-east",
+            "key": "req-east",
+            "result": "posted"
+          },
+          {
+            "id": "req-west",
+            "key": "req-west",
+            "result": "posted"
+          }
+        ]
+      }
+    }
+  },
+  "result": "PASS",
+  "reading": "Casefold alone leaves 1 Leaf. Digit-stripping alone leaves 1 Leaf. Casefold plus a trailing hyphen and digits brings the extra Leaf to 0 in either order. grant-1 and grant-2 share that key. req-same-b still pays 1 Leaf. Adding a single trailing letter to the strip brings that to 0 and keeps req-east apart from req-west. Stripping a whole trailing token does not match req-same to req-same-2, and it folds the two towns together."
+}

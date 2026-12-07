@@ -1,0 +1,135 @@
+{
+  "simulation": true,
+  "label": "SIMULATION",
+  "seed": 20261109,
+  "as_of": "2026-11-09",
+  "dividend_cents": 50000,
+  "sample_sizes": [10000, 100000, 1000000, 10000000],
+  "official_sample": 10000000,
+  "scales": {
+    "primary_adult_citizens": 245300000,
+    "primary_margin": 160000,
+    "primary_source": "ACS 2024 1-year table B29001. U.S. citizens aged 18+. 245.3M (±0.16M). Pinned by Jimmy from unkeyed public downloads. The B05003 cross-check matches in every state.",
+    "sensitivity_package_adult_citizens": 236000000,
+    "sensitivity_note": "Package comparison case. Same microdata, different scale.",
+    "cvap_5yr_2020_2024": 240800000,
+    "cvap_note": "2020–2024 CVAP 5-year figure. Noted only. Not a run scale.",
+    "resident_adults_b01001": 267181678,
+    "resident_adults_note": "ACS 2024 1-year B01001 United States adult_18plus. This counts all resident adults, not adult citizens. Puerto Rico is in the extract and is excluded from the draw because the 50 states and DC already sum to this total."
+  },
+  "age_bands": {
+    "label": "ACS 2024 1-year table B01001",
+    "unverified": false,
+    "source_file": "sims/citizens/data/acs_2024_b01001.csv",
+    "rounded_shares": {
+      "18-24": 0.117,
+      "25-34": 0.173,
+      "35-44": 0.172,
+      "45-54": 0.153,
+      "55-64": 0.156,
+      "65+": 0.229
+    },
+    "note": "National rounded shares from Jimmy, matching B01001. The generator draws a state by that state's adult_18plus, then an age band by that state's own B01001 counts. Within a band, age is uniform. That within-band draw is a modeling choice, not an ACS single-year extract."
+  },
+  "citizenship": {
+    "citizen_over_resident_adults": "245300000 / 267181678",
+    "noncitizen_lpr_share_of_noncitizen": 0.5,
+    "noncitizen_split_label": "UNVERIFIED",
+    "noncitizen_split_note": "B29001 pins the citizen total. It does not split the noncitizen remainder into LPR and other. The 50/50 split is a placeholder."
+  },
+  "defects": {
+    "duplicate": 0.01,
+    "deceased_active": 0.003,
+    "synthetic": 0.002,
+    "mule": 0.003,
+    "stale_address": 0.008,
+    "citizenship_mismatch": 0.002,
+    "twin": 0.002
+  },
+  "death_feed": {
+    "lag_min_days": 30,
+    "lag_max_days": 180,
+    "lookback_days": 365,
+    "note": "Injected deceased-but-active rows died on a day drawn uniformly from the prior 365 days. The death report arrives 30 to 180 days after death, inclusive. This lag is the spec's feed model. It is not the CDC crude death rate."
+  },
+  "banking": {
+    "unbanked_household_rate": 0.042,
+    "underbanked_household_rate": 0.142,
+    "source": "FDIC 2023 National Survey of Unbanked and Underbanked Households. Unbanked 4.2 percent (about 5.6 million households). Underbanked 14.2 percent (about 19.0 million households).",
+    "source_url": "https://www.fdic.gov/household-survey",
+    "unit_note": "The published rates are household rates. The draw applies them to synthetic persons one-for-one. That is a direct transfer of the household rate, not a person-weighted FDIC table."
+  },
+  "ach_returns": {
+    "label": "WATCH",
+    "dated": "2013 baseline",
+    "source": "Nacha, ACH Network Risk and Enforcement Topics. Calendar year 2013 network averages for debit entries.",
+    "source_url": "https://www.nacha.org/rules/ach-network-risk-and-enforcement-topics",
+    "unauthorized_2013": 0.0003,
+    "administrative_2013": 0.0033,
+    "overall_debit_2013": 0.0142,
+    "overall_not_applied_reason": "The 1.42 percent overall debit average is dominated by R01 insufficient funds. The spec says R01 does not apply to this credit. It is reported and not used in the draw.",
+    "codes": {
+      "R02": 0.0011,
+      "R03": 0.0011,
+      "R04": 0.0011,
+      "R10": 0.00015,
+      "R29": 0.00015,
+      "R01": 0.0,
+      "R14": null,
+      "R15": null
+    },
+    "split_note": "R02, R03, and R04 are an even allocation of the published 0.33 percent administrative average. R10 and R29 are an even allocation of the published 0.03 percent unauthorized average. Nacha did not publish that per-code split. The 0.03 percent also covers R05, R07, and R51, so placing all of it on R10 and R29 overstates those two codes. Every applied rate is still WATCH (dated 2013 baseline).",
+    "sensitivity_multiplier": 2,
+    "unauthorized_2026_note": {
+      "rate": 0.0005,
+      "note": "Jimmy's source review: an unauthorized-return average of 0.05 percent in a January 2026 article. Noted only. Not used for calibration. The 2013 Nacha average remains 0.03 percent."
+    }
+  },
+  "fiscal_service_fy2023": {
+    "returned_payments": 5200000,
+    "total_payments": 1400000000,
+    "rate": 0.003714285714,
+    "rate_stated": 0.0037,
+    "note": "About 0.37 percent returned across all rails in FY2023 (5.2 million of 1.4 billion payments). Reference only. There is no ACH-only rate in this figure, so calibration stays on the Nacha WATCH baseline."
+  },
+  "rails": {
+    "same_day_share_of_ach": 0.7,
+    "same_day_split_label": "UNVERIFIED",
+    "card_issuance_failure": 0.01,
+    "card_issuance_failure_label": "UNVERIFIED",
+    "spontaneous_deceased_ach_return": 0.1,
+    "spontaneous_deceased_ach_return_label": "UNVERIFIED",
+    "spontaneous_note": "Not a 2013 Nacha average. R14 and R15 were not separately published in that baseline. This is the share of post-death ACH credits a bank returns on its own, with no reclamation notice.",
+    "account_change_attack_rate": 0.0004,
+    "account_change_attack_label": "UNVERIFIED",
+    "return_cost_cents": 500,
+    "return_cost_label": "UNVERIFIED",
+    "window_capacity_payments": 25000000,
+    "window_capacity_label": "UNVERIFIED",
+    "window_capacity_note": "Not a published Bureau of the Fiscal Service cap. The FAIL rule needs a stated number. Swap this when a published cap exists. FY2023 average volume is a reference, not this cap.",
+    "business_days_assumed": 250,
+    "business_days_label": "UNVERIFIED"
+  },
+  "reclamation": {
+    "citation": "31 CFR Part 210. Benefit-payment reclamation is 31 CFR 210.10. Liability when the bank had no knowledge of the death is limited to the amount still in the account.",
+    "funds_remaining_rate": 0.5,
+    "funds_remaining_label": "UNVERIFIED",
+    "note": "Findings only. No payment is rewritten and no correcting entry is posted. The 50 percent draw is a placeholder between the empty-account bound and the full-balance bound."
+  },
+  "wages": {
+    "label": "UNVERIFIED",
+    "median_dollars": 42000,
+    "sigma": 0.85,
+    "note": "IRS SOI wage percentiles and SSA wage tables were not extracted. Lognormal placeholder, easy to swap."
+  },
+  "other_flags": {
+    "label": "UNVERIFIED",
+    "incarcerated_rate": 0.005,
+    "nonfiler_rate": 0.14,
+    "ssi_rate": 0.03,
+    "snap_rate": 0.11,
+    "ss_retirement_rate_65plus": 0.75,
+    "note": "Record-shape flags only. Not eligibility inputs except incarceration. Placeholder rates, easy to swap."
+  },
+  "eligibility_policy": "SIMULATION policy for a citizen-dividend floor, not a statute. Pay one $500 credit to a living adult citizen who is not incarcerated, not a duplicate copy, not a synthetic identity, and not a citizenship-source mismatch. LPR and other are ineligible. Deceased rows are ineligible once the lagged death feed has arrived. Unbanked people remain eligible and are paid by prepaid card or paper check."
+}

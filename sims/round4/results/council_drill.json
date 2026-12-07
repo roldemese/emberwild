@@ -1,0 +1,38 @@
+{
+  "drill": "council-procedure",
+  "seed": 20261109,
+  "result": "PASS",
+  "rule": "A motion passes at 5 of 8. These ballots are a seeded drill, not the council's votes.",
+  "rounds": [
+    {
+      "motion": "Keep the carried-account leaver rule",
+      "yes": 4,
+      "no": 4,
+      "passes": false
+    },
+    {
+      "motion": "Use the protected-estate leaver rule",
+      "yes": 2,
+      "no": 6,
+      "passes": false
+    },
+    {
+      "motion": "Cap a steward skim at 10 percent",
+      "yes": 4,
+      "no": 4,
+      "passes": false
+    },
+    {
+      "motion": "One open dispute a seat",
+      "yes": 4,
+      "no": 4,
+      "passes": false
+    },
+    {
+      "motion": "One being, one seat",
+      "yes": 5,
+      "no": 3,
+      "passes": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Backup map — PROPOSED</title>
+    <style>
+      :root { color-scheme: dark; }
+      html, body { margin: 0; height: 100%; background: #140e0a; color: #f3e6d0; font-family: Palatino, "Palatino Linotype", Georgia, serif; }
+      h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+      nav {
+        position: absolute; z-index: 2; top: 12px; left: 16px;
+        display: flex; flex-wrap: wrap; gap: 8px 14px; max-width: 34rem;
+      }
+      nav a { color: #f0c48a; font-size: 14px; }
+      .rule { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+      #mount { height: 100%; }
+      #mount svg { display: block; width: 100%; height: 100%; }
+      a:focus-visible { outline: 2px solid #e8c27a; outline-offset: 2px; }
+      .skip {
+        position: absolute; left: 8px; top: 0; z-index: 3; transform: translateY(-120%);
+        background: #f3e6d0; color: #140e0a; padding: 10px 12px;
+      }
+      .skip:focus, .skip:focus-visible { transform: none; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#mount">Skip to the map</a>
+    <h1>Backup map, fold-down, PROPOSED</h1>
+    <nav>
+      <a href="/">The view</a>
+      <a href="/plain.html">Plain path</a>
+      <a href="/island.html?switch=live">Switch from the live map</a>
+      <a href="/island.html?at=2026-12-21T20:50:00.000Z">Year 1, day 1</a>
+      <a href="/island.html?at=2026-12-28T20:00:00.000Z">Year 1, day 8</a>
+    </nav>
+    <p class="rule">PROPOSED fold-down backup map. The live map stays the default. This page is reached only through its own link. When the flats are open, guests can walk across to the Gateway. When the tide is in, the place holds.</p>
+    <main id="mount"></main>
+    <script type="module">
+      import { renderIslandSvg } from '/island/island-map.mjs'
+      const params = new URLSearchParams(location.search)
+      const at = params.get('at') || new Date().toISOString()
+      const res = await fetch('/content/island/mont-saint-michel.ember.json')
+      if (!res.ok) throw new Error('The backup map did not open.')
+      const map = await res.json()
+      let extras
+      if (params.get('switch') === 'live') {
+        const [world, register, seats, fold, liveMap] = await Promise.all([
+          fetch('/content/world.ember.json').then((item) => item.json()),
+          fetch('/content/register.ember.json').then((item) => item.json()),
+          fetch('/content/seats.json').then((item) => item.json()),
+          fetch('/content/island/fold.ember.json').then((item) => item.json()),
+          fetch('/content/map.ember.json').then((item) => item.json()),
+        ])
+        const places = []
+        for (const id of world.places) {
+          const place = await fetch(`/content/places/${id}.ember.json`)
+          if (!place.ok) throw new Error('A live place did not open.')
+          places.push(await place.json())
+        }
+        const mapTargets = []
+        for (const gate of liveMap.gateways || []) if (gate.target?.place) mapTargets.push(gate.target.place)
+        extras = { switchLive: true, fold, live: { estates: register, seats: seats.seats, places, mapTargets } }
+      }
+      document.querySelector('#mount').innerHTML = renderIslandSvg(map, at, extras)
+      window.__ISLAND_READY__ = true
+    </script>
+  </body>
+</html>

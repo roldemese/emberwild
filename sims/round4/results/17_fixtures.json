@@ -1,0 +1,49 @@
+{
+  "item": 17,
+  "seed": 20261109,
+  "result": "PASS",
+  "note": "Duplicate request ids are still accepted by the engine. That fixture is recorded as an open gap, not a rejection.",
+  "fixtures": [
+    {
+      "name": "seat-151",
+      "result": "PASS",
+      "threw": true,
+      "message": "SIMULATION: seats run from 1 to 150. Seat 151 and above are rejected.",
+      "entriesGrew": 0
+    },
+    {
+      "name": "guest",
+      "result": "PASS",
+      "threw": true,
+      "message": "SIMULATION: guests and familiars hold nothing.",
+      "entriesGrew": 0
+    },
+    {
+      "name": "familiar",
+      "result": "PASS",
+      "threw": true,
+      "message": "SIMULATION: guests and familiars hold nothing.",
+      "entriesGrew": 0
+    },
+    {
+      "name": "legal-name-field",
+      "result": "PASS",
+      "threw": true,
+      "message": "SIMULATION: a steward entry records a role, not a legal name.",
+      "entriesGrew": 0
+    },
+    {
+      "name": "duplicate-request",
+      "result": "FAIL",
+      "threw": false,
+      "entriesGrew": 2
+    },
+    {
+      "name": "unbalanced",
+      "result": "PASS",
+      "threw": true,
+      "message": "SIMULATION: a posting must balance to zero in integer units.",
+      "entriesGrew": 0
+    }
+  ]
+}

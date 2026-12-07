@@ -1,0 +1,22 @@
+{
+  "item": 23,
+  "seed": 20261109,
+  "joined": 600,
+  "welcomed": 600,
+  "waitingDuringFill": 0,
+  "joinMs": 2228,
+  "extraBeing": "waiting",
+  "thirdPet": "familiars-out-cap",
+  "server": {
+    "sessions": 600,
+    "keep": {
+      "being": 150,
+      "guest": 150,
+      "pet": 300
+    },
+    "lastTickMs": 89.12450200000012,
+    "avgTickMs": 60.38626751999998,
+    "rssMb": 144
+  },
+  "result": "PASS"
+}

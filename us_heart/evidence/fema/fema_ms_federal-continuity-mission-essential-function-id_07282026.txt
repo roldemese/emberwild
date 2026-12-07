@@ -1,0 +1,481 @@
+Federal Continuity Directive
+Supplemental Guidance
+Mission Essential Function Identification
+
+
+July 2026
+Mission Essential Function Identification: User Guide
+
+
+
+
+                                          This page intentionally left blank
+
+
+
+
+2
+Mission Essential Function Identification: User Guide
+
+
+Table of Contents
+     1.    Document Information ............................................................................................................ 1
+           1.1.       Purpose ............................................................................................................................ 1
+           1.2.       Applicability and Scope ................................................................................................... 1
+     2.    Overview .................................................................................................................................. 2
+           2.1.       The Continuity Planning Framework .............................................................................. 2
+           2.2.       What Are Mission Essential Functions? ......................................................................... 3
+     3.    The Mission Essential Function Identification Process ...........................................................4
+           3.1.       Process Outline................................................................................................................ 4
+           3.2.       Step 1: Identify Government Functions ......................................................................... 5
+                      3.2.1 Authorities........................................................................................................................... 5
+                                   Types of Authorities....................................................................................................................... 6
+                      3.2.2 Scoping a Function ............................................................................................................. 7
+                                   Scope of a Function ...................................................................................................................... 7
+
+           3.3.       Step 2: Identify Organizational MEFs ............................................................................. 8
+                      3.3.1.       Distinguishing MEFs vs. Non-essential Functions........................................................ 8
+                      3.3.2.       Documenting Mission Essential Functions .................................................................. 9
+
+           3.4.       Step 3: Present MEFs to Leadership .......................................................................... 10
+     4.    Point of Contact .................................................................................................................... 10
+
+
+
+
+                                                                                                                                                                               i
+Mission Essential Function Identification: User Guide
+
+
+
+1.       Document Information
+1.1.       Purpose
+
+This Federal Continuity Directive (FCD) Supplemental Guidance: Mission Essential Functions
+Identification (Guidance) complements FCD: Federal Executive Branch Essential Functions Risk
+Identification and Management (FCD: Risk Management), by providing more in-depth information on
+how to categorize, scope, and document mission essential functions (MEFs). Specifically, this
+document aligns with FCD: Risk Management Section 5, Essential Functions to help organizations
+better understand the MEF identification process and its importance to the Continuity Planning
+Framework. The guidance aims to further contextualize the process, clarify how MEFs are different
+than other types of functions, and provide examples. This document is designed to be used in
+conjunction with FCD: Risk Management and should not be considered a standalone document. For
+comprehensive risk management requirements, please refer to FCD: Risk Management.
+
+1.2.       Applicability and Scope
+In accordance with Presidential Policy Directive 40 (PPD-40), National Continuity Policy, the
+provisions of the FCDs apply to federal executive departments and agencies (D/As) enumerated in 5
+United States Code (U.S.C.) § 101, government corporations as defined by 5 U.S.C. § 103(1),
+independent establishments as defined by 5 U.S.C. § 104(1), the intelligence community as defined
+by 50 U.S.C. § 3003, and the U.S. Postal Service (USPS). The D/As, boards, bureaus, commissions,
+corporations, foundations, and independent organizations are hereinafter referred to as
+“organizations” to better reflect the diverse organizational structures within the Federal Executive
+Branch.
+
+The FCDs apply to the whole of each Federal Executive Branch organization, in coordination with
+applicable external partners. Organizations are accountable for their MEFs and the associated
+development of requirements for their subordinate elements. Given that risk mitigation varies from
+one function and supporting activity to the next, the implementation of FCD requirements is
+coordinated by the respective organization’s Continuity Coordinator in support of the organization’s
+Mission Owners and organizational leadership risk management decisions. The organization’s
+leaders, including the Continuity Coordinator and Mission Owners, determine the extent to which the
+principles outlined in the FCDs apply to components, regional offices, or field offices.
+
+
+
+
+                                                                                                   1
+Mission Essential Function Identification: User Guide
+
+
+
+2.       Overview
+This section provides an overview of the Continuity Planning Framework and its first step, essential
+function identification. It then defines MEFs and explains their significance in the overall continuity
+planning process.
+
+2.1.       The Continuity Planning Framework
+
+The FCDs establish a Continuity Planning Framework (Framework) for organizations use in managing
+risks to the performance of their essential functions. The Framework provides the basis for Federal
+Executive Branch efforts to implement national continuity policy and achieve Federal Mission
+Resilience. 1
+
+
+
+
+                                   Figure 1. Continuity Planning Framework
+
+The Framework is fundamentally a risk management process. First, organizations identify functions
+that would result in mission failure if they were disrupted. Then they analyze those functions to
+understand the processes, key personnel, equipment, information, sites, and other resources
+required to successfully carry them out. Finally, organizations assess risks to those functions from
+various threats and hazards and implement measures to manage those risks.
+
+
+
+
+1 “Federal Mission Resilience is the ability of the Federal Executive Branch to continuously maintain the capability and
+
+capacity to perform essential functions and services without time delay, regardless of threats or conditions, and with the
+understanding that adequate warning of a threat may not be available. Federal Mission will be realized when preparedness
+programs, including continuity and enterprise risk management, are fully integrated into day-to-day operations of the
+Federal Executive Branch.” (Federal Mission Resilience Strategy, 2020).
+
+
+
+2
+Mission Essential Function Identification: User Guide
+
+
+Resources are always limited, and organizations cannot fully mitigate all risks to their missions. The
+first step in achieving mission resilience requires organizations to identify which functions to
+prioritize in their continuity of operations planning and risk management efforts.
+
+This guidance is designed to assist organizations in implementing the first step in the Continuity
+Planning Framework: identifying, scoping, and validating their MEFs. MEFs are the foundation of the
+Framework and the central focus of an organization’s risk management efforts.
+
+Identifying MEFs provides organizations with several key benefits. First, it enables organizations to
+prioritize limited resources both before and during a disruption to normal operations. Robust
+descriptions of MEFs also clarify which office and/or official within an organization is responsible for
+the function’s resilience through function-specific continuity planning and integrating continuity risk
+management into day-to-day operations. Furthermore, accurately identifying MEFs also allows
+organizations to select the critical procedures and resources (including staff) to ensure their
+sustainment.
+
+2.2.       What Are Mission Essential Functions?
+
+There are different types of essential functions, but this document focuses exclusively on MEFs.
+MEFs must meet two criteria and are often unique to the organization performing them.
+
+First, MEFs directly accomplish the organization’s mission. This distinguishes MEFs from support
+activities like providing site security, information technology services, or legal counsel. These support
+activities may be necessary, but only to the extent that they support a MEF. There must also be a
+constitutional, statutory, or other legal authority establishing that the function must be performed
+and assigning responsibility for it to the organization.
+
+Second, MEFs must be sustained throughout or quickly resumed following a disruption to normal
+operations. If the government function can be deferred until after the disruption, whether short term
+or long term, then it should not be prioritized as a MEF.
+
+
+             FCD: Risk Management Resources
+
+   The following information in this document will focus on the process that should be utilized to
+   identify MEFs. For information on roles and responsibilities of individual staff in the Framework
+   process, please refer to FCD: Risk Management.
+
+   Additionally, organizations may also refer to FCD: Risk Management (Annex C. – Definitions) for
+   a more comprehensive list of terms and definitions.
+
+
+
+
+                                                                                                           3
+Mission Essential Function Identification: User Guide
+
+
+
+3.       The Mission Essential Function Identification Process
+FCD: Risk Management lays out a step-by-step process that organizations should use to identify their
+MEFs. After initial MEF identification, this process should continue to be used to validate and, as
+necessary, revise MEFs and supporting materials to enable effective risk management.
+
+3.1.       Process Outline
+
+The figure below presents the MEF identification process:
+
+
+
+
+                                      Figure 2. MEF Identification Process
+
+The first step is to review the government functions the organization performs that directly
+accomplish their foundational mission. Next, the organization identifies which government functions
+are candidate MEFs by determining which cannot be deferred during a disruption to normal
+operations. Finally, the organization’s leadership must approve the candidate MEFs.
+
+
+             FCD: Risk Management Resources
+
+    Although not covered in this document, it is important to note that there is an additional
+    process for organizations to determine if any of their MEFs, in addition to accomplishing the
+    foundational mission of the organization, contribute to accomplishing a National Essential
+    Function (NEF). NEFs represent the overarching responsibilities of the Federal Government to
+    lead and sustain the Nation before, during, and in the aftermath of catastrophic emergency.
+    MEFs that meet this additional requirement may be nominated as candidate Primary Mission
+    Essential Functions (PMEFs).
+
+
+
+
+4
+Mission Essential Function Identification: User Guide
+
+
+    For more information on the PMEF identification and validation process, please refer to FCD
+    Risk Management (Section 5.2.2. Identifying and Validating PMEFs and Annex A. – Form 5.
+    Candidate PMEF Worksheet).
+
+
+3.2.       Step 1: Identify Government Functions
+
+The first step in the MEF identification process is for organizations to identify and list the government
+functions for which they are responsible. Organizations may have a list of their government functions
+or a reference based on their organizational chart. From the initial government function list, a limited
+set will move forward to Step 2 in the MEF identification process as potential MEFs.
+
+The intent of Step 1 is to accomplish three objectives:
+
+   Ensure that the organization is evaluating all of their mission activities;
+   Eliminate from consideration activities that are not directly mission related such as essential
+    supporting activities (ex. human capital management, fleet management, facilities management,
+    safety & health); and
+   Clearly scope and define the government functions that need to be further assessed in Step 2.
+
+The list of government functions should include:
+
+   A description of each function in basic terms and the Mission Owner leading it;
+   The requirement to perform each function, including the statute(s), regulation(s), presidential
+    directive(s), and/or other authorities that establish the organizations’ responsibility to perform
+    the function; and
+   The products or services delivered (outputs) as a result of performing the function.
+
+
+
+
+             FCD: Risk Management Resources
+
+    Organizations may refer to FCD: Risk Management (Annex A. – Form 1. Organizational
+    Functions Worksheet) to assist with identifying and recording functions during this step, adapt
+    this worksheet, or they may develop worksheets of their own.
+
+
+3.2.1 AUTHORITIES
+
+A critical piece of identifying government functions is identifying the authority establishing the
+requirement for the organization to perform a government function.
+
+
+
+
+                                                                                                         5
+Mission Essential Function Identification: User Guide
+
+
+Types of Authorities
+
+Government functions are established by statute, regulation, or presidential directive, among other
+authorities, and accomplish the organization’s mission as established in a statutory or executive
+charter.
+
+That means before an organization can list potential MEFs, they must determine what their
+foundational mission(s) are. They must then source the authorities that authorize them to
+accomplish these mission(s). For verification, organizations should consult their legal and policy
+departments. The table below outlines different kinds of authorities that can establish government
+functions.
+
+Table 1: Authorities
+
+                 Statutes                                     Executive Actions
+
+    Definition   The laws passed by Congress and signed       Directions from the president to
+                 by the president                             the Federal Executive Branch,
+                                                              telling organizations how to
+                                                              implement and enforce the laws
+
+    Where to    United States Code                            Executive Orders
+    Locate
+    (Examples)  Federal Register                              Presidential Proclamations
+
+                                                               Presidential Memoranda
+
+                                                               Administrative Directives
+
+
+
+
+             Authority Example: Federal Emergency Management Agency (FEMA)
+
+     FEMA derives its foundational mission from its statutory charter. The first excerpt of statute
+     below (6 U.S. Code § 313) defines FEMA’s mission, and the second (6 U.S. Code § 314(a)(15))
+     defines a specific responsibility within that mission.
+     6 U.S. Code § 313 - FEMA
+     a) There is in the Department [of Homeland Security] the Federal Emergency Management
+        Agency, headed by an Administrator.
+
+     b) The primary mission of the Agency is to reduce the loss of life and property and protect the
+        Nation from all hazards, including natural disasters, acts of terrorism, and other man-made
+
+
+6
+Mission Essential Function Identification: User Guide
+
+
+        disasters, by leading and supporting the Nation in a risk-based, comprehensive emergency
+        management system of preparedness, protection, response, recovery, and mitigation.
+
+    6 U.S. Code § 314(a)(15): “The [FEMA] Administrator shall provide Federal leadership
+    necessary to prepare for, protect against, respond to, recover from, or mitigate against a
+    natural disaster, act of terrorism, or other man-made disaster, including preparing and
+    implementing the plans and programs of the Federal Government for continuity of operations,
+    continuity of government, and continuity of plans.”
+
+
+3.2.2 SCOPING A FUNCTION
+
+Because authorities generally contain limited information, organizations must consider the scale and
+scope of their government function.
+
+
+
+
+                                      Figure 3. Continuity Planning Factors
+
+Scope of a Function
+
+A common concern is how broad or narrowly a potential MEF should be defined. Given the diversity
+of missions and organizational structures across the Federal Executive Branch, there is no one
+standard. A single function for one organization may require a large team, extensive equipment, and
+complex tasks across multiple sites, or it may involve a single individual performing a task at one site
+with limited resources. Generally, organizations should apply the following guidelines when scoping
+their function:
+
+   A function should have a common set of authorities (Section 3.2.1)
+   A function should have a common set of resources – staff and organization, equipment and
+    systems, information and data, and sites.
+   A function should have a single responsible Mission Owner (FCD: Risk Management – Annex C.
+    Definitions).
+
+
+
+
+                                                                                                      7
+Mission Essential Function Identification: User Guide
+
+
+Once government functions are identified, organizations can then assess whether any of these
+functions qualify as MEFs in step two: identify organizational MEFs.
+
+3.3.       Step 2: Identify Organizational MEFs
+
+After identifying potential MEFs, organizations must determine which functions truly are MEFs.
+
+3.3.1.     DISTINGUISHING MEFS VS. NON-ESSENTIAL FUNCTIONS
+
+At this stage in the process, the organizations should have a list of functions that directly support
+their foundational mission(s), along with the authorities mandating their performance. Next, the
+organization must further evaluate these functions and decide which functions are essential – the
+ones that must be performed or quickly resumed, to include during an emergency or other disruption
+to normal operations.
+
+
+
+
+                                      Figure 4. Mission Essential Functions
+
+During Step 2, organizations review the potential MEFs identified during Step 1. The word “essential”
+does not necessarily mean “more important”; rather it indicates that if the product or service
+produced by the function is required and the organization cannot deliver it in a timely manner, even
+during a catastrophic emergency, the organization has failed to accomplish its mission.
+
+How quickly a function must be resumed after a disruption may depend on factors such as the time
+of year or impacts of a threat or hazard. In these cases, it is prudent to plan for a “worst case
+scenario” and designate a Maximum Tolerable Downtime (MTD)—the longest amount of time that the
+performance of a MEF may be disrupted or delayed before it results in mission failure—based on the
+most urgent requirements of the MEF. Organizations should also consider how the operational
+
+
+8
+Mission Essential Function Identification: User Guide
+
+
+tempo of MEF performance may increase during a disruption, further reducing the MTD from what is
+acceptable during day-to-day operations.
+
+If a function can be deferred beyond the MTD without compromising the organization’s foundational
+mission, then it is likely not a MEF.
+
+
+             Identifying Organizational MEFs Example
+
+   An agency has two requirements that support its statutory mission. Both are important, and if
+   the agency stopped doing either for long enough, its statutory mission might fail.
+   1)    Coordinate organizational continuity operations and activities
+   2)    Develop continuity policy
+   The question that the organization must determine is whether either of the requirements could
+   be considered essential or could be deferred. To assist with this analysis, it is critical to have a
+   Mission Owner of this function and the appropriate SMEs who perform it. They will be able to
+   explain how urgent it is that tasks within the function are accomplished and the consequences
+   if they are not.
+   When analyzing each function, organizations must also determine the MTD. For instance, when
+   assessing the first requirement to “coordinate organizational continuity operations and
+   activities,” the Mission Owner may identify time-sensitive reporting obligations that must be
+   fulfilled at any time—day or night, weekday or weekend, and often in near real time. In contrast,
+   for the second requirement to “develop continuity policy,” the Mission Owner may indicate that
+   certain activities can be postponed for several hours or days or deferred until the effects of a
+   catastrophic emergency have subsided.
+
+
+3.3.2.     DOCUMENTING MISSION ESSENTIAL FUNCTIONS
+
+Each government function that an organization identifies as essential should be designated as a
+candidate MEF and documented for review and approval by senior leadership. While organizations
+have already broadly scoped and defined each function, documentation for proposed MEFs should
+be more comprehensive, containing the following information at minimum:
+
+        The title and brief narrative description of the function;
+        The Mission Owner;
+        The function’s outputs, i.e. the products or services it provides; and
+        The MTD and functionally acceptable degree of degradation for the function’s performance.
+
+
+
+
+                                                                                                          9
+Mission Essential Function Identification: User Guide
+
+
+
+
+             FCD Risk Management Resources
+
+     Organizations may refer to FCD: Risk Management (Annex A – Form 2. Mission Essential
+     Function Data Sheet) to assist with identifying and recording functions during this step, adapt
+     this worksheet, or they may develop worksheets of their own.
+
+
+3.4.        Step 3: Present MEFs to Leadership
+
+Once organizations have identified candidate MEFs, the updated, previously validated, or new MEFs
+may be presented to leadership for initial review and concurrence. Upon approval, these MEFs will
+advance through the continuity planning process, which are the business process analysis, the risk
+assessment, and the selection of continuity options to ensure their resilience. This underscores the
+importance of completing these initial steps accurately prior to continuing the process.
+
+
+             Additional Guidance: Presenting MEFs to Leadership
+
+     Before presenting candidate MEFs to leadership, organizations should confirm they have
+     completed the following steps for each proposed MEF:
+        Identified the legal authority or requirement to perform it.
+        Identified the Mission Owner.
+        Verified the urgency of the function.
+        Identified the outputs of the function.
+        Identified the MTD of the function.
+        Assessed that failure of the candidate MEF would pose a severe and unacceptable risk to
+         the mission.
+
+
+
+4.       Point of Contact
+Additional resources and training information are available in the FEMA Continuity Resource Toolkit.
+For assistance with information outlined in this guidance, please contact the FEMA Office of National
+Continuity Programs (ONCP) at FEMA-NationalContinuity@fema.dhs.gov.
+
+
+
+
+10
+

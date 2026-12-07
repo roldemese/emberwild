@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Emberwild World Atlas &amp; Wayfinder</title>
+    <meta name="description" content="An overhead map of Emberwild. Distances are measured from the Hearth. Leaf stays at 0." />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #3a2618;
+        --parchment: #f4ead8;
+        --card: #fff8ee;
+        --ember: #8a3b12;
+        --line: #d9c4a4;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; height: 100%; }
+      body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100%;
+        background:
+          radial-gradient(1200px 500px at 10% -10%, #fff8ee, transparent 50%),
+          var(--parchment);
+        color: var(--ink);
+        font-family: Palatino, "Palatino Linotype", Georgia, "Times New Roman", serif;
+        font-size: 18px;
+        line-height: 1.45;
+      }
+      a { color: var(--ember); }
+      a:focus-visible, button:focus-visible { outline: 3px solid var(--ember); outline-offset: 3px; }
+      .skip {
+        position: absolute;
+        left: 12px;
+        top: 8px;
+        transform: translateY(-140%);
+        background: var(--card);
+        color: var(--ink);
+        padding: 8px 12px;
+        z-index: 5;
+      }
+      .skip:focus { transform: none; }
+      header, footer { padding: 16px 20px 0; }
+      header { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: end; justify-content: space-between; }
+      h1 { font-size: 1.7rem; line-height: 1.1; margin: 0; font-weight: 700; }
+      .eyebrow { margin: 0 0 4px; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.78rem; }
+      .lede { margin: 6px 0 0; max-width: 42rem; }
+      .layout {
+        flex: 1;
+        min-height: 0;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(17rem, 23rem);
+        gap: 16px;
+        padding: 16px 20px 20px;
+      }
+      .map-panel { min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 8px; }
+      #stage {
+        position: relative;
+        flex: 1;
+        min-height: 24rem;
+        border: 1px solid #c8ae8c;
+        border-radius: 16px;
+        overflow: hidden;
+        background: var(--parchment);
+        box-shadow: inset 0 0 0 8px rgba(138, 90, 50, 0.08);
+        touch-action: none;
+      }
+      #pins { position: absolute; inset: 0; pointer-events: none; }
+      .pin, .tools button, .walk, .place { pointer-events: auto; }
+      .pin {
+        position: absolute;
+        width: 44px;
+        height: 44px;
+        margin: -22px 0 0 -22px;
+        border: 0;
+        border-radius: 50%;
+        padding: 0;
+        background: radial-gradient(circle at 50% 46%, #fff1d6 0 4px, #c45a1a 5px 9px, transparent 10px);
+        cursor: pointer;
+      }
+      .pin[aria-pressed="true"] {
+        background: radial-gradient(circle at 50% 46%, #fff8ee 0 5px, #8a3b12 6px 12px, transparent 13px);
+        z-index: 2;
+      }
+      .pin-label {
+        position: absolute;
+        transform: translate(-50%, -34px);
+        background: rgba(255, 248, 238, 0.92);
+        border: 1px solid #d9c4a4;
+        border-radius: 999px;
+        padding: 2px 8px;
+        font-size: 0.82rem;
+        white-space: nowrap;
+        pointer-events: none;
+      }
+      .tools {
+        position: absolute;
+        z-index: 3;
+        top: 12px;
+        right: 12px;
+        display: flex;
+        gap: 6px;
+      }
+      .tools button, .place, .walk {
+        min-height: 44px;
+        min-width: 44px;
+        border-radius: 10px;
+        border: 1px solid #c8ae8c;
+        background: var(--card);
+        color: var(--ink);
+        font: inherit;
+        cursor: pointer;
+      }
+      .tools button { padding: 0 12px; }
+      .compass, .scale {
+        position: absolute;
+        z-index: 3;
+        left: 14px;
+        background: rgba(255, 248, 238, 0.9);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 6px 8px;
+        font-size: 0.85rem;
+      }
+      .compass { bottom: 48px; width: 44px; height: 44px; display: grid; place-items: center; font-weight: 700; }
+      .compass span { font-size: 0.7rem; font-weight: 400; }
+      .scale { bottom: 12px; }
+      .scale i {
+        display: block;
+        height: 4px;
+        margin-top: 4px;
+        background: var(--ink);
+        border-radius: 2px;
+      }
+      aside {
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      aside h2 { margin: 0; font-size: 1.05rem; }
+      #landmarks {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        overflow: auto;
+        display: grid;
+        gap: 6px;
+        max-height: 16rem;
+      }
+      .place {
+        width: 100%;
+        text-align: left;
+        padding: 8px 12px;
+      }
+      .place.is-on { background: #f3d2b4; border-color: var(--ember); }
+      #card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 14px 16px 16px;
+      }
+      #card h2 { margin: 0 0 8px; font-size: 1.45rem; }
+      #card p { margin: 0 0 10px; }
+      .coords { font-variant-numeric: tabular-nums; }
+      .walk {
+        display: inline-flex;
+        align-items: center;
+        padding: 0 14px;
+        text-decoration: none;
+        font-weight: 700;
+        background: var(--ember);
+        color: #fff8ee;
+      }
+      footer { padding-bottom: 18px; color: #5c4030; font-size: 0.95rem; }
+      footer p { margin: 0; max-width: 68rem; }
+      @media (max-width: 840px) {
+        html, body { height: auto; }
+        .layout { grid-template-columns: 1fr; }
+        #stage { height: 72vh; flex: none; }
+        #landmarks { max-height: none; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#landmarks">Skip to landmarks</a>
+    <header>
+      <div>
+        <p class="eyebrow">Emberwild</p>
+        <h1>World Atlas &amp; Wayfinder</h1>
+      </div>
+      <p class="lede">An overhead map of the public ground. Distances are measured from the Hearth, in meters. North is up. Leaf stays at 0.</p>
+    </header>
+    <main>
+    <div class="layout">
+      <section class="map-panel" aria-label="Atlas map">
+        <div id="stage" tabindex="0" aria-label="Map. Arrow keys pan when the map is focused. Plus and minus zoom. Zero fits the atlas.">
+          <div class="tools" role="toolbar" aria-label="Zoom">
+            <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+            <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+            <button type="button" id="zoom-fit" aria-label="Fit the whole atlas">Fit</button>
+          </div>
+          <div id="pins"></div>
+          <div class="compass" aria-hidden="true">N</div>
+          <div class="scale" aria-hidden="true"><span id="scale-readout"></span><i id="scale-label"></i></div>
+        </div>
+      </section>
+      <aside>
+        <h2 id="list-label">Landmarks</h2>
+        <ul id="landmarks" role="listbox" aria-labelledby="list-label"></ul>
+        <article id="card" aria-live="polite"></article>
+      </aside>
+    </div>
+    </main>
+    <footer>
+      <p>The ring is the wilds path, 24 m from the public map, drawn so the hearth gate sits on the Hearth. Ship lengths are the walkable hulls, in the lagoon's own meters, pinned at the lagoon gate. Water is drawn under the dock and under each hull. One cubit is 0.457 m. x is east and z is south. The timber hull is the sailing ship, the slate hull is the long ship, and the pale hull is the wide ship. Leaf stays at 0.</p>
+    </footer>
+    <noscript><p>This atlas draws with JavaScript. Leaf stays at 0.</p></noscript>
+    <script type="module">
+      import { mountAtlas } from './atlas.mjs'
+      mountAtlas(document)
+    </script>
+  </body>
+</html>

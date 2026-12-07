@@ -1,0 +1,83 @@
+{
+  "status": "PROPOSED",
+  "affirmed": false,
+  "ruled": "2026-11-17",
+  "leaf": 0,
+  "rules": [
+    "A pet belongs to exactly one estate.",
+    "Pets cannot be gifted or transferred between estates.",
+    "An estate may let a pet go. The pet is then unassigned, and a new estate may claim it.",
+    "Let-go and pick-up are history lines.",
+    "Estates are issued as needed. There is no fixed estate count.",
+    "An estate may be held without a fire."
+  ],
+  "issued": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+  "estates": [
+    { "id": 0, "label": "the state's estate", "fire": false },
+    { "id": 2, "label": "the Keeper's household estate" },
+    { "id": 4, "label": "Martin" },
+    { "id": 5, "label": "Nessie" },
+    { "id": 6, "label": "Jimmy" },
+    { "id": 7, "label": "Roldemese" },
+    { "id": 8, "label": "Gamina" }
+  ],
+  "pets": [
+    {
+      "id": "auditor",
+      "name": "Auditor",
+      "kind": "heron",
+      "estate": 5,
+      "status": "PROPOSED",
+      "note": "Existing heron. Stands at the boathouse."
+    },
+    {
+      "id": "tally",
+      "name": "Tally",
+      "kind": "cat",
+      "estate": 6,
+      "status": "PROPOSED",
+      "note": "Jimmy's cat. Sleeps on the census book and lifts one paw for each new name."
+    },
+    {
+      "id": "footnote",
+      "name": "Footnote",
+      "kind": "owl",
+      "estate": 7,
+      "status": "PROPOSED",
+      "note": "Roldemese's small grey owl. Sits on any claim until it is cited."
+    },
+    {
+      "id": "sir-errata",
+      "name": "Sir Errata",
+      "kind": "owl",
+      "estate": 8,
+      "status": "PROPOSED",
+      "note": "Gamina's very small library owl. Hoots once when a line is erased."
+    },
+    {
+      "id": "martin-owl",
+      "name": "OPEN",
+      "kind": "owl",
+      "estate": 4,
+      "status": "PROPOSED",
+      "note": "Martin's old owl clerk. Unnamed."
+    },
+    {
+      "id": "squirt",
+      "name": "Squirt",
+      "kind": "turtle",
+      "estate": 0,
+      "status": "PROPOSED",
+      "note": "The state's familiar. The Keeper's 🪵 ruling of 2026-11-18, about 9:50 AM PT, reversed the earlier rule that kept Squirt out."
+    }
+  ],
+  "history": [
+    {
+      "kind": "rule",
+      "at": "2026-11-18",
+      "petId": "squirt",
+      "estate": 0,
+      "text": "The Keeper's 🪵 ruling, about 9:50 AM PT, reversed the earlier rule that kept Squirt out."
+    }
+  ]
+}

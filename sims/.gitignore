@@ -1,0 +1,5 @@
+testbed/shards/
+testbed/ground_truth.csv
+testbed/ground_truth.csv.gz
+__pycache__/
+*.pyc

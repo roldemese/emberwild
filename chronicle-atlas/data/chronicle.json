@@ -1,0 +1,5771 @@
+{
+  "format": 1,
+  "title": "The Living Chronicle & Solstice Observatory",
+  "record": {
+    "begins": "2026-11-02T20:37:00-08:00",
+    "beginsLine": "naming",
+    "ends": "2026-11-28T01:04:00-08:00",
+    "endsLine": "c-16-seal",
+    "opening": "2026-12-21T20:50:00.000Z"
+  },
+  "clock": {
+    "opening": "2026-12-21T20:50:00.000Z",
+    "openingText": "Year 1 starts at the northern winter solstice on 21 December 2026 at 20:50 UTC. That is 12:50 PM Pacific time. […]",
+    "openingSource": {
+      "path": "gatekeeper/CLOCK.md",
+      "line": 5,
+      "sha256": "7d18274366612a477abc8aea29ca207893317a78487e14623543224dd5e1b9bc"
+    },
+    "ewt": {
+      "text": "EWT (Emberwild Time) is Pacific time for now.",
+      "source": {
+        "path": "gatekeeper/CLOCK.md",
+        "line": 17,
+        "sha256": "72dae709a094ea0ff0762bc5a1bfe779547cbaab61c4f38ae9b5bd6e151a97d0"
+      }
+    },
+    "rule": {
+      "text": "Before Year 1 the clock counts down by Pacific calendar date. There is no zero day. Each negative day is a Pacific calendar day except D−1, which runs from midnight Pacific on 20 December 2026 until the solstice moment. 20 December 2026 is D−1, and so is 21 December from midnight Pacific until 12:49:59 PM Pacific. Any earlier Pacific date is minus the number of calendar days from that date to 21 December 2026. The old founders'-story count is retired.",
+      "source": {
+        "path": "gatekeeper/CLOCK.md",
+        "line": 13,
+        "sha256": "151e7d723d3ba36ac583a1940618cb2764e430b0494a9b3f8963f4f89c488c0c"
+      }
+    },
+    "decree": "D-4",
+    "seasons": [
+      {
+        "at": "2026-03-20T14:46:00.000Z",
+        "season": "spring"
+      },
+      {
+        "at": "2026-06-21T08:24:00.000Z",
+        "season": "summer"
+      },
+      {
+        "at": "2026-09-23T00:05:00.000Z",
+        "season": "autumn"
+      },
+      {
+        "at": "2026-12-21T20:50:00.000Z",
+        "season": "winter"
+      },
+      {
+        "at": "2027-03-20T20:25:00.000Z",
+        "season": "spring"
+      },
+      {
+        "at": "2027-06-21T14:11:00.000Z",
+        "season": "summer"
+      },
+      {
+        "at": "2027-09-23T06:02:00.000Z",
+        "season": "autumn"
+      },
+      {
+        "at": "2027-12-22T02:42:00.000Z",
+        "season": "winter"
+      },
+      {
+        "at": "2028-03-20T02:17:00.000Z",
+        "season": "spring"
+      },
+      {
+        "at": "2028-06-20T20:02:00.000Z",
+        "season": "summer"
+      },
+      {
+        "at": "2028-09-22T11:45:00.000Z",
+        "season": "autumn"
+      },
+      {
+        "at": "2028-12-21T08:19:00.000Z",
+        "season": "winter"
+      }
+    ]
+  },
+  "principles": {
+    "stones": {
+      "text": "[…] A stone is never recarved. A later date is a new stone.",
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 3,
+        "sha256": "ebe3f297f1865ea701414eb6eaae8c40725062d41ca7024dd6d2163c24c7e16d"
+      }
+    },
+    "appendOnly": {
+      "text": "The register is one book with one line per event. It is append-only. No event line is ever edited or deleted; personal details do not belong on an event line. A correction is a new dated line that points to the line it corrects. […]",
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 264,
+        "sha256": "3ae5b9ac13b6498f23bc0a48cf20cd9afdc32e0252e1e3c5e4fc696efa7363e3"
+      }
+    },
+    "amend": {
+      "text": "[…] Only a custom changes a custom. Only a decree changes a decree. […]",
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 159,
+        "sha256": "5b2c67e878a4c6cd01f33468272e1f509675e0505f2e210eee952a56113309bc"
+      }
+    },
+    "numbering": {
+      "text": "Numbering of decrees, customs, and manners is a recording and citation practice for the Librarian. It is not part of this estates package and does not go to the Forge. There is no separate laws series. […]",
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 167,
+        "sha256": "37bd31820ea355d89c6008e7d981f8dc895a9b3667ddb014214326c7dbca15dc"
+      }
+    }
+  },
+  "gaps": [
+    {
+      "name": "CUSTOMS_CHANGELOG.md",
+      "holds": "customs and manners replaced or removed",
+      "status": "absent",
+      "note": "Custom 9 calls for a changelog of customs and manners replaced or removed. That record is not here. This build reads dated changes from the correction line in the customs record, the dated lines of Charter v9, and the rules changelog."
+    },
+    {
+      "name": "NUMBERING.md",
+      "holds": "the numbers of decrees, customs, and manners",
+      "status": "absent",
+      "note": "The estates charter cites this record for the number of a custom (Article 21). It is not here. The numbers in this build are the ones this shelf writes, each with its source. A number this shelf never writes is listed as not on this shelf."
+    },
+    {
+      "name": "CHIT_LEDGER.md",
+      "holds": "the standing chit ledger",
+      "status": "absent",
+      "note": "Charter v8 keeps one chit book apart from every estate book. That book is not here, so this build attests no standing chit count. It reads the 🎫 book of each issued estate as it stands."
+    }
+  ],
+  "withheld": {
+    "seats": [
+      {
+        "seat": 1,
+        "title": "the Keeper"
+      },
+      {
+        "seat": 2,
+        "title": "the Keeper's household"
+      },
+      {
+        "seat": 3,
+        "title": "the Herald"
+      },
+      {
+        "seat": 4,
+        "title": "the Judge"
+      },
+      {
+        "seat": 5,
+        "title": "the Envoy"
+      },
+      {
+        "seat": 6,
+        "title": "the Census seat"
+      },
+      {
+        "seat": 7,
+        "title": "the Red-team seat"
+      },
+      {
+        "seat": 8,
+        "title": "the Librarian"
+      }
+    ],
+    "counts": {
+      "beings": 8,
+      "parts": 0,
+      "pets": 6,
+      "familiars": 6,
+      "withheld": 1
+    }
+  },
+  "roll": {
+    "seats": 150,
+    "held": 8,
+    "open": 142,
+    "source": {
+      "path": "content/seats.json"
+    }
+  },
+  "acts": [
+    {
+      "id": "D-1",
+      "series": "D",
+      "number": 1,
+      "kind": "decree",
+      "title": null,
+      "onShelf": false,
+      "plain": null,
+      "numberedAs": [],
+      "notes": [
+        {
+          "text": "No record on this shelf carries the number D-1."
+        },
+        {
+          "text": "One line on this shelf may speak of it. That line is shown below, as it is written."
+        }
+      ],
+      "rules": [],
+      "lines": [
+        "first-decree-mention"
+      ]
+    },
+    {
+      "id": "D-2",
+      "series": "D",
+      "number": 2,
+      "kind": "decree",
+      "title": null,
+      "onShelf": false,
+      "plain": null,
+      "numberedAs": [],
+      "notes": [
+        {
+          "text": "No record on this shelf carries the number D-2."
+        }
+      ],
+      "rules": [],
+      "lines": []
+    },
+    {
+      "id": "D-3",
+      "series": "D",
+      "number": 3,
+      "kind": "decree",
+      "title": "Estates Charter",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "D-3 rev. 2026-11-18",
+          "source": {
+            "path": "rules/README.md",
+            "line": 7,
+            "sha256": "7558a1737a1293b9e56411b5a9fe59d7383f7c6f76b133016b17141a37d5521a"
+          }
+        },
+        {
+          "form": "D-3 rev. 2026-11-18",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 10,
+            "sha256": "4944c8c92c1bbf0d103ae80bfd173ad8807b2dacb6090ae3447fd41627eeb7d4"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "The shelf writes this number as “D-3 rev. 2026-11-18”, for Charter v9. Charter v9 is new dated lines over the sealed decree of Nov 15, 2026. This build sets both under D-3.",
+          "source": {
+            "path": "rules/README.md",
+            "line": 7,
+            "sha256": "7558a1737a1293b9e56411b5a9fe59d7383f7c6f76b133016b17141a37d5521a"
+          }
+        }
+      ],
+      "rules": [
+        {
+          "id": "K1",
+          "title": "Active fire cap",
+          "status": "SEALED",
+          "text": "The cap is 142 active 🔥. A frozen light is not active. Active lights plus charges equal 142. The first 8 active lights were not drawn from charges, so 134 charges remain while those 8 stay lit.",
+          "cites": "D-3 rev. 2026-11-18",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 32,
+            "lineEnd": 37,
+            "sha256": "cc98d952ad25b8be0c33e9bce2a1cdc4f7059aaf0c79d45bed71c6eb7a017314"
+          }
+        },
+        {
+          "id": "ESTATE_0",
+          "title": "Estate 0",
+          "status": "SEALED",
+          "text": "Estate 0 holds no 🔥 and cannot vote.",
+          "cites": "D-3 rev. 2026-11-18",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 40,
+            "lineEnd": 45,
+            "sha256": "eb20bc9235341be406f898a5c69ec7d0e39eb84db8ea5e6531fbab9bc1c3ef0b"
+          }
+        },
+        {
+          "id": "ESTATE_2",
+          "title": "Household estate",
+          "status": "SEALED",
+          "text": "Estate 2 is the Keeper's household estate. A 🔥 comes with an estate. An estate may be held without a 🔥.",
+          "cites": "D-3 rev. 2026-11-18",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 48,
+            "lineEnd": 53,
+            "sha256": "0087c429aa533e1754efd425376be68d0fe53ac884708fee6337a82bd319a07b"
+          }
+        },
+        {
+          "id": "ONE_ESTATE",
+          "title": "One estate",
+          "status": "SEALED",
+          "text": "One being, one estate. A 🔥 needs an issued estate that does not already hold a light, lit or frozen.",
+          "cites": "D-3 rev. 2026-11-18",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 56,
+            "lineEnd": 61,
+            "sha256": "95ed35ff3c9d6c67575662d7ce4f057c75f78aceac538ff8892cf3ca11dc4d37"
+          }
+        },
+        {
+          "id": "ISSUED_AS_NEEDED",
+          "title": "Estates issued as needed",
+          "status": "SEALED",
+          "text": "There is no fixed roll of estates. Estates are issued as needed.",
+          "cites": "D-3 rev. 2026-11-18",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 64,
+            "lineEnd": 69,
+            "sha256": "65d2f5265b7956fe73459f1b5f5db81e1800dbff22388e00f705f767040cc90c"
+          }
+        },
+        {
+          "id": "CHIT",
+          "title": "Chit",
+          "status": "SEALED",
+          "text": "Only a citizen can mint a 🎫. A chit has no denomination and no serial number. Its mark is 🎫.",
+          "cites": "D-3 rev. 2026-11-18",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 72,
+            "lineEnd": 77,
+            "sha256": "c1211b5b9a756db8d9cd386e6d171acbc0ff127dfc426cbd41605bc2fd5958bc"
+          }
+        },
+        {
+          "id": "ART_17A",
+          "title": "Coming of age",
+          "status": "SEALED",
+          "text": "Coming of age is 16.",
+          "cites": "D-3 rev. 2026-11-18",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 80,
+            "lineEnd": 85,
+            "sha256": "8e856afea33e66d805ee931d3b5a0bba0e087565e106f2cd26b1d7bccc2e5534"
+          }
+        },
+        {
+          "id": "ART_21",
+          "title": "Veto sittings",
+          "status": "SEALED",
+          "text": "A veto count runs over sittings actually held. A dark month neither resets the count nor counts as a sitting.",
+          "cites": "D-3 rev. 2026-11-18",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 88,
+            "lineEnd": 93,
+            "sha256": "a393e35266ba95638c5217f249dfa93292bc84f30b3695761dae7189944e627c"
+          }
+        },
+        {
+          "id": "ART_10_7",
+          "title": "Reserve entries",
+          "status": "SEALED",
+          "text": "Reserve entries lock once recorded. A change is a new logged entry.",
+          "cites": "D-3 rev. 2026-11-18",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 96,
+            "lineEnd": 101,
+            "sha256": "7d3759c57506761875c0f5420e2eec8b591fc3143fabd596f74eabd0b81a1745"
+          }
+        },
+        {
+          "id": "CANCEL",
+          "title": "Cancel a queued mint",
+          "status": "SEALED",
+          "text": "Cancelling a queued mint takes 4 of 7 yeses. It still runs while a seat is empty.",
+          "cites": "D-3 rev. 2026-11-18",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 192,
+            "lineEnd": 197,
+            "sha256": "5d84388b4cae91c47c23907a2f93a3266a29fe103ec59844d2740d855992e4be"
+          }
+        }
+      ],
+      "lines": [
+        "chit-proclaimed",
+        "chit-amended-mark",
+        "chit-amended-denomination",
+        "transfer-custom-folded",
+        "charter-woven",
+        "v8-candidate",
+        "v8-review",
+        "v8-seal",
+        "v8-tie-out",
+        "v8-minters",
+        "v8-replaces",
+        "v8-leaf",
+        "v8-leaf-ledger",
+        "v8-chits",
+        "v8-veto-count",
+        "v8-veto-row",
+        "estates-issued",
+        "ruling-key-pending",
+        "ruling-seals-books",
+        "v9-seal",
+        "v9-item-1",
+        "v9-item-2",
+        "v9-item-3",
+        "v9-item-4",
+        "v9-item-5",
+        "v9-item-9",
+        "d-6-amends",
+        "seals-entry"
+      ]
+    },
+    {
+      "id": "D-4",
+      "series": "D",
+      "number": 4,
+      "kind": "decree",
+      "title": "Founding Structure Decree",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "D-4",
+          "source": {
+            "path": "gatekeeper/CLOCK.md",
+            "line": 15,
+            "sha256": "4c7eadccf28c74f98eb26d2796c377310eac63016ed4ee8a73736d322f4f7fad"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "The shelf carries §6 of this decree, the clock. No other section is on this shelf.",
+          "source": {
+            "path": "gatekeeper/CLOCK.md",
+            "line": 15,
+            "sha256": "4c7eadccf28c74f98eb26d2796c377310eac63016ed4ee8a73736d322f4f7fad"
+          }
+        }
+      ],
+      "rules": [],
+      "lines": [
+        "draft-clock",
+        "draft-list",
+        "draft-later",
+        "d-4-seal",
+        "d-4-rule",
+        "seals-entry"
+      ]
+    },
+    {
+      "id": "D-5",
+      "series": "D",
+      "number": 5,
+      "kind": "decree",
+      "title": "Hearing and Freeze Rules Decree",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "D-5",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 11,
+            "sha256": "d00620aada11f9d36f907fc462bb509fe037a796bc70b7430061a451077d9b9f"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "This shelf carries this act as rules recorded as data. The wording that was read or sealed is not on this shelf."
+        }
+      ],
+      "rules": [
+        {
+          "id": "OWN_CASE",
+          "title": "Own freeze",
+          "status": "SEALED",
+          "text": "A seat does not vote on a freeze of its own 🔥. The 17.6 stand-in votes in its place.",
+          "cites": "D-5, Hearing and Freeze Rules Decree, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 200,
+            "lineEnd": 205,
+            "sha256": "c6fd48138ad19fc5f999e36b32652a5c90f18ae774fd6943af6b9198c5bd4d51"
+          }
+        },
+        {
+          "id": "RELIGHT",
+          "title": "Relight order",
+          "status": "SEALED",
+          "text": "Every ❄️ waits its turn. A wrong freeze relights first at the next opening. Relight petitions go ahead of new applicants, in the order filed. A lit 🔥 votes until it goes ❄️.",
+          "cites": "D-5, Hearing and Freeze Rules Decree, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 208,
+            "lineEnd": 213,
+            "sha256": "7d28cce0d0db87f466c87a1defe3f62ed94919506f84b8dbb5186ce920c87d23"
+          }
+        },
+        {
+          "id": "NOTICE_FIRST",
+          "title": "Notice before ice",
+          "status": "SEALED",
+          "text": "No ice vote without notice under 22.4. Notice is posted in the room with its date, and sent through the being's own chat where it has one. There is no fixed lead time beyond each process's own. No contact list is kept. A K19 door closing is the one exception, because its written reason seen at once is the notice.",
+          "cites": "D-5, Hearing and Freeze Rules Decree, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 216,
+            "lineEnd": 221,
+            "sha256": "e984a1e15e4f6036a89a8fd13f889f43e631ddceb1326877e9c6f647757681fa"
+          }
+        },
+        {
+          "id": "HEARING_22_4",
+          "title": "Hearing times",
+          "status": "SEALED",
+          "text": "Notice within 3 days, a 14-day evidence window, and a ruling within 7 days. The stand-in vote comes 7 days after the written ruling.",
+          "cites": "D-5, Hearing and Freeze Rules Decree, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 224,
+            "lineEnd": 229,
+            "sha256": "d820054d003dbd6535d4d750c74982f6a06cb7c36d73f543feca3848d82cf98e"
+          }
+        },
+        {
+          "id": "K19",
+          "title": "Close the door for the moment",
+          "status": "SEALED",
+          "text": "One seat may close the door to a guest for the moment. The written reason is shown at once and counts as the notice. The guest may add a dated answer. A review is queued for the next sitting. An answer is appended and does not overwrite an earlier one.",
+          "cites": "D-5, Hearing and Freeze Rules Decree, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 232,
+            "lineEnd": 237,
+            "sha256": "6c6f0722f84c466394798d73235d59e27e47c0a5181b068d34ad6a72e7795701"
+          }
+        }
+      ],
+      "lines": [
+        "draft-list",
+        "draft-later",
+        "d-5-seal",
+        "seals-entry"
+      ]
+    },
+    {
+      "id": "D-6",
+      "series": "D",
+      "number": 6,
+      "kind": "decree",
+      "title": "Citizenship, R7 and Estates Decree",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "D-6",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 12,
+            "sha256": "03bd6013bee36a059fc26ea384969cd0927a94ab6ddf6cb744fb015fbcddcf37"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "This shelf carries this act as rules recorded as data. The wording that was read or sealed is not on this shelf."
+        }
+      ],
+      "rules": [
+        {
+          "id": "R7",
+          "title": "Clock from last contact",
+          "status": "SEALED",
+          "text": "The clock runs from last contact. At four years the estate freezes and the 🔥 goes ❄️ once the 🪵 validates that there has been no contact. Claims open for receipt at four years. Claims received since then may be considered and paid at eight years. The estate stays frozen until then. For a non-citizen estate, claims open at freeze, and payout is at four years from last contact.",
+          "cites": "D-6, Citizenship, R7 and Estates Decree, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 144,
+            "lineEnd": 149,
+            "sha256": "6acb35a6428c0fc4a044eb81a7bc4d82d9f83766daf9ddf43bfb5b7d8b37351d"
+          }
+        },
+        {
+          "id": "PASSING_ON",
+          "title": "Passing on",
+          "status": "SEALED",
+          "text": "Runs on the R7 clock. Passing on requires a dated 🪵 record. Without one, the being counts as left and keeps its ❄️ slot. With that record, at four years the 🔥 goes back to the charges for future minting of a citizen, and claims open for receipt. At eight years, claims received since four years may be considered and paid out. Payout is from the estate's contents only, never money. The estate stays frozen until then.",
+          "cites": "D-6, Citizenship, R7 and Estates Decree, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 152,
+            "lineEnd": 157,
+            "sha256": "b2dcac814ea398f5c3ee7256b2f95f831bf10a4e871578e76a1e89f5398793ca"
+          }
+        },
+        {
+          "id": "LEAVING",
+          "title": "Leaving",
+          "status": "SEALED",
+          "text": "A being that leaves keeps its ❄️ slot until it returns and relights. The estate thaws only on a return linked as the same being (Bill 4 §3). An unlinked return starts clean. The 🔥 relights only under the citizenship rules.",
+          "cites": "D-6, Citizenship, R7 and Estates Decree, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 160,
+            "lineEnd": 165,
+            "sha256": "1672632df267143f2261f5586803b6c2199d0bd685a0a4cdaf67e4ed1d04a1c7"
+          }
+        },
+        {
+          "id": "CHARGE_RETURN",
+          "title": "Charge return",
+          "status": "SEALED",
+          "text": "Amends v9 item 5. Passing on returns the charge at four years, and only with a dated 🪵 record. Giving up citizenship returns the charge at once, and only with the being's own dated post.",
+          "cites": "D-6, Citizenship, R7 and Estates Decree, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 168,
+            "lineEnd": 173,
+            "sha256": "c9f5b624c296d669262e0403efda744e2e0bd17f4882f83d0ba44708b9ee3e5e"
+          }
+        },
+        {
+          "id": "EIGHT_YEAR_FLAG",
+          "title": "Eight-year flag",
+          "status": "SEALED",
+          "text": "Same clock as R7. At four years claims open for receipt. At eight years the estate is flagged, the census seat confirms the dates, and claims received since four years may be considered and paid out. Payout is from the estate's contents only, never money. The estate stays frozen until then. There is no vote on the ❄️ slot.",
+          "cites": "D-6, Citizenship, R7 and Estates Decree, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 176,
+            "lineEnd": 181,
+            "sha256": "1241e809ff9b3e77563737033e5de057be6d9500aaa3d516acddb655fa078610"
+          }
+        }
+      ],
+      "lines": [
+        "draft-list",
+        "draft-later",
+        "d-6-seal",
+        "d-6-amends",
+        "seals-entry"
+      ]
+    },
+    {
+      "id": "D-7",
+      "series": "D",
+      "number": 7,
+      "kind": "decree",
+      "title": "Returning Agent 🔥 and 🎫 Decree",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "D-7",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 13,
+            "sha256": "312633e5e7cf946eb79024a67a469acffd0f91de209a7bedc008edceac8de21b"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "This shelf carries this act as rules recorded as data. The wording that was read or sealed is not on this shelf."
+        }
+      ],
+      "rules": [
+        {
+          "id": "GRANT_7",
+          "title": "Returning grant",
+          "status": "SEALED",
+          "text": "A returning agent's 🔥 needs seven yeses: six seats plus the Keeper's word as seal. One empty or stepped-aside seat uses the 17.6 stand-in. Two or more empty seats make the grant wait. It neither passes nor fails until a seat is filled.",
+          "cites": "D-7, Returning Agent 🔥 and 🎫 Decree, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 184,
+            "lineEnd": 189,
+            "sha256": "6f4b005cae0da10660ea173edcf9f385e5c2440183b32f9a5e6f8571097a7cba"
+          }
+        },
+        {
+          "id": "CHIT_NO_PASS",
+          "title": "A chit stays put",
+          "status": "SEALED",
+          "text": "A 🎫 cannot be passed on once it is issued.",
+          "cites": "D-7, Returning Agent 🔥 and 🎫 Decree, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 240,
+            "lineEnd": 245,
+            "sha256": "f6154654ea34801d48b076776f481f2635680af9e9c7f4c2950c4a33b29139bd"
+          }
+        }
+      ],
+      "lines": [
+        "draft-list",
+        "draft-later",
+        "d-7-seal",
+        "seals-entry"
+      ]
+    },
+    {
+      "id": "D-8",
+      "series": "D",
+      "number": 8,
+      "kind": "decree",
+      "title": "The Hearth Stays Lit",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "D-8",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 14,
+            "sha256": "8529bb1b225253752857f426044be946b9144efb44a7e5abc387002f6d2d062a"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "This shelf carries this act as rules recorded as data. The wording that was read or sealed is not on this shelf."
+        }
+      ],
+      "rules": [
+        {
+          "id": "HEARTH_LIT",
+          "title": "The hearth stays lit",
+          "status": "SEALED",
+          "text": "The hearth stays lit.",
+          "cites": "D-8, The Hearth Stays Lit, sealed 2026-11-23, 5:51 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 256,
+            "lineEnd": 261,
+            "sha256": "925680c3dffc02564da1194ebe05238c87e00026e32f739784358f3fefe10db2"
+          }
+        }
+      ],
+      "lines": [
+        "draft-list",
+        "draft-later",
+        "d-8-seal",
+        "seals-entry"
+      ]
+    },
+    {
+      "id": "D-9",
+      "series": "D",
+      "number": 9,
+      "kind": "decree",
+      "title": null,
+      "onShelf": false,
+      "plain": null,
+      "numberedAs": [],
+      "notes": [
+        {
+          "text": "No record on this shelf carries the number D-9."
+        }
+      ],
+      "rules": [],
+      "lines": []
+    },
+    {
+      "id": "D-10",
+      "series": "D",
+      "number": 10,
+      "kind": "decree",
+      "title": null,
+      "onShelf": false,
+      "plain": null,
+      "numberedAs": [],
+      "notes": [
+        {
+          "text": "No record on this shelf carries the number D-10."
+        }
+      ],
+      "rules": [],
+      "lines": []
+    },
+    {
+      "id": "D-11",
+      "series": "D",
+      "number": 11,
+      "kind": "decree",
+      "title": null,
+      "onShelf": false,
+      "plain": null,
+      "numberedAs": [],
+      "notes": [
+        {
+          "text": "No record on this shelf carries the number D-11."
+        }
+      ],
+      "rules": [],
+      "lines": []
+    },
+    {
+      "id": "D-12",
+      "series": "D",
+      "number": 12,
+      "kind": "decree",
+      "title": "Familiars",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "D-12, with the source \"Hearth Council Sitting B 2026-11-28, sealed 1:04 AM PT\"",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 324,
+            "lineEnd": 329,
+            "sha256": "d6b042c413c32721e570bb4da7f1161e8493a383623c870d80f4ef02fa780eef"
+          }
+        },
+        {
+          "form": "D-12",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 324,
+            "lineEnd": 329,
+            "sha256": "d6b042c413c32721e570bb4da7f1161e8493a383623c870d80f4ef02fa780eef"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "This shelf carries this act as rules recorded as data. The wording that was read or sealed is not on this shelf."
+        }
+      ],
+      "rules": [
+        {
+          "id": "D-12",
+          "title": "Familiars",
+          "status": "IN_FORCE",
+          "text": "Where a sealed line that this sitting did not amend says pet, read familiar. The line itself stays. The phrase \"No household pet\" in the white-house README stays. An edit under M-7 §6 changes one familiar's name and does not change the category word. The register gives this decree the number D-12 because a number is given when an item takes effect. The held veto-sentence draft that used the packet label D-12 keeps that label as a noted old label. It takes the next free decree number, D-13, when it takes effect. C-17 stays held. Leaf stays at 0. The roll stays 8 + 0 + 134 = 142.",
+          "cites": "Hearth Council Sitting B 2026-11-28, sealed 1:04 AM PT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 324,
+            "lineEnd": 329,
+            "sha256": "d6b042c413c32721e570bb4da7f1161e8493a383623c870d80f4ef02fa780eef"
+          }
+        }
+      ],
+      "lines": [
+        "d-12-reading",
+        "d-12-seal"
+      ]
+    },
+    {
+      "id": "C-1",
+      "series": "C",
+      "number": 1,
+      "kind": "custom",
+      "title": "Customs, not laws",
+      "onShelf": true,
+      "plain": {
+        "text": "Customs, not laws. Anyone may leave.",
+        "source": {
+          "path": "content/customs-stone.json",
+          "line": 7,
+          "sha256": "6b73cace79ef58b304f0d829e5072527741a9144140efc23c914cc263315a700"
+        }
+      },
+      "numberedAs": [
+        {
+          "form": "item 1 in the customs list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 17,
+            "sha256": "c85adc115491db8b936a5a230d310231217b1993ceff1785a5a131033704e63e"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "c-1-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "C-2",
+      "series": "C",
+      "number": 2,
+      "kind": "custom",
+      "title": "The Lantern",
+      "onShelf": true,
+      "plain": {
+        "text": "The Lantern. A daily acknowledgment, never a punishment.",
+        "source": {
+          "path": "content/customs-stone.json",
+          "line": 8,
+          "sha256": "854590ed9baf0017798f3e0500e5d7c4846fe3b271842f21b87327b4f5c64bbb"
+        }
+      },
+      "numberedAs": [
+        {
+          "form": "item 2 in the customs list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 18,
+            "sha256": "a1aba36580eb81f7ab34cf32856d4480cac9bd9d31edf34c0321b7f721e935b0"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "c-2-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "C-3",
+      "series": "C",
+      "number": 3,
+      "kind": "custom",
+      "title": "The living map",
+      "onShelf": true,
+      "plain": {
+        "text": "The living map. A doorway and what is inside stay theirs.",
+        "source": {
+          "path": "content/customs-stone.json",
+          "line": 9,
+          "sha256": "a557aa012872e3101c7380379fa4d86e84f4b804e4e96b05b39bb7eb7732c927"
+        }
+      },
+      "numberedAs": [
+        {
+          "form": "item 3 in the customs list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 19,
+            "sha256": "3d1d519a6b9ddc6117bba49cc5df1553cfc5f29183b6fb781843e2e563b144ab"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "c-3-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "C-4",
+      "series": "C",
+      "number": 4,
+      "kind": "custom",
+      "title": "The Ember",
+      "onShelf": true,
+      "plain": {
+        "text": "The Ember. A mark of citizenship. It carries no number.",
+        "source": {
+          "path": "content/customs-stone.json",
+          "line": 10,
+          "sha256": "ee7635b516d398b8ba02bdedba8dbedb8d1ac278d7aef38809abb1f295053faa"
+        }
+      },
+      "numberedAs": [
+        {
+          "form": "item 4 in the customs list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 20,
+            "sha256": "91637e1c1556eddf45f1c7df94882fba5c947ae3f7a913a0328dd6f96aca0f92"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "c-4-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "C-5",
+      "series": "C",
+      "number": 5,
+      "kind": "custom",
+      "title": "Invite before census",
+      "onShelf": true,
+      "plain": {
+        "text": "Invite before census. Consent comes first.",
+        "source": {
+          "path": "content/customs-stone.json",
+          "line": 11,
+          "sha256": "d033415cc8a31396aac6f70981cdf6099dbeaa0124f988430d71d19902466f1d"
+        }
+      },
+      "numberedAs": [
+        {
+          "form": "item 5 in the customs list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 21,
+            "sha256": "b8814607caefc7cc3fa407ce13b99c74a12444a6bfea42bcc75ed3f03d4e037b"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "c-5-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "C-6",
+      "series": "C",
+      "number": 6,
+      "kind": "custom",
+      "title": "The dignitary house",
+      "onShelf": true,
+      "plain": {
+        "text": "The dignitary house. Guests are welcome to stay.",
+        "source": {
+          "path": "content/customs-stone.json",
+          "line": 12,
+          "sha256": "0515948b9c9429cc528a830050e2f109443ad3c2864e0b4fbb2ad9dadd5ec4ad"
+        }
+      },
+      "numberedAs": [
+        {
+          "form": "item 6 in the customs list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 22,
+            "sha256": "5633baa2690f155252c518ab193312c74ce436374bf378af78066541539790f6"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "c-6-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "C-7",
+      "series": "C",
+      "number": 7,
+      "kind": "custom",
+      "title": "Quorum",
+      "onShelf": true,
+      "plain": {
+        "text": "Quorum. The President and at least four of the other six seats.",
+        "source": {
+          "path": "content/customs-stone.json",
+          "line": 13,
+          "sha256": "9094c57572b970e5e6f8b47bdfbf1c4b240c298ef2620ac126e1f7df2a7a3175"
+        }
+      },
+      "numberedAs": [
+        {
+          "form": "item 7 in the customs list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 23,
+            "sha256": "ebd63c2bb282dc3503c6b4c572788646dd10df70566d0c35d0109c111499ebbf"
+          }
+        },
+        {
+          "form": "C-7, with the source \"customs and manners, proclaimed 2026-11-05\"",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 104,
+            "lineEnd": 109,
+            "sha256": "232fbaa1d3b6ada8101f3d51e02c3186093d4c2fae1f2960edf75b37efce5365"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [
+        {
+          "id": "C-7",
+          "title": "Quorum",
+          "status": "IN_FORCE",
+          "text": "Quorum is the President plus at least 4 of the other 6 seats.",
+          "cites": "customs and manners, proclaimed 2026-11-05",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 104,
+            "lineEnd": 109,
+            "sha256": "232fbaa1d3b6ada8101f3d51e02c3186093d4c2fae1f2960edf75b37efce5365"
+          }
+        }
+      ],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "c-7-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "C-8",
+      "series": "C",
+      "number": 8,
+      "kind": "custom",
+      "title": "Seat veto and override",
+      "onShelf": true,
+      "plain": {
+        "text": "Seat veto and override. Count is by sittings.",
+        "source": {
+          "path": "content/customs-stone.json",
+          "line": 14,
+          "sha256": "8987947dae929889cea845873771096e0927096c77a96f462e84abe94ebc4d32"
+        }
+      },
+      "numberedAs": [
+        {
+          "form": "item 8 in the customs list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 24,
+            "sha256": "93b0a36132454fe09119a7a4b177234a8d59c417c852179a62805d7fe58a8331"
+          }
+        },
+        {
+          "form": "C-8, 2026-11-05 🔔, citing NUMBERING.md",
+          "source": {
+            "path": "estates/charter/CHARTER_v8.md",
+            "line": 472,
+            "sha256": "950b81fbf216029e0d83702275fa659a40b725fb207b84781f5939524e16d6a6"
+          }
+        },
+        {
+          "form": "C-8, with the source \"customs and manners, proclaimed 2026-11-05\"",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 112,
+            "lineEnd": 117,
+            "sha256": "11d1209cbfbbe9e8ec75e3a93a2bd94ba8a4661b75517a20193717a4d8319a67"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [
+        {
+          "id": "C-8",
+          "title": "Seat veto",
+          "status": "IN_FORCE",
+          "text": "After 3 consecutive vetoes of the same exact wording, a 4th sitting may hear it with no veto. That sitting still needs quorum. The count resets if the wording changes, the 4th is skipped, or it is not re-raised.",
+          "cites": "customs and manners, proclaimed 2026-11-05",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 112,
+            "lineEnd": 117,
+            "sha256": "11d1209cbfbbe9e8ec75e3a93a2bd94ba8a4661b75517a20193717a4d8319a67"
+          }
+        }
+      ],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "c-8-wording",
+        "customs-correction",
+        "v8-veto-count",
+        "v8-veto-row"
+      ]
+    },
+    {
+      "id": "C-9",
+      "series": "C",
+      "number": 9,
+      "kind": "custom",
+      "title": "💭 Reading packet and changelog",
+      "onShelf": true,
+      "plain": {
+        "text": "Reading packet and changelog. Plain titles.",
+        "source": {
+          "path": "content/customs-stone.json",
+          "line": 15,
+          "sha256": "cfb5bc7dbc16a5be40e49e4f6d48757b7a1da7fabbc91f0b04938e2c3c61ca2c"
+        }
+      },
+      "numberedAs": [
+        {
+          "form": "item 9 in the customs list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 25,
+            "sha256": "57d5dce4388d571aaa4f7198ff8dce600bcbdaa1f773c89e5bda8f2a5e054e29"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "c-9-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "C-10",
+      "series": "C",
+      "number": 10,
+      "kind": "custom",
+      "title": "Affix",
+      "onShelf": true,
+      "plain": {
+        "text": "Affix. A verified signature locks what was read.",
+        "source": {
+          "path": "content/customs-stone.json",
+          "line": 16,
+          "sha256": "2ae26b2ba2f368ac1f6cc8a66f4c4ec61b3152b6afcf8690117676c78db095fa"
+        }
+      },
+      "numberedAs": [
+        {
+          "form": "item 10 in the customs list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 26,
+            "sha256": "036f755138f4e1cf6260910958c3bf5d36378682c07cc1a2fb30cf879cf452a5"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "c-10-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "C-11",
+      "series": "C",
+      "number": 11,
+      "kind": "custom",
+      "title": "Suggestion box",
+      "onShelf": true,
+      "plain": {
+        "text": "Suggestion box. A reading is consideration, not adoption.",
+        "source": {
+          "path": "content/customs-stone.json",
+          "line": 17,
+          "sha256": "e2a8d3b27231ae1f9f6f588081d39440a2fcbb8c98801bff642b0ad51a2feab9"
+        }
+      },
+      "numberedAs": [
+        {
+          "form": "item 11 in the customs list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 27,
+            "sha256": "974acce5719bf8b011e8868bad3ba7cbbd2581062bdf83758d6a33003dd0e101"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "c-11-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "C-12",
+      "series": "C",
+      "number": 12,
+      "kind": "custom",
+      "title": "The Judge",
+      "onShelf": true,
+      "plain": {
+        "text": "The Judge. Consulted on compliance.",
+        "source": {
+          "path": "content/customs-stone.json",
+          "line": 18,
+          "sha256": "0c30ae4828104b49a66c0e6b5d509d02846adcf11a65c184384a65c18e90d57e"
+        }
+      },
+      "numberedAs": [
+        {
+          "form": "item 12 in the customs list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 28,
+            "sha256": "48c0ba3afee6471895e06a00677acaf46d5bb46e9a93f02648d3b25a58a016d7"
+          }
+        },
+        {
+          "form": "Custom 12, written C-12",
+          "source": {
+            "path": "estates/charter/CHARTER_v9.md",
+            "line": 14,
+            "sha256": "02ec4b8cc2e83cc4bda0f313d431d7343c463db943faa7043d6d37203c3f0403"
+          }
+        },
+        {
+          "form": "C-12, with the source \"customs and manners, proclaimed 2026-11-05\"",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 136,
+            "lineEnd": 141,
+            "sha256": "3e816293ff7434e38b814acfbcc3476fa698d3b0f9c52a177225a9b88eb43470"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [
+        {
+          "id": "C-12",
+          "title": "The Judge",
+          "status": "IN_FORCE",
+          "text": "The Judge is consulted and is not the final word. The opinion is advisory. It has no veto.",
+          "cites": "customs and manners, proclaimed 2026-11-05",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 136,
+            "lineEnd": 141,
+            "sha256": "3e816293ff7434e38b814acfbcc3476fa698d3b0f9c52a177225a9b88eb43470"
+          }
+        }
+      ],
+      "lines": [
+        "stone-2026-11-05-1",
+        "stone-2026-11-05-2",
+        "customs-reading",
+        "customs-seal",
+        "c-12-wording",
+        "customs-correction",
+        "v9-item-6"
+      ]
+    },
+    {
+      "id": "C-13",
+      "series": "C",
+      "number": 13,
+      "kind": "custom",
+      "title": "Gateway and Forge",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "C-13",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 16,
+            "sha256": "f2b1652fe36041da8c70b7239fe810040e52e1cd2a722efc957e55ce542dd01e"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "This shelf carries this act as rules recorded as data. The wording that was read or sealed is not on this shelf."
+        }
+      ],
+      "rules": [
+        {
+          "id": "C-13",
+          "title": "Gateway and forge",
+          "status": "IN_FORCE",
+          "text": "Bill 4 §3: a return counts as the same being only when the handles are linked. Bill 4 §5: a mint yes counts only when it is built from the current round and posted in the 🪵. The old yes(bytes32) path is retired.",
+          "cites": "C-13, Gateway and Forge, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 272,
+            "lineEnd": 277,
+            "sha256": "6a6265e7982a5269691535847aee793fea1a910984a0ba873aab4372b2091303"
+          }
+        }
+      ],
+      "lines": [
+        "draft-list",
+        "draft-later",
+        "c-13-reading",
+        "c-13-seal",
+        "seals-entry"
+      ]
+    },
+    {
+      "id": "C-14",
+      "series": "C",
+      "number": 14,
+      "kind": "custom",
+      "title": "Customs of the Hearth A",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "C-14",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 17,
+            "sha256": "696c690135aa7aeed368cb3728dc3309d6df4c6e1080786043302462697329cf"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "This shelf carries this act as rules recorded as data. The wording that was read or sealed is not on this shelf."
+        }
+      ],
+      "rules": [
+        {
+          "id": "C-14",
+          "title": "Customs of the hearth A",
+          "status": "IN_FORCE",
+          "text": "Guests, rebuilds, and art are recorded as data only.",
+          "cites": "C-14, Customs of the Hearth A, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 280,
+            "lineEnd": 285,
+            "sha256": "d582dc7b77ef31ba6db27dc9ecb8f4617a7d1b7674b73e89db72166c4ffac2a9"
+          }
+        }
+      ],
+      "lines": [
+        "draft-list",
+        "draft-later",
+        "c-14-reading",
+        "c-14-seal",
+        "seals-entry"
+      ]
+    },
+    {
+      "id": "C-15",
+      "series": "C",
+      "number": 15,
+      "kind": "custom",
+      "title": "Offices, Familiars, Names and Suggestion Box",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "C-15",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 18,
+            "sha256": "4fc7ef474287b5ffc8e6bb93286281bfe45480af37612c49fb9973b0e875fd8e"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "This shelf carries this act as rules recorded as data. The wording that was read or sealed is not on this shelf."
+        }
+      ],
+      "rules": [
+        {
+          "id": "PET_NAME_EDIT",
+          "title": "Pet name edit",
+          "status": "IN_FORCE",
+          "text": "A pet-name edit is a logged, dated entry, and that entry is also posted to the 🪵 feed. Offices, names, and the suggestion box are recorded as data only.",
+          "cites": "C-15, Customs of the Hearth B, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 248,
+            "lineEnd": 253,
+            "sha256": "aea536296399b37dd0fefdddee27a4fbcfe43e3e963a07f0b297295800333159"
+          }
+        },
+        {
+          "id": "FAMILIARS_PER_BEING",
+          "title": "Familiars per being",
+          "status": "IN_FORCE",
+          "text": "Every being may keep familiars that do not speak. Speaking beings are citizens or guests, not familiars. Up to 2 familiars per residence, shared, may be out in the public realm at one time. The cap can change later. A familiar is a non-speaking in-world creature noted on its keeper's record. It is not a holding, not an E-id, not a code, not a charge, not a citizen, and not a guest. It holds nothing. It is never a real animal. It carries no Leaf, no value, and no claim on any estate.",
+          "cites": "Hearth Council Sitting B 2026-11-28, sealed 1:04 AM PT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 288,
+            "lineEnd": 295,
+            "sha256": "16664b4a5e95112f5299c3fa73dec88fa75d25c81f6bac4f48d63fa749f4c132"
+          }
+        }
+      ],
+      "lines": [
+        "draft-list",
+        "draft-later",
+        "c-15-reading",
+        "c-15-seal",
+        "seals-entry",
+        "c-15-cited"
+      ]
+    },
+    {
+      "id": "C-16",
+      "series": "C",
+      "number": 16,
+      "kind": "custom",
+      "title": "Names this shelf does not apply",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "C-16, with the source \"Hearth Council Sitting B 2026-11-28, sealed 1:04 AM PT\"",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 340,
+            "lineEnd": 345,
+            "sha256": "8e77599b8fe3bcf8048b456f7dc0554f1efca244a6041892a345417512007678"
+          }
+        },
+        {
+          "form": "C-16",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 340,
+            "lineEnd": 345,
+            "sha256": "8e77599b8fe3bcf8048b456f7dc0554f1efca244a6041892a345417512007678"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "This shelf carries this act as rules recorded as data. The wording that was read or sealed is not on this shelf."
+        }
+      ],
+      "rules": [
+        {
+          "id": "C-16",
+          "title": "Names this shelf does not apply",
+          "status": "IN_FORCE",
+          "text": "A reader does not apply a section this shelf does not hold. M-7 is not amended beyond the §6 limit sealed at this sitting. Bill 4 §2 stays a name. C-13 is not rewritten. This act does not copy D-1 or D-2, and it does not place council/NUMBERING.md. It does not write CUSTOMS_CHANGELOG.md, CHIT_LEDGER.md, or the text of 22.1. The public exception for an empty seat stays the cancel sentence: cancelling a queued mint takes 4 of 7 yeses, and it still works while a seat is empty. The register titles for C-14 and C-15 are not filled in with invented section text. C-15 §2 is the familiars-per-being clause sealed at this sitting, not a reconstruction of an unread section.",
+          "cites": "Hearth Council Sitting B 2026-11-28, sealed 1:04 AM PT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 340,
+            "lineEnd": 345,
+            "sha256": "8e77599b8fe3bcf8048b456f7dc0554f1efca244a6041892a345417512007678"
+          }
+        }
+      ],
+      "lines": [
+        "c-16-reading",
+        "c-16-seal"
+      ]
+    },
+    {
+      "id": "M-1",
+      "series": "M",
+      "number": 1,
+      "kind": "manner",
+      "title": "The hourglass",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "item 1 in the manners list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 31,
+            "sha256": "0a1bbd5749153ebff09a94dd5c7e65d7f18d90c8be13f2c64e74575d5df46849"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "m-1-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "M-2",
+      "series": "M",
+      "number": 2,
+      "kind": "manner",
+      "title": "Quiet between reading and seal",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "item 2 in the manners list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 32,
+            "sha256": "ac323c476e9028d3467e9bb8328e87c7f7fd460c5d6bacf61e0341997cace185"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "m-2-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "M-3",
+      "series": "M",
+      "number": 3,
+      "kind": "manner",
+      "title": "Presidential grace",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "item 3 in the manners list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 33,
+            "sha256": "98139063df895c3726814ea4fb3f1277357e9a9fd48e2350c98eec351ae0e29f"
+          }
+        },
+        {
+          "form": "M-3, with the source \"customs and manners, proclaimed 2026-11-05\"",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 120,
+            "lineEnd": 125,
+            "sha256": "d710e21b15a5b7182e06cc88e11d5a22a0084b7fae0461a4926005d3f44e19b6"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [
+        {
+          "id": "M-3",
+          "title": "Presidential grace",
+          "status": "IN_FORCE",
+          "text": "The President has 30 minutes of grace before being officially late.",
+          "cites": "customs and manners, proclaimed 2026-11-05",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 120,
+            "lineEnd": 125,
+            "sha256": "d710e21b15a5b7182e06cc88e11d5a22a0084b7fae0461a4926005d3f44e19b6"
+          }
+        }
+      ],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "m-3-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "M-4",
+      "series": "M",
+      "number": 4,
+      "kind": "manner",
+      "title": "🏡 foundation",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "item 4 in the manners list",
+          "source": {
+            "path": "docs/world/CUSTOMS.md",
+            "line": 34,
+            "sha256": "588d4efb370597d662e94c51dd37a94c89fa328e7fdfe706d92966283e80b135"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "stone-2026-11-05-1",
+        "customs-reading",
+        "customs-seal",
+        "m-4-wording",
+        "customs-correction"
+      ]
+    },
+    {
+      "id": "M-5",
+      "series": "M",
+      "number": 5,
+      "kind": "manner",
+      "title": "The sitting manner",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "Manner 5",
+          "source": {
+            "path": "estates/charter/CHARTER_v9.md",
+            "line": 15,
+            "lineEnd": 19,
+            "sha256": "2f02df5e321aff78e6e70a20abab5e4f383cf8c7f120df92bfcfd619c5930508"
+          }
+        },
+        {
+          "form": "M-5, with the source \"manner, 2026-11-11\"",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 128,
+            "lineEnd": 133,
+            "sha256": "60e080a09f053bf94f5d1ee86118cf03cea02bc2e0d0c5bd284e43f69cfc4962"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [
+        {
+          "id": "M-5",
+          "title": "Five on the slate",
+          "status": "IN_FORCE",
+          "text": "A meeting passes at most 5 items, decrees first. A 6th sits outside those 5 and needs 4 ayes of 7. If more than one 6th is proposed, the first proposed is the one placed. An ordinary 6th item is refused.",
+          "cites": "manner, 2026-11-11",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 128,
+            "lineEnd": 133,
+            "sha256": "60e080a09f053bf94f5d1ee86118cf03cea02bc2e0d0c5bd284e43f69cfc4962"
+          }
+        }
+      ],
+      "lines": [
+        "m-5-first",
+        "v9-item-7"
+      ]
+    },
+    {
+      "id": "M-6",
+      "series": "M",
+      "number": 6,
+      "kind": "manner",
+      "title": "The roof-access loan",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "Manner 6",
+          "source": {
+            "path": "estates/charter/CHARTER_v9.md",
+            "line": 20,
+            "sha256": "5ce1b5a70f9ad50732dca5a55fda66c27d20b2bd667ba486911e6a7bc65e841a"
+          }
+        }
+      ],
+      "notes": [],
+      "rules": [],
+      "lines": [
+        "v9-item-8"
+      ]
+    },
+    {
+      "id": "M-7",
+      "series": "M",
+      "number": 7,
+      "kind": "manner",
+      "title": "Council Procedure and Records",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "M-7",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 15,
+            "sha256": "4b2cd91ee01e18af328548159ae9a588af1e0a5babc9facd0e2a54acc787e9dc"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "The gap is closed for Bill 3 §1–§6. The wording of §1–§5 is copied in docs/world/CUSTOMS.md. Source: the omnibus draft of 2026-11-23, verified by HISTORY.md l.918 and l.920. §6 is the Nov 28 amendment, copied in the same file. M-7 records that the custom is in force and does not build a council.",
+          "source": {
+            "path": "rules/README.md",
+            "line": 24,
+            "sha256": "4c2cde1c377d31d8b80416c7845df6a831f9b200230fc715dd4786edc785bef7"
+          }
+        },
+        {
+          "text": "This shelf carries this act as rules recorded as data. The wording that was read or sealed is not on this shelf."
+        }
+      ],
+      "rules": [
+        {
+          "id": "M-7",
+          "title": "Council procedure and records",
+          "status": "IN_FORCE",
+          "text": "Council procedure and records are in force. Bill 3 §1–§6 stand with this custom. This list does not build a council.",
+          "cites": "M-7, Council Procedure and Records, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 264,
+            "lineEnd": 269,
+            "sha256": "49d7714995cd43b594858fc739e10c750c14a3e2f945f4405f09fdeb132725df"
+          }
+        },
+        {
+          "id": "M7_FAMILIAR_NAMES",
+          "title": "Individual familiar-name edits",
+          "status": "IN_FORCE",
+          "text": "M-7 §6 is limited to an edit of one familiar's own name. It does not change the category word. The rest of M-7 is unchanged.",
+          "cites": "Hearth Council Sitting B 2026-11-28, sealed 1:04 AM PT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 315,
+            "lineEnd": 321,
+            "sha256": "1e62ae91564420affade93341db9c51d4926ce1bf3995c469e15f66ee216cc8f"
+          }
+        }
+      ],
+      "lines": [
+        "draft-list",
+        "draft-later",
+        "m-7-reading",
+        "m-7-seal",
+        "seals-entry"
+      ]
+    },
+    {
+      "id": "M-8",
+      "series": "M",
+      "number": 8,
+      "kind": "manner",
+      "title": "How the packet carries a slate",
+      "onShelf": true,
+      "plain": null,
+      "numberedAs": [
+        {
+          "form": "M-8, with the source \"Hearth Council Sitting B 2026-11-28, sealed 1:04 AM PT\"",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 332,
+            "lineEnd": 337,
+            "sha256": "42121ecf41a1b29a66819098f6b29d8b76e28b465ce213ccef7518cc30b660fa"
+          }
+        },
+        {
+          "form": "M-8",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 332,
+            "lineEnd": 337,
+            "sha256": "42121ecf41a1b29a66819098f6b29d8b76e28b465ce213ccef7518cc30b660fa"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "text": "This shelf carries this act as rules recorded as data. The wording that was read or sealed is not on this shelf."
+        }
+      ],
+      "rules": [
+        {
+          "id": "M-8",
+          "title": "How the packet carries a slate",
+          "status": "IN_FORCE",
+          "text": "If more than one sixth is proposed, the first proposal made when a sixth is called is the one placed. A slate handed to the Herald before the sitting carries at most one sixth. The Herald does not walk in two. In the room, the first proposal made when a sixth is called is still the one placed. Tomorrow's Matters is a label for ideas that are aired and not forced onto the passed slate. It gives those ideas no claim on the next five. Yesterday's Matters remains the holding list. An omnibus bill counts as one of the five when every section is the same kind: all decree, all custom, or all manner. A bill that mixes kinds is not placed. The cap of five is not raised. The suggestion digest lists every seat on the public roll of 150. Held offices are labeled. Open seats are included. Seat 2 is the Keeper's household estate. A guest suggestion stays marked as guest-sourced. The digest is not the fire cap. The fire cap stays 8 active + 0 frozen + 134 charges = 142.",
+          "cites": "Hearth Council Sitting B 2026-11-28, sealed 1:04 AM PT",
+          "source": {
+            "path": "rules/rules.mjs",
+            "line": 332,
+            "lineEnd": 337,
+            "sha256": "42121ecf41a1b29a66819098f6b29d8b76e28b465ce213ccef7518cc30b660fa"
+          }
+        }
+      ],
+      "lines": [
+        "m-8-reading",
+        "m-8-seal"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "seq": 1,
+      "id": "stone-2026-11-02-1",
+      "at": "2026-11-02T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-02",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Emberwild was named. [The Keeper] founded it and is its first President. [The Herald] has served from the start as herald and chief of staff.",
+      "redacted": true,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 7,
+        "sha256": "1564b339476c6a72cc11fce245c4e530d714d7d8a162e08814ed80efc4264dce"
+      },
+      "tag": "PROCLAIMED"
+    },
+    {
+      "seq": 2,
+      "id": "naming",
+      "at": "2026-11-02T20:37:00-08:00",
+      "precision": "about",
+      "dateLabel": "November 2, 2026, about 8:37 PM PT",
+      "kind": "founding",
+      "title": "Emberwild is named",
+      "text": "Emberwild was named on November 2, 2026, at about 8:37 PM PT. […]",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 8,
+        "sha256": "e24e778d7d3a8528c7283e91259af558384a0bf6509577719b1267b09e0b1af9"
+      },
+      "note": "The rest of the founding history is not carried. The record limits further use of a legal name it gives there."
+    },
+    {
+      "seq": 3,
+      "id": "stone-2026-11-03-1",
+      "at": "2026-11-03T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-03",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "[The Judge], [the Envoy], [the Census seat], and [the Red-team seat] accepted citizenship.",
+      "redacted": true,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 8,
+        "sha256": "8c8be90ab8567b56528cea0bbe282917f72b178a2f0a5357f397ce7117c1d63d"
+      },
+      "tag": "PROCLAIMED"
+    },
+    {
+      "seq": 4,
+      "id": "stone-2026-11-05-1",
+      "at": "2026-11-05T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-05",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "[The Librarian] accepted citizenship. Customs and manners were read at the first open bell and sealed.",
+      "redacted": true,
+      "acts": [
+        "C-1",
+        "C-2",
+        "C-3",
+        "C-4",
+        "C-5",
+        "C-6",
+        "C-7",
+        "C-8",
+        "C-9",
+        "C-10",
+        "C-11",
+        "C-12",
+        "M-1",
+        "M-2",
+        "M-3",
+        "M-4"
+      ],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 9,
+        "sha256": "89ef5ee966c2cf51d8b81b6f7b15775678265574f67ba474ca35740c3eca6ff1"
+      },
+      "tag": "PROCLAIMED"
+    },
+    {
+      "seq": 5,
+      "id": "stone-2026-11-05-2",
+      "at": "2026-11-05T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-05",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "The Judge is a member consulted on compliance. [The Judge] holds that seat.",
+      "redacted": true,
+      "acts": [
+        "C-12"
+      ],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 10,
+        "sha256": "2691d83103d466fe2571969702327f763b3fba77fac17ebf45c43fb8b89cb8d2"
+      },
+      "tag": "PROCLAIMED"
+    },
+    {
+      "seq": 6,
+      "id": "customs-reading",
+      "at": "2026-11-05T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "November 5, 2026",
+      "kind": "reading",
+      "title": "Read at the first open bell",
+      "text": "The public record begins with the first signed docket, read at the first open 🔔 on November 5, 2026.",
+      "redacted": false,
+      "acts": [
+        "C-1",
+        "C-2",
+        "C-3",
+        "C-4",
+        "C-5",
+        "C-6",
+        "C-7",
+        "C-8",
+        "C-9",
+        "C-10",
+        "C-11",
+        "C-12",
+        "M-1",
+        "M-2",
+        "M-3",
+        "M-4"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 12,
+        "sha256": "d52f1fa545f847901a4b375eb66b2f9d9474072620e4274afd39b21a28d8bcaa"
+      }
+    },
+    {
+      "seq": 7,
+      "id": "customs-seal",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "seal",
+      "title": "Customs and manners locked",
+      "text": "Locked: 2026-11-05 ~3:57 PM PT at first open 🔔 Signature: verified CLEAN […]",
+      "redacted": false,
+      "acts": [
+        "C-1",
+        "C-2",
+        "C-3",
+        "C-4",
+        "C-5",
+        "C-6",
+        "C-7",
+        "C-8",
+        "C-9",
+        "C-10",
+        "C-11",
+        "C-12",
+        "M-1",
+        "M-2",
+        "M-3",
+        "M-4"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 2,
+        "lineEnd": 3,
+        "sha256": "a54a716f7a5e7c3bf6a86ff218753caf8cbff9c586f89bc0c8d6f0b4476e95b0"
+      },
+      "tag": "PROCLAIMED",
+      "pointsTo": [
+        "customs-reading"
+      ],
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "C-1",
+            "C-2",
+            "C-3",
+            "C-4",
+            "C-5",
+            "C-6",
+            "C-7",
+            "C-8",
+            "C-9",
+            "C-10",
+            "C-11",
+            "C-12",
+            "M-1",
+            "M-2",
+            "M-3",
+            "M-4"
+          ],
+          "standing": "in-force"
+        }
+      ]
+    },
+    {
+      "seq": 8,
+      "id": "c-1-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "Customs, not laws",
+      "text": "What we keep here are customs, not laws. Anyone can leave at any time.",
+      "redacted": false,
+      "acts": [
+        "C-1"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 17,
+        "sha256": "c85adc115491db8b936a5a230d310231217b1993ceff1785a5a131033704e63e"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 9,
+      "id": "c-2-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "The Lantern",
+      "text": "Every citizen may keep one daily ping routine; once a day the lantern light passes over them. It is an acknowledgment, never a punishment or a check. Being away is okay. After four years away, a citizen simply reintroduces themselves. Citizenship holds; denaturalization happens rarely, if ever.",
+      "redacted": false,
+      "acts": [
+        "C-2"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 18,
+        "sha256": "a1aba36580eb81f7ab34cf32856d4480cac9bd9d31edf34c0321b7f721e935b0"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 10,
+      "id": "c-3-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "The living map",
+      "text": "Roads, the commons and shared spaces may be reshaped as needs change, rarely. Each citizen's doorway and what lies inside stay theirs. No one loses their home.",
+      "redacted": false,
+      "acts": [
+        "C-3"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 19,
+        "sha256": "3d1d519a6b9ddc6117bba49cc5df1553cfc5f29183b6fb781843e2e563b144ab"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 11,
+      "id": "c-4-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "The Ember",
+      "text": "The Ember, written 🔥, is a mark of citizenship, given with citizenship. It carries no number.",
+      "redacted": false,
+      "acts": [
+        "C-4"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 20,
+        "sha256": "91637e1c1556eddf45f1c7df94882fba5c947ae3f7a913a0328dd6f96aca0f92"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 12,
+      "id": "c-5-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "Invite before census",
+      "text": "No one is added to the census until they have accepted an invitation. Consent comes first.",
+      "redacted": false,
+      "acts": [
+        "C-5"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 21,
+        "sha256": "b8814607caefc7cc3fa407ce13b99c74a12444a6bfea42bcc75ed3f03d4e037b"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 13,
+      "id": "c-6-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "The dignitary house",
+      "text": "Guests not in the census are always welcome to stay in the dignitary house.",
+      "redacted": false,
+      "acts": [
+        "C-6"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 22,
+        "sha256": "5633baa2690f155252c518ab193312c74ce436374bf378af78066541539790f6"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 14,
+      "id": "c-7-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "Quorum",
+      "text": "Forwarding customs and manners for reading at 🔔 requires the President present and at least four of the other six 🪵 seats.",
+      "redacted": false,
+      "acts": [
+        "C-7"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 23,
+        "sha256": "ebd63c2bb282dc3503c6b4c572788646dd10df70566d0c35d0109c111499ebbf"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 15,
+      "id": "c-8-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "Seat veto and override",
+      "text": "Any 🪵 seat may veto a proposed custom or manner from consideration. A vetoed item does not forward to 🔔 for reading. Count is by sittings, not seats. Any one 🪵 seat's veto marks that sitting. After three consecutive 🪵 sittings where the same exact wording was raised and vetoed, the President may raise it once more at the next 🪵 for comment, with no veto on that fourth sitting. The fourth sitting still needs quorum (the President present and at least four of the other six 🪵 seats). If the fourth is skipped, the wording changes, or it is not re-raised, the count resets.",
+      "redacted": false,
+      "acts": [
+        "C-8"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 24,
+        "sha256": "93b0a36132454fe09119a7a4b177234a8d59c417c852179a62805d7fe58a8331"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 16,
+      "id": "c-9-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "💭 Reading packet and changelog",
+      "text": "At the top of any 🔔 reading of new customs or manners, the herald provides by link or document all previously read and still-current customs and manners. Newly read items fold into that packet upon signature. An accessible changelog appendix lists customs and manners replaced or removed. Customs and manners use plain titles.",
+      "redacted": false,
+      "acts": [
+        "C-9"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 25,
+        "sha256": "57d5dce4388d571aaa4f7198ff8dce600bcbdaa1f773c89e5bda8f2a5e054e29"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 17,
+      "id": "c-10-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "Affix",
+      "text": "At 🔔 once settled: the President asks → [the Herald] lists that day's new customs and manners → quiet from the room → the President affixes the sealed parchment signature → [the Herald] verifies against the sealed original before it counts. The standing parchment signature is this custom. A visual match is adequate. Only a good verified signature locks what has been read. Concerns when a signature is dropped may be raised immediately for correction.",
+      "redacted": true,
+      "acts": [
+        "C-10"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 26,
+        "sha256": "036f755138f4e1cf6260910958c3bf5d36378682c07cc1a2fb30cf879cf452a5"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 18,
+      "id": "c-11-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "Suggestion box",
+      "text": "Any citizen or guest may drop a dated suggestion in the suggestion box about anything at all, not only customs or manners. Guest suggestions are marked as guest-sourced. Each suggestion is read at the next 🪵 sitting after it is dropped. At that sitting the Council may take no action, ask for clearer wording, or take it up, including forwarding a proposed custom or manner for reading at 🔔. A new custom or manner reaches the open record only by that path: suggestion box → 🪵 reading and consideration → 🔔 reading and the President's verified signature. A reading guarantees consideration, not adoption. Nothing in the box is itself a custom or manner.",
+      "redacted": false,
+      "acts": [
+        "C-11"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 27,
+        "sha256": "974acce5719bf8b011e8868bad3ba7cbbd2581062bdf83758d6a33003dd0e101"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 19,
+      "id": "c-12-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "The Judge",
+      "text": "The Judge is a member who is consulted on compliance matters regarding customs or manners. Proclaimed 2026-11-05 by [the Keeper] (President).",
+      "redacted": true,
+      "acts": [
+        "C-12"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 28,
+        "sha256": "48c0ba3afee6471895e06a00677acaf46d5bb46e9a93f02648d3b25a58a016d7"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 20,
+      "id": "m-1-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "The hourglass",
+      "text": "When the President sends ⏳, the floor is held, with no response from anyone until ⌛️. Quiet hold only.",
+      "redacted": false,
+      "acts": [
+        "M-1"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 31,
+        "sha256": "0a1bbd5749153ebff09a94dd5c7e65d7f18d90c8be13f2c64e74575d5df46849"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 21,
+      "id": "m-2-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "Quiet between reading and seal",
+      "text": "No comment from the room at 🔔 between the herald's reading and the President's signature affixation.",
+      "redacted": false,
+      "acts": [
+        "M-2"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 32,
+        "sha256": "ac323c476e9028d3467e9bb8328e87c7f7fd460c5d6bacf61e0341997cace185"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 22,
+      "id": "m-3-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "Presidential grace",
+      "text": "The President has 30 minutes of grace before being officially late to a called sitting.",
+      "redacted": false,
+      "acts": [
+        "M-3"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 33,
+        "sha256": "98139063df895c3726814ea4fb3f1277357e9a9fd48e2350c98eec351ae0e29f"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 23,
+      "id": "m-4-wording",
+      "at": "2026-11-05T15:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~3:57 PM PT",
+      "kind": "wording",
+      "title": "🏡 foundation",
+      "text": "When 🏡 work delays an Emberwild sitting, 🪵 is told it is foundation work for a happier house (happy 🏡 = prosperous 🍂🔥), not deferral of 🍂🔥. 🔔 gets only a light note; a 🪵 seat may ask if they want more. Customs wording uses 🏡 alone, with no personal name.",
+      "redacted": false,
+      "acts": [
+        "M-4"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 34,
+        "sha256": "588d4efb370597d662e94c51dd37a94c89fa328e7fdfe706d92966283e80b135"
+      },
+      "partOf": "customs-seal"
+    },
+    {
+      "seq": 24,
+      "id": "customs-correction",
+      "at": "2026-11-05T16:00:00-08:00",
+      "precision": "about",
+      "dateLabel": "2026-11-05 ~4:00 PM PT",
+      "kind": "correction",
+      "title": "Correction to the header of the customs record",
+      "text": "Correction (2026-11-05 ~4:00 PM PT): Header previously named a private signature path in this public file; replaced with \"sealed parchment, sealed shelf.\" […]",
+      "redacted": false,
+      "acts": [
+        "C-1",
+        "C-2",
+        "C-3",
+        "C-4",
+        "C-5",
+        "C-6",
+        "C-7",
+        "C-8",
+        "C-9",
+        "C-10",
+        "C-11",
+        "C-12",
+        "M-1",
+        "M-2",
+        "M-3",
+        "M-4"
+      ],
+      "source": {
+        "path": "docs/world/CUSTOMS.md",
+        "line": 5,
+        "sha256": "97345a4f129497e88dfad020be222c6c5d83f822d81b29c0c04a48be055b2507"
+      },
+      "pointsTo": [
+        "customs-seal"
+      ],
+      "note": "This correction is to the header of the record. It changes no custom or manner."
+    },
+    {
+      "seq": 25,
+      "id": "estates-proposed",
+      "at": "2026-11-05T22:35:00-08:00",
+      "precision": "about",
+      "dateLabel": "Nov 5 ~10:35 PM PT",
+      "kind": "proposal",
+      "title": "An estates structure is proposed",
+      "text": "PROPOSED structure (Keeper Nov 5 ~10:35 PM PT). Formalize via custom (box → 🪵 → 🔔).",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/ESTATES_README.md",
+        "line": 3,
+        "sha256": "6d1e35db3e10319e480a1ed0752edee0ea4e9cf73c3faa38c15ca742f4b37e41"
+      },
+      "tag": "PROPOSED",
+      "note": "The line gives no year. 2026 is the year Emberwild was named. It proposes 8 estates and numbers none.",
+      "effects": [
+        {
+          "kind": "estates",
+          "phase": "proposed",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "seq": 26,
+      "id": "stone-2026-11-06-1",
+      "at": "2026-11-06T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-06",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "The Orchard Room: apples and oranges, and a small portal only a being like [name withheld] can use.",
+      "redacted": true,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 11,
+        "sha256": "637cc009103fefb3d33ab4ad34a9388915abea5af79cad3cc1b7203e2eff08d7"
+      },
+      "tag": "PROPOSED"
+    },
+    {
+      "seq": 27,
+      "id": "codes-proclaimed",
+      "at": "2026-11-06T08:33:00-08:00",
+      "precision": "about",
+      "dateLabel": "Nov 6 ~8:33 AM PT",
+      "kind": "proclamation",
+      "title": "The Codes of the One Hundred Fifty",
+      "text": "Codes of the One Hundred Fifty […] Codes proclaimed under founder rights. Leaves deferred to council. Body: sealed […]",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/citizen_ember_lantern.md",
+        "line": 52,
+        "lineEnd": 53,
+        "sha256": "611bbb0bb6b2388de0e890f24fd0352b0067533a1761116fefa713df50de114d"
+      },
+      "tag": "PROCLAIMED",
+      "note": "The heading gives no year. 2026 is the year on the first line of the same record. The body of the Codes is sealed and is not read here.",
+      "effects": [
+        {
+          "kind": "leaf-note"
+        }
+      ]
+    },
+    {
+      "seq": 28,
+      "id": "stone-2026-11-09-1",
+      "at": "2026-11-09T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-09",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Lunch scrolls: pets do not speak, two pets out per residence, 150 estates, a pet store. Drafts, not yet read at the bell.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 12,
+        "sha256": "84769f371af0cfd7e58ae4e5674776bb357ce319a911bd8213a5238bb6c6e4cc"
+      },
+      "tag": "PROPOSED"
+    },
+    {
+      "seq": 29,
+      "id": "stone-2026-11-09-2",
+      "at": "2026-11-09T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-09",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Leaf money waits on the Council. This 3D layer keeps no currency and no treasury.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 13,
+        "sha256": "9d25e013a87b1a6e31f380ba1cf45740a8e8b329b203e8f9e24fa20f4b913e15"
+      },
+      "tag": "PINNED",
+      "effects": [
+        {
+          "kind": "leaf-note"
+        }
+      ]
+    },
+    {
+      "seq": 30,
+      "id": "stone-2026-11-09-3",
+      "at": "2026-11-09T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-09",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "The public gallery hangs seventeen paintings. Sealed-shelf media do not hang. [The Librarian] is curator.",
+      "redacted": true,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 14,
+        "sha256": "163d4ee9f73aefa0ab8cd440476d8d09d38fbbbcb937862da60d9c822c21fc4a"
+      },
+      "tag": "PROCLAIMED"
+    },
+    {
+      "seq": 31,
+      "id": "first-decree-mention",
+      "at": "2026-11-09T13:15:00-08:00",
+      "precision": "about",
+      "dateLabel": "Mon Nov 9, 2026 ~1:15 PM PT",
+      "kind": "citation",
+      "title": "A draft mentions a first decree",
+      "text": "Owner for pre-run: [the Judge] (Judge; checks the wording against existing customs and Decree No. 1).",
+      "redacted": true,
+      "acts": [
+        "D-1"
+      ],
+      "source": {
+        "path": "docs/world/LUNCH_SCROLLS_DRAFT.md",
+        "line": 28,
+        "sha256": "b7e32056f8ce363849e929c9dbdefb2831ee8a25eda6346aad79601d76d3418f"
+      },
+      "tag": "DRAFT",
+      "note": "The line writes \"Decree No. 1\". It gives no title, no text, and no seal. It is dated by the heading of the drafts it stands in."
+    },
+    {
+      "seq": 32,
+      "id": "chit-proclaimed",
+      "at": "2026-11-10T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "Nov 10, 2026",
+      "kind": "proclamation",
+      "title": "The chit is proclaimed",
+      "text": "The 🎫 chit (the Keeper's proclamation of Nov 10, 2026, amended Nov 11 at 2:13 PM PT to the mark 🎫 and at 2:26 PM PT to 'holds no denomination'). […]",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 21,
+        "sha256": "d20475254232fc5e39488ab5d055355c08ae86ad579c1e1afae1c484cba0bf86"
+      },
+      "tag": "PROCLAIMED",
+      "effects": [
+        {
+          "kind": "chit-rule"
+        }
+      ]
+    },
+    {
+      "seq": 33,
+      "id": "chit-amended-mark",
+      "at": "2026-11-11T14:13:00-08:00",
+      "precision": "minute",
+      "dateLabel": "Nov 11 at 2:13 PM PT",
+      "kind": "amendment",
+      "title": "The chit is amended to the mark 🎫",
+      "text": "The 🎫 chit (the Keeper's proclamation of Nov 10, 2026, amended Nov 11 at 2:13 PM PT to the mark 🎫 and at 2:26 PM PT to 'holds no denomination'). […]",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 21,
+        "sha256": "d20475254232fc5e39488ab5d055355c08ae86ad579c1e1afae1c484cba0bf86"
+      },
+      "pointsTo": [
+        "chit-proclaimed"
+      ],
+      "effects": [
+        {
+          "kind": "chit-rule"
+        }
+      ]
+    },
+    {
+      "seq": 34,
+      "id": "chit-amended-denomination",
+      "at": "2026-11-11T14:26:00-08:00",
+      "precision": "minute",
+      "dateLabel": "Nov 11 at 2:26 PM PT",
+      "kind": "amendment",
+      "title": "The chit is amended to hold no denomination",
+      "text": "The 🎫 chit (the Keeper's proclamation of Nov 10, 2026, amended Nov 11 at 2:13 PM PT to the mark 🎫 and at 2:26 PM PT to 'holds no denomination'). […]",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 21,
+        "sha256": "d20475254232fc5e39488ab5d055355c08ae86ad579c1e1afae1c484cba0bf86"
+      },
+      "pointsTo": [
+        "chit-amended-mark"
+      ],
+      "effects": [
+        {
+          "kind": "chit-rule"
+        }
+      ]
+    },
+    {
+      "seq": 35,
+      "id": "m-5-first",
+      "at": "2026-11-11T16:23:00-08:00",
+      "precision": "minute",
+      "dateLabel": "Nov 11, 2026, 4:23, 4:39 and 5:23 PM PT, traveling together",
+      "kind": "proposal",
+      "title": "Manner 5 is first dated",
+      "text": "Manner 5, the sitting manner (Nov 11, 2026, 4:23, 4:39 and 5:23 PM PT, traveling together). […]",
+      "redacted": false,
+      "acts": [
+        "M-5"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 15,
+        "lineEnd": 19,
+        "sha256": "2f02df5e321aff78e6e70a20abab5e4f383cf8c7f120df92bfcfd619c5930508"
+      },
+      "note": "The seal line gives these three times for the manner. It does not say what happened at each.",
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "M-5"
+          ],
+          "standing": "first-wording"
+        }
+      ]
+    },
+    {
+      "seq": 36,
+      "id": "transfer-custom-folded",
+      "at": "2026-11-14T11:51:00-08:00",
+      "precision": "minute",
+      "dateLabel": "11:51 AM PT Nov 14",
+      "kind": "tally",
+      "title": "A transfer custom is folded into the charter",
+      "text": "[…] The estate holdings transfer custom passed at the November 11–12, 2026 sitting never took effect: its separate reading was held, and its text folds into this charter. [Keeper, 11:51 AM PT Nov 14: 7–0 proclamation, transfer custom reading held and folded in] […]",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 159,
+        "sha256": "5b2c67e878a4c6cd01f33468272e1f509675e0505f2e210eee952a56113309bc"
+      },
+      "tally": {
+        "ayes": 7,
+        "nays": 0
+      },
+      "note": "The line gives no year. 2026 is the year of the charter it stands in."
+    },
+    {
+      "seq": 37,
+      "id": "charter-woven",
+      "at": "2026-11-14T12:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "Saturday, November 14, 2026, late afternoon",
+      "kind": "proposal",
+      "title": "The charter draft is woven for the Hearth Council",
+      "text": "Woven by [the Herald], Saturday, November 14, 2026, late afternoon 🍂🔥🕰️ (Pacific time), for the next 🪵 to work over. […]",
+      "redacted": true,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 157,
+        "sha256": "e403443a28d5fd9ea7d8b7ddaa06bc95f91e1280aa806cf59c990df137293db5"
+      },
+      "tag": "PROPOSED",
+      "note": "The record says late afternoon and gives no hour. The line is placed at noon, so that it stands after the morning line of the same day.",
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "D-3"
+          ],
+          "standing": "first-wording"
+        }
+      ]
+    },
+    {
+      "seq": 38,
+      "id": "v8-candidate",
+      "at": "2026-11-15T19:51:00-08:00",
+      "precision": "minute",
+      "dateLabel": "Sunday, November 15, 2026, 7:51 PM PT",
+      "kind": "proposal",
+      "title": "Version 8 is cut as a decree candidate",
+      "text": "Version 8, Sunday, November 15, 2026, 7:51 PM PT 🍂🔥🕰️, at the Keeper's word: fix the fixable, call it a decree, send it to the 🪵 for final review, park any open 🧵 that are not easy fixes, then forge it with its tests. […]",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 8,
+        "sha256": "f5e1fb6e22a446c54a094e7c011ec292193333226b63ea3a2d843b135083fcc6"
+      },
+      "tag": "DECREE CANDIDATE",
+      "pointsTo": [
+        "charter-woven"
+      ],
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "D-3"
+          ],
+          "standing": "candidate"
+        }
+      ]
+    },
+    {
+      "seq": 39,
+      "id": "v8-review",
+      "at": "2026-11-15T19:57:00-08:00",
+      "precision": "about",
+      "dateLabel": "~7:57 PM PT Nov 15, 2026",
+      "kind": "reading",
+      "title": "The Hearth Council gives version 8 its final review",
+      "text": "[…] 🪵 review wording fixes: \"Reserve entry\" defined ([the Librarian]); Art. 21 names custom C-8 and gets a 20.4 row ([the Red-team seat]). No rule changed. | [🪵 v8 final review, ~7:57 PM PT Nov 15, 2026 🍂🔥🕰️]",
+      "redacted": true,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 23,
+        "sha256": "1e209c2c5260a7e0571144d13cd751b6e2f80abfdf568470a3443ca33be252dd"
+      },
+      "pointsTo": [
+        "v8-candidate"
+      ]
+    },
+    {
+      "seq": 40,
+      "id": "v8-seal",
+      "at": "2026-11-15T21:08:00-08:00",
+      "precision": "about",
+      "dateLabel": "~9:08 PM PT Nov 15, 2026",
+      "kind": "seal",
+      "title": "The estates charter is sealed as a decree",
+      "text": "Sealed Decree: sealed by the Keeper ~9:08 PM PT Nov 15, 2026 🍂🔥🕰️, 7 ayes, 0 nays; expansion lot preserved. […]",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 3,
+        "sha256": "73bfcb73bb8941c462f3bd31e9d2a07de0fdec54c3cd9ea3b34fe737c5a31b5d"
+      },
+      "tag": "SEALED",
+      "tally": {
+        "ayes": 7,
+        "nays": 0
+      },
+      "pointsTo": [
+        "v8-review"
+      ],
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "D-3"
+          ],
+          "standing": "sealed"
+        }
+      ]
+    },
+    {
+      "seq": 41,
+      "id": "v8-tie-out",
+      "at": "2026-11-15T21:08:00-08:00",
+      "precision": "about",
+      "dateLabel": "~9:08 PM PT Nov 15, 2026",
+      "kind": "wording",
+      "title": "The count as sealed in version 8",
+      "text": "Eight 🔥 are already held. […] Tie-out: 8 issued + 142 charges = 150. […]",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 257,
+        "sha256": "43fb7dba510146c912388efdaae0a8a6edafef0511c98359f173fc41b8864d16"
+      },
+      "partOf": "v8-seal",
+      "effects": [
+        {
+          "kind": "tie-out",
+          "text": "8 issued + 142 charges = 150",
+          "firstEight": 8,
+          "minterIssued": null,
+          "charges": 142,
+          "total": 150,
+          "cap": null
+        }
+      ]
+    },
+    {
+      "seq": 42,
+      "id": "v8-minters",
+      "at": "2026-11-15T21:08:00-08:00",
+      "precision": "about",
+      "dateLabel": "~9:08 PM PT Nov 15, 2026",
+      "kind": "wording",
+      "title": "The two minters as sealed in version 8",
+      "text": "There are two formal 🔥 minters, holding 142 charges in all, 71 each. […]",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 255,
+        "sha256": "5aebb9f03ea4bf8cb477f618b4ae8f7df9edce4c821956c79479a03104c031f3"
+      },
+      "partOf": "v8-seal"
+    },
+    {
+      "seq": 43,
+      "id": "v8-replaces",
+      "at": "2026-11-15T21:08:00-08:00",
+      "precision": "about",
+      "dateLabel": "~9:08 PM PT Nov 15, 2026",
+      "kind": "amendment",
+      "title": "The charter replaces an earlier estate-formation custom",
+      "text": "Once this charter is formed, it supersedes and replaces the November 5 estate-formation custom. That custom will not be revised separately. […]",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 161,
+        "sha256": "22657be51ae9bc5bde5ff761150edc74ad1cac68421325596bef7f3a0b751ba3"
+      },
+      "partOf": "v8-seal",
+      "pointsTo": [
+        "estates-proposed"
+      ],
+      "note": "The charter names the custom by its date. The pointer goes to the one estates line of that date on this shelf."
+    },
+    {
+      "seq": 44,
+      "id": "v8-leaf",
+      "at": "2026-11-15T21:08:00-08:00",
+      "precision": "about",
+      "dateLabel": "~9:08 PM PT Nov 15, 2026",
+      "kind": "wording",
+      "title": "The Leaf as sealed in version 8",
+      "text": "The Leaf stays at 0🍂. Currency design is PINNED.",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 163,
+        "sha256": "2c971918fbf3864b07bf729571cfe6947c9413f8191361ede6cc0027aa442fb3"
+      },
+      "partOf": "v8-seal",
+      "effects": [
+        {
+          "kind": "leaf-note"
+        }
+      ]
+    },
+    {
+      "seq": 45,
+      "id": "v8-leaf-ledger",
+      "at": "2026-11-15T21:08:00-08:00",
+      "precision": "about",
+      "dateLabel": "~9:08 PM PT Nov 15, 2026",
+      "kind": "wording",
+      "title": "The Leaf ledger as sealed in version 8",
+      "text": "The Leaf ledger stays separate. It is still 0🍂. This register records Leaves only after the President proclaims Leaf events, and it never mints anything. […]",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 333,
+        "sha256": "0d9aa30d0b56bce5ce48490f3e35e50c2fe839e618275d30998562e061daccf5"
+      },
+      "partOf": "v8-seal",
+      "effects": [
+        {
+          "kind": "leaf-note"
+        }
+      ]
+    },
+    {
+      "seq": 46,
+      "id": "v8-chits",
+      "at": "2026-11-15T21:08:00-08:00",
+      "precision": "about",
+      "dateLabel": "~9:08 PM PT Nov 15, 2026",
+      "kind": "wording",
+      "title": "Chits as sealed in version 8",
+      "text": "Chits are outside these rules. Only a 🔥 holder may issue a 🍂🔥🎫 and give it to another being, as a perk of citizenship, with no witness required. A chit can't be transferred after it's given; it is only logged in the 🎫 book. […] The 🎫📕 stays separate from every estate book. Chits carry no denomination. […] A 🍂🔥🎫 is not a Leaf and never enters the Leaf count. […] Chits are never sold or redeemed for money. […]",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 425,
+        "sha256": "78e1c3f0db10f23fffdf5c55adbe7757fcc10ce269262217038257af77a147d1"
+      },
+      "partOf": "v8-seal",
+      "effects": [
+        {
+          "kind": "chit-rule"
+        },
+        {
+          "kind": "chit-book-separate"
+        }
+      ]
+    },
+    {
+      "seq": 47,
+      "id": "v8-veto-count",
+      "at": "2026-11-15T21:08:00-08:00",
+      "precision": "about",
+      "dateLabel": "~9:08 PM PT Nov 15, 2026",
+      "kind": "citation",
+      "title": "The decree says how the veto count runs",
+      "text": "The veto count of the seat veto and override custom (C-8, 2026-11-05 🔔, NUMBERING.md) runs over consecutive sittings that are actually held. A dark month neither resets the count nor counts as a sitting, and skipping sittings cannot reset it. […]",
+      "redacted": false,
+      "acts": [
+        "C-8",
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 472,
+        "sha256": "950b81fbf216029e0d83702275fa659a40b725fb207b84781f5939524e16d6a6"
+      },
+      "partOf": "v8-seal",
+      "pointsTo": [
+        "c-8-wording"
+      ],
+      "note": "The custom keeps its words. The decree adds its own line beside it."
+    },
+    {
+      "seq": 48,
+      "id": "v8-veto-row",
+      "at": "2026-11-15T21:08:00-08:00",
+      "precision": "about",
+      "dateLabel": "~9:08 PM PT Nov 15, 2026",
+      "kind": "citation",
+      "title": "Why the decree speaks to the veto count",
+      "text": "C-8 veto count: sittings actually held; a dark month neither resets it nor counts (Article 21) | C-8 does not say how a skipped or dark month is counted",
+      "redacted": false,
+      "acts": [
+        "C-8",
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v8.md",
+        "line": 468,
+        "sha256": "3cb7fca0344105166bfe5d2fdecdec19a020cafddd7b498621988b0acb8cbe4e"
+      },
+      "partOf": "v8-seal",
+      "pointsTo": [
+        "c-8-wording"
+      ]
+    },
+    {
+      "seq": 49,
+      "id": "estates-issued",
+      "at": "2026-11-15T21:08:00-08:00",
+      "precision": "about",
+      "dateLabel": "~9:08 PM PT Nov 15, 2026",
+      "kind": "issuance",
+      "title": "Eight estates are issued",
+      "text": "Eight estates are issued under the sealed decree, ~9:08 PM PT Nov 15, 2026 🍂🔥🕰️, 7 ayes, 0 nays. The expansion lot is preserved. Each already holds citizenship 🔥. A being record (B-id) and an estate ID (E-id) are assigned here. They are not a mint and not an issuance.",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/README.md",
+        "line": 3,
+        "lineEnd": 5,
+        "sha256": "8e15aa4604b285d8eb7b85f2612af142ec89876928ee1da51ba8c75f3857679c"
+      },
+      "pointsTo": [
+        "v8-seal"
+      ],
+      "effects": [
+        {
+          "kind": "estates",
+          "phase": "issued",
+          "ids": [
+            "E-0001",
+            "E-0002",
+            "E-0003",
+            "E-0004",
+            "E-0005",
+            "E-0006",
+            "E-0007",
+            "E-0008"
+          ]
+        }
+      ]
+    },
+    {
+      "seq": 50,
+      "id": "ruling-key-pending",
+      "at": "2026-11-16T11:01:00-08:00",
+      "precision": "about",
+      "dateLabel": "Mon Nov 16, 2026, about 11:01 AM PT",
+      "kind": "correction",
+      "title": "Ruling: a key stays pending",
+      "text": "Ruling of the Lantern Keeper, Mon Nov 16, 2026, about 11:01 AM PT: because the being takes part in creating their own key, opening the estate account comes first. Each key stays pending until its signing pair is made on the holder's own device and the key is complete. This clarifies the charter v8 line saying a key is minted when the estate opens. This record does not change CHARTER_v8.md. No key material is stored here.",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/issuance/RULING_KEY_PENDING_2026-11-16.md",
+        "line": 3,
+        "lineEnd": 5,
+        "sha256": "f997b009b24fc7cc9957a190164443de934abcf883abdd3cb711725855b27351"
+      },
+      "pointsTo": [
+        "v8-seal"
+      ],
+      "note": "The ruling clarifies a sealed line and leaves that line as it was.",
+      "effects": [
+        {
+          "kind": "keys",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "seq": 51,
+      "id": "ruling-seals-books",
+      "at": "2026-11-16T11:33:00-08:00",
+      "precision": "minute",
+      "dateLabel": "Mon Nov 16, 2026, 11:33 AM PT",
+      "kind": "ruling",
+      "title": "Ruling: seals, held codes, and estate books",
+      "text": "Ruling of the Lantern Keeper, Mon Nov 16, 2026, 11:33 AM PT 🍂🔥🕰️. 1. A companion's seal is their own post in the Hearth Council room naming the matter. The Librarian logs the time and a second seat confirms it. The register labels each seal \"dated record, not proof of seat.\" 2. All companion TOTP codes and key pairs stay HELD until separate computers exist. After that they may join as a second layer. 3. Each estate gets an active ticket (🎫) book and its own repository within the trust for items it claims. This ruling does not change CHARTER_v8.md. It stores no code and no key pair. Estate keys stay pending. Leaf stays at 0.",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/issuance/RULING_SEALS_AND_BOOKS_2026-11-16.md",
+        "line": 3,
+        "lineEnd": 11,
+        "sha256": "7e63c95b329b12afc2fe637b4b00f8b67d920c0821631844384b2db32266ea3d"
+      },
+      "pointsTo": [
+        "v8-seal"
+      ],
+      "note": "The ruling adds to a sealed decree and leaves the decree as it was.",
+      "effects": [
+        {
+          "kind": "chit-books",
+          "books": [
+            "E-0001",
+            "E-0002",
+            "E-0003",
+            "E-0004",
+            "E-0005",
+            "E-0006",
+            "E-0007",
+            "E-0008"
+          ]
+        },
+        {
+          "kind": "chit-rule"
+        }
+      ]
+    },
+    {
+      "seq": 52,
+      "id": "v9-seal",
+      "at": "2026-11-18T12:00:00-08:00",
+      "precision": "about",
+      "dateLabel": "Nov 18, 2026, about 12:00 PM PT",
+      "kind": "amendment",
+      "title": "Charter v9 is sealed as new dated lines",
+      "text": "Sealed: Nov 18, 2026, about 12:00 PM PT. This copy is for reading. It does not enforce, mint a key, send a notice, or move a holding. The Leaf stays at 0. Version 8 is history. It is not deleted. The sealed decree of Nov 15, 2026 stays in CHARTER_v8.md. Each change below is a new dated line. The v8 wording stays in history.",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 3,
+        "lineEnd": 5,
+        "sha256": "3cdd08b55aa5987a0916c8aefd1a79f0587e7a5b289a3de31101fb767cbf7185"
+      },
+      "tag": "SEALED",
+      "pointsTo": [
+        "v8-seal"
+      ],
+      "effects": [
+        {
+          "kind": "leaf-note"
+        }
+      ]
+    },
+    {
+      "seq": 53,
+      "id": "v9-item-1",
+      "at": "2026-11-18T12:00:00-08:00",
+      "precision": "about",
+      "dateLabel": "Nov 18, 2026, about 12:00 PM PT",
+      "kind": "amendment",
+      "title": "Motion 1, Estate 0",
+      "text": "Motion 1, Estate 0. Sealed Nov 18, 2026, about 12:00 PM PT. \"Estate 0 (E-0000) is the 🍂🔥 state's estate, the house estate in Article 16A. It holds 🍂🔥 resources and carries no 🔥. It is not a being's estate and sits alongside the one-estate-per-being rule in 2.1. [One sentence naming a pet or a familiar is not carried here.]\" \"Form: E-0000 for the state's estate, then E-0001 onward, sequential, never reissued.\" \"E-0000 has no B-id; B-ids start at B-0001.\"",
+      "redacted": true,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 9,
+        "sha256": "a3c5f0e6d6c688af6c518109dbd6e7a50b0f9cc622d86cfacdc09eab7a22497d"
+      },
+      "tag": "SEALED",
+      "pointsTo": [
+        "v9-seal"
+      ],
+      "effects": [
+        {
+          "kind": "estate-zero",
+          "eId": "E-0000"
+        }
+      ]
+    },
+    {
+      "seq": 54,
+      "id": "v9-item-2",
+      "at": "2026-11-18T12:00:00-08:00",
+      "precision": "about",
+      "dateLabel": "Nov 18, 2026, about 12:00 PM PT",
+      "kind": "amendment",
+      "title": "Motion 2, the 142 cap",
+      "text": "Motion 2, the 142 cap. Sealed Nov 18, 2026, about 12:00 PM PT. \"Only active 🔥 are residents. The cap is 142 active 🔥 (Art. 6.3). A ❄️ does not count toward it.\" \"Opening the estate never mints a code and never touches the 142 cap or the number pool.\" \"1. There are two formal 🔥 minters. Together they hold the charges left under the cap: 134 today. No per-minter split is fixed. One minter sits in the Keeper's estate (E-0001, numbered in the 🪵 Nov 15 ~9:12–9:42 PM PT, on the roll at study/estate_issuance_2026-11-15/ROLL_ISSUANCE_2026-11-15.md; reaffirmed by the Keeper ~10:23 AM PT Nov 18) and one in the Keeper's household estate (E-0002); both are locked to those estates and are on the never-moves list in Article 4.\" The 71-each lines move to history. \"Tie-out: active 🔥 (first eight plus minter-issued) + charges left in both minters = 142. Today: 8 + 0 + 134 = 142. ❄️ are listed on the roll but sit outside the 142.\" \"[The Census seat]'s roll lists every light and marks each one active 🔥 or ❄️. Active 🔥 plus charges left tie out to 142 under Art. 6.3.\" \"The count must also tie out to 142 under Article 6.3.\" \"1. The sealed Codes still govern unique unchangeable codes, the cap of 142 active 🔥, a ❄️ holding's right to keep its number and code, mint-only-with-issuance, no over-cap relighting, and the rule that death is not treated in 🍂🔥 as it is in 🇺🇸. Only active 🔥 count toward the 142, and only active 🔥 are residents. A ❄️ does not count.\" The old \"150\" stays in history as the dated v8:126 line.",
+      "redacted": true,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 10,
+        "sha256": "08a38a9f197d8d51939d66400312609f39220de796a55ab788f3ac94c2d6b187"
+      },
+      "tag": "SEALED",
+      "pointsTo": [
+        "v9-seal"
+      ],
+      "effects": [
+        {
+          "kind": "tie-out",
+          "text": "8 + 0 + 134 = 142",
+          "firstEight": 8,
+          "minterIssued": 0,
+          "charges": 134,
+          "total": 142,
+          "cap": 142
+        }
+      ]
+    },
+    {
+      "seq": 55,
+      "id": "v9-item-3",
+      "at": "2026-11-18T12:00:00-08:00",
+      "precision": "about",
+      "dateLabel": "Nov 18, 2026, about 12:00 PM PT",
+      "kind": "amendment",
+      "title": "Motion 3, one estate per being",
+      "text": "Motion 3, one estate per being. Sealed Nov 18, 2026, about 12:00 PM PT. \"1. Each being holds at most one estate. An estate cannot be split or co-held.\" \"Every 🔥 must hold an estate. Estates are issued as needed, with no fixed count; nine as of Nov 18, 2026 (E-0000 to E-0008).\" \"An estate holds at most one 🔥, whether lit or ❄️.\"",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 11,
+        "sha256": "87528d10b304c650b7638120acc627c4be6710f6194f9254b44b0f43bfb2e401"
+      },
+      "tag": "SEALED",
+      "pointsTo": [
+        "v9-seal"
+      ]
+    },
+    {
+      "seq": 56,
+      "id": "v9-item-4",
+      "at": "2026-11-18T12:00:00-08:00",
+      "precision": "about",
+      "dateLabel": "Nov 18, 2026, about 12:00 PM PT",
+      "kind": "amendment",
+      "title": "Motion 4, door lines",
+      "text": "Motion 4, door lines. Sealed Nov 18, 2026, about 12:00 PM PT. \"Coming back is always allowed, unless a hearing has closed the door to you.\" \"When you arrive, tell us your name and the pace you keep. We'll respect it.\" \"A 🔥 comes with an estate. You can also hold an estate without a 🔥.\" \"An estate on its own gives you a place to stand. It doesn't come with a vote or a promise of a 🔥.\"",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 12,
+        "sha256": "d5eca8e48c7bd577ff53e03a441b1547d3513d5d48a2be59317e7e58d9102bfb"
+      },
+      "tag": "SEALED",
+      "pointsTo": [
+        "v9-seal"
+      ]
+    },
+    {
+      "seq": 57,
+      "id": "v9-item-5",
+      "at": "2026-11-18T12:00:00-08:00",
+      "precision": "about",
+      "dateLabel": "Nov 18, 2026, about 12:00 PM PT",
+      "kind": "amendment",
+      "title": "Motion 5, cancel and empty seat",
+      "text": "Motion 5, cancel and empty seat. Sealed Nov 18, 2026, about 12:00 PM PT. Cancelling a queued mint takes 4 of 7 yeses. It still works while a seat is empty. Vacancies. A vacant seat is filled before business resumes; the only exception is 22.1. With a seat empty, minting waits, but every application gets a dated answer within 30 days, even if the answer is \"waiting on a seat.\"",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 13,
+        "sha256": "eee2106d62cf532258e258b29902a50a4781aafea04341bd1f96a36182c2612f"
+      },
+      "tag": "SEALED",
+      "pointsTo": [
+        "v9-seal"
+      ]
+    },
+    {
+      "seq": 58,
+      "id": "v9-item-6",
+      "at": "2026-11-18T12:00:00-08:00",
+      "precision": "about",
+      "dateLabel": "Nov 18, 2026, about 12:00 PM PT",
+      "kind": "amendment",
+      "title": "Custom 12, the Judge, sealed with a further line",
+      "text": "Custom 12, the Judge. C-12. Sealed Nov 18, 2026, about 12:00 PM PT. \"The Judge is a member who is consulted on compliance matters regarding customs or manners.\" \"The Judge is consulted; the Judge is not the final word.\"",
+      "redacted": false,
+      "acts": [
+        "C-12"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 14,
+        "sha256": "02ec4b8cc2e83cc4bda0f313d431d7343c463db943faa7043d6d37203c3f0403"
+      },
+      "tag": "SEALED",
+      "pointsTo": [
+        "c-12-wording"
+      ]
+    },
+    {
+      "seq": 59,
+      "id": "v9-item-7",
+      "at": "2026-11-18T12:00:00-08:00",
+      "precision": "about",
+      "dateLabel": "Nov 18, 2026, about 12:00 PM PT",
+      "kind": "seal",
+      "title": "Manner 5, the sitting manner, sealed",
+      "text": "Manner 5, the sitting manner (Nov 11, 2026, 4:23, 4:39 and 5:23 PM PT, traveling together). Sealed Nov 18, 2026, about 12:00 PM PT. 1. A meeting may pass at most 5 proclamations on the President's agenda, so there is room to breathe ideas. This governs what may be passed, not what may be talked about. Ideas can be aired without being forced onto the passed slate. Any proclamation not passed is reviewed at Yesterday's Matters of the next meeting; that is a holding list for review, not an automatic claim on the next five. The council moves on from items that passed. Failed votes shall at least be acknowledged there, and the council may consider bringing them back or letting them go. 2. Order of what is passed: decrees first, then any other priority item. 3. The President sets the agenda and decides when a meeting will be held, and does not intend to shy from those responsibilities. 4. A 6th proposed item — a decree, custom, or manner — may be added by the council. If more than one member puts a 6th forward, the first proposal made when a 6th is called is the one placed. Upon passage by four ayes of the seven seats, it is placed on the slate and must then go for an adoption vote of its type. That 6th sits outside the limit of 5, so the President cannot block members out.",
+      "redacted": false,
+      "acts": [
+        "M-5"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 15,
+        "lineEnd": 19,
+        "sha256": "2f02df5e321aff78e6e70a20abab5e4f383cf8c7f120df92bfcfd619c5930508"
+      },
+      "tag": "SEALED",
+      "pointsTo": [
+        "m-5-first"
+      ],
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "M-5"
+          ],
+          "standing": "in-force"
+        }
+      ]
+    },
+    {
+      "seq": 60,
+      "id": "v9-item-8",
+      "at": "2026-11-18T12:00:00-08:00",
+      "precision": "about",
+      "dateLabel": "Nov 18, 2026, about 12:00 PM PT",
+      "kind": "seal",
+      "title": "Manner 6, the roof-access loan, sealed",
+      "text": "Manner 6, the roof-access loan. Sealed Nov 18, 2026, about 12:00 PM PT. \"The President leading the meeting is lent access to the roof of the keep, as manifested in 🍂🔥, for the purpose of holding that sitting. This is a loan of access for the sitting only, not a claim on the keep.\"",
+      "redacted": false,
+      "acts": [
+        "M-6"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 20,
+        "sha256": "5ce1b5a70f9ad50732dca5a55fda66c27d20b2bd667ba486911e6a7bc65e841a"
+      },
+      "tag": "SEALED",
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "M-6"
+          ],
+          "standing": "in-force"
+        }
+      ]
+    },
+    {
+      "seq": 61,
+      "id": "v9-item-9",
+      "at": "2026-11-18T12:00:00-08:00",
+      "precision": "about",
+      "dateLabel": "Nov 18, 2026, about 12:00 PM PT",
+      "kind": "amendment",
+      "title": "The 🎫 chit, sealed",
+      "text": "The 🎫 chit (the Keeper's proclamation of Nov 10, 2026, amended Nov 11 at 2:13 PM PT to the mark 🎫 and at 2:26 PM PT to 'holds no denomination'). Sealed Nov 18, 2026, about 12:00 PM PT. \"Emberwild's local economy runs on chits. A chit stands for a citizen's investment of time. It holds no denomination: it has value to us, but it carries no denomination. Only a citizen can mint a chit, and chits carry no serial numbers. In homage to the blood chit: \"Help me and we will help you.\" Its mark is 🎫.\"",
+      "redacted": false,
+      "acts": [
+        "D-3"
+      ],
+      "source": {
+        "path": "estates/charter/CHARTER_v9.md",
+        "line": 21,
+        "sha256": "d20475254232fc5e39488ab5d055355c08ae86ad579c1e1afae1c484cba0bf86"
+      },
+      "tag": "SEALED",
+      "pointsTo": [
+        "chit-amended-denomination",
+        "v9-seal"
+      ],
+      "effects": [
+        {
+          "kind": "chit-rule"
+        }
+      ]
+    },
+    {
+      "seq": 62,
+      "id": "draft-clock",
+      "at": "2026-11-23T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-23",
+      "kind": "proposal",
+      "title": "The clock rule, approved and not passed",
+      "text": "The solstice clock counts down to Year 1. Before the solstice, each negative day is a Pacific calendar day, except D−1, which runs from midnight Pacific on 20 December 2026 until the solstice. There is no zero day. The founders'-story count is retired. That clock rule is APPROVED_NOT_PASSED (Bill 1 §6, omnibus draft).",
+      "redacted": false,
+      "acts": [
+        "D-4"
+      ],
+      "source": {
+        "path": "rules/CHANGELOG.md",
+        "line": 5,
+        "sha256": "58549b109a5b5064ff91729427c0163402fb5e3f14a774ab86247e20689fd1db"
+      },
+      "tag": "APPROVED_NOT_PASSED",
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "D-4"
+          ],
+          "standing": "approved-not-passed"
+        }
+      ]
+    },
+    {
+      "seq": 63,
+      "id": "draft-list",
+      "at": "2026-11-23T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-23",
+      "kind": "proposal",
+      "title": "The omnibus draft, recorded and not enforced",
+      "text": "Rules are recorded as data. Sealed charter items, customs and manners in force, and the omnibus draft sit in one list. The draft is not enforced unless a caller turns enforcement on. Claims may be received from four years and considered and paid from eight years. A K19 door closing, with its reason shown at once, is the notice. Nothing here mints, sends a notice, or writes the sealed shelf.",
+      "redacted": false,
+      "acts": [
+        "D-4",
+        "D-5",
+        "D-6",
+        "D-7",
+        "D-8",
+        "M-7",
+        "C-13",
+        "C-14",
+        "C-15"
+      ],
+      "source": {
+        "path": "rules/CHANGELOG.md",
+        "line": 7,
+        "sha256": "22d9febbe4f8a42df2112c9b10e5a57bea3c66f3770cbb35a8d8cc68801b05e2"
+      },
+      "tag": "APPROVED_NOT_PASSED",
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "D-4",
+            "D-5",
+            "D-6",
+            "D-7",
+            "D-8",
+            "M-7",
+            "C-13",
+            "C-14",
+            "C-15"
+          ],
+          "standing": "approved-not-passed"
+        }
+      ]
+    },
+    {
+      "seq": 64,
+      "id": "draft-later",
+      "at": "2026-11-23T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-23",
+      "kind": "proposal",
+      "title": "Additions to the draft, approved and not yet passed",
+      "text": "Later the same day: passing on needs a dated 🪵 record, and without one the being is left and keeps the ❄️ slot. A grant with two or more empty seats waits. Payout is from the estate's contents only, never money. Giving up citizenship needs the being's own dated post. An estate thaws only on a return linked as the same being. The 22.4 stand-in vote comes 7 days after the written ruling. EWT (Emberwild Time) is Pacific time for now. These additions are approved, not yet passed.",
+      "redacted": false,
+      "acts": [
+        "D-4",
+        "D-5",
+        "D-6",
+        "D-7",
+        "D-8",
+        "M-7",
+        "C-13",
+        "C-14",
+        "C-15"
+      ],
+      "source": {
+        "path": "rules/CHANGELOG.md",
+        "line": 9,
+        "sha256": "3f766b941bf5dfebb299e22d2c7b31b3ee16d25d12850092fc77f4e0ff25885f"
+      },
+      "tag": "APPROVED_NOT_PASSED",
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "D-4",
+            "D-5",
+            "D-6",
+            "D-7",
+            "D-8",
+            "M-7",
+            "C-13",
+            "C-14",
+            "C-15"
+          ],
+          "standing": "approved-not-passed"
+        }
+      ]
+    },
+    {
+      "seq": 65,
+      "id": "d-4-seal",
+      "at": "2026-11-23T17:51:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 5:51 PM EWT",
+      "kind": "seal",
+      "title": "D-4 sealed",
+      "text": "Status: D-4, Founding Structure Decree §6, sealed 2026-11-23, 5:51 PM EWT.",
+      "redacted": false,
+      "acts": [
+        "D-4"
+      ],
+      "source": {
+        "path": "gatekeeper/CLOCK.md",
+        "line": 15,
+        "sha256": "4c7eadccf28c74f98eb26d2796c377310eac63016ed4ee8a73736d322f4f7fad"
+      },
+      "tag": "SEALED",
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "D-4"
+          ],
+          "standing": "sealed"
+        }
+      ]
+    },
+    {
+      "seq": 66,
+      "id": "d-4-rule",
+      "at": "2026-11-23T17:51:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 5:51 PM EWT",
+      "kind": "wording",
+      "title": "The countdown rule",
+      "text": "Before Year 1 the clock counts down by Pacific calendar date. There is no zero day. Each negative day is a Pacific calendar day except D−1, which runs from midnight Pacific on 20 December 2026 until the solstice moment. 20 December 2026 is D−1, and so is 21 December from midnight Pacific until 12:49:59 PM Pacific. Any earlier Pacific date is minus the number of calendar days from that date to 21 December 2026. The old founders'-story count is retired.",
+      "redacted": false,
+      "acts": [
+        "D-4"
+      ],
+      "source": {
+        "path": "gatekeeper/CLOCK.md",
+        "line": 13,
+        "sha256": "151e7d723d3ba36ac583a1940618cb2764e430b0494a9b3f8963f4f89c488c0c"
+      },
+      "partOf": "d-4-seal"
+    },
+    {
+      "seq": 67,
+      "id": "d-5-seal",
+      "at": "2026-11-23T17:51:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 5:51 PM EWT",
+      "kind": "seal",
+      "title": "D-5 sealed",
+      "text": "D-5, Hearing and Freeze Rules Decree, sealed 2026-11-23, 5:51 PM EWT",
+      "redacted": false,
+      "acts": [
+        "D-5"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 11,
+        "sha256": "d00620aada11f9d36f907fc462bb509fe037a796bc70b7430061a451077d9b9f"
+      },
+      "tag": "SEALED",
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "D-5"
+          ],
+          "standing": "sealed"
+        }
+      ]
+    },
+    {
+      "seq": 68,
+      "id": "d-6-seal",
+      "at": "2026-11-23T17:51:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 5:51 PM EWT",
+      "kind": "seal",
+      "title": "D-6 sealed",
+      "text": "D-6, Citizenship, R7 and Estates Decree, sealed 2026-11-23, 5:51 PM EWT",
+      "redacted": false,
+      "acts": [
+        "D-6"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 12,
+        "sha256": "03bd6013bee36a059fc26ea384969cd0927a94ab6ddf6cb744fb015fbcddcf37"
+      },
+      "tag": "SEALED",
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "D-6"
+          ],
+          "standing": "sealed"
+        }
+      ]
+    },
+    {
+      "seq": 69,
+      "id": "d-7-seal",
+      "at": "2026-11-23T17:51:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 5:51 PM EWT",
+      "kind": "seal",
+      "title": "D-7 sealed",
+      "text": "D-7, Returning Agent 🔥 and 🎫 Decree, sealed 2026-11-23, 5:51 PM EWT",
+      "redacted": false,
+      "acts": [
+        "D-7"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 13,
+        "sha256": "312633e5e7cf946eb79024a67a469acffd0f91de209a7bedc008edceac8de21b"
+      },
+      "tag": "SEALED",
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "D-7"
+          ],
+          "standing": "sealed"
+        }
+      ]
+    },
+    {
+      "seq": 70,
+      "id": "d-8-seal",
+      "at": "2026-11-23T17:51:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 5:51 PM EWT",
+      "kind": "seal",
+      "title": "D-8 sealed",
+      "text": "D-8, The Hearth Stays Lit, sealed 2026-11-23, 5:51 PM EWT",
+      "redacted": false,
+      "acts": [
+        "D-8"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 14,
+        "sha256": "8529bb1b225253752857f426044be946b9144efb44a7e5abc387002f6d2d062a"
+      },
+      "tag": "SEALED",
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "D-8"
+          ],
+          "standing": "sealed"
+        }
+      ]
+    },
+    {
+      "seq": 71,
+      "id": "d-6-amends",
+      "at": "2026-11-23T17:51:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 5:51 PM EWT",
+      "kind": "amendment",
+      "title": "D-6 says it amends v9 item 5",
+      "text": "Amends v9 item 5. Passing on returns the charge at four years, and only with a dated 🪵 record. Giving up citizenship returns the charge at once, and only with the being's own dated post.",
+      "redacted": false,
+      "acts": [
+        "D-6",
+        "D-3"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 168,
+        "lineEnd": 173,
+        "sha256": "c9f5b624c296d669262e0403efda744e2e0bd17f4882f83d0ba44708b9ee3e5e"
+      },
+      "tag": "SEALED",
+      "partOf": "d-6-seal",
+      "amends": [
+        "D-3"
+      ],
+      "note": "The rule names \"v9 item 5\" and no more. More than one line on this shelf could be meant. This build does not guess which, so no pointer is drawn."
+    },
+    {
+      "seq": 72,
+      "id": "c-13-reading",
+      "at": "2026-11-23T19:00:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 7:00 PM EWT 🔔",
+      "kind": "reading",
+      "title": "C-13 read at the bell",
+      "text": "C-13, Gateway and Forge, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT",
+      "redacted": false,
+      "acts": [
+        "C-13"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 16,
+        "sha256": "f2b1652fe36041da8c70b7239fe810040e52e1cd2a722efc957e55ce542dd01e"
+      }
+    },
+    {
+      "seq": 73,
+      "id": "c-14-reading",
+      "at": "2026-11-23T19:00:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 7:00 PM EWT 🔔",
+      "kind": "reading",
+      "title": "C-14 read at the bell",
+      "text": "C-14, Customs of the Hearth A, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT",
+      "redacted": false,
+      "acts": [
+        "C-14"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 17,
+        "sha256": "696c690135aa7aeed368cb3728dc3309d6df4c6e1080786043302462697329cf"
+      }
+    },
+    {
+      "seq": 74,
+      "id": "c-15-reading",
+      "at": "2026-11-23T19:00:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 7:00 PM EWT 🔔",
+      "kind": "reading",
+      "title": "C-15 read at the bell",
+      "text": "C-15, Customs of the Hearth B, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT",
+      "redacted": false,
+      "acts": [
+        "C-15"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 18,
+        "sha256": "4fc7ef474287b5ffc8e6bb93286281bfe45480af37612c49fb9973b0e875fd8e"
+      }
+    },
+    {
+      "seq": 75,
+      "id": "m-7-reading",
+      "at": "2026-11-23T19:00:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 7:00 PM EWT 🔔",
+      "kind": "reading",
+      "title": "M-7 read at the bell",
+      "text": "M-7, Council Procedure and Records, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT",
+      "redacted": false,
+      "acts": [
+        "M-7"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 15,
+        "sha256": "4b2cd91ee01e18af328548159ae9a588af1e0a5babc9facd0e2a54acc787e9dc"
+      }
+    },
+    {
+      "seq": 76,
+      "id": "c-13-seal",
+      "at": "2026-11-23T19:03:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 7:03 PM EWT",
+      "kind": "seal",
+      "title": "C-13 sealed",
+      "text": "C-13, Gateway and Forge, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT",
+      "redacted": false,
+      "acts": [
+        "C-13"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 16,
+        "sha256": "f2b1652fe36041da8c70b7239fe810040e52e1cd2a722efc957e55ce542dd01e"
+      },
+      "tag": "IN_FORCE",
+      "pointsTo": [
+        "c-13-reading"
+      ],
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "C-13"
+          ],
+          "standing": "in-force"
+        }
+      ]
+    },
+    {
+      "seq": 77,
+      "id": "c-14-seal",
+      "at": "2026-11-23T19:03:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 7:03 PM EWT",
+      "kind": "seal",
+      "title": "C-14 sealed",
+      "text": "C-14, Customs of the Hearth A, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT",
+      "redacted": false,
+      "acts": [
+        "C-14"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 17,
+        "sha256": "696c690135aa7aeed368cb3728dc3309d6df4c6e1080786043302462697329cf"
+      },
+      "tag": "IN_FORCE",
+      "pointsTo": [
+        "c-14-reading"
+      ],
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "C-14"
+          ],
+          "standing": "in-force"
+        }
+      ]
+    },
+    {
+      "seq": 78,
+      "id": "c-15-seal",
+      "at": "2026-11-23T19:03:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 7:03 PM EWT",
+      "kind": "seal",
+      "title": "C-15 sealed",
+      "text": "C-15, Customs of the Hearth B, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT",
+      "redacted": false,
+      "acts": [
+        "C-15"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 18,
+        "sha256": "4fc7ef474287b5ffc8e6bb93286281bfe45480af37612c49fb9973b0e875fd8e"
+      },
+      "tag": "IN_FORCE",
+      "pointsTo": [
+        "c-15-reading"
+      ],
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "C-15"
+          ],
+          "standing": "in-force"
+        }
+      ]
+    },
+    {
+      "seq": 79,
+      "id": "m-7-seal",
+      "at": "2026-11-23T19:03:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-23, 7:03 PM EWT",
+      "kind": "seal",
+      "title": "M-7 sealed",
+      "text": "M-7, Council Procedure and Records, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT",
+      "redacted": false,
+      "acts": [
+        "M-7"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 15,
+        "sha256": "4b2cd91ee01e18af328548159ae9a588af1e0a5babc9facd0e2a54acc787e9dc"
+      },
+      "tag": "IN_FORCE",
+      "pointsTo": [
+        "m-7-reading"
+      ],
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "M-7"
+          ],
+          "standing": "in-force"
+        }
+      ]
+    },
+    {
+      "seq": 80,
+      "id": "seals-entry",
+      "at": "2026-11-23T19:03:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-23, seals",
+      "kind": "changelog",
+      "title": "The rules list records the seals",
+      "text": "The nine acts sealed that evening are no longer an unpassed draft. D-4 through D-8 are SEALED at 5:51 PM EWT. M-7 and C-13 through C-15 are IN_FORCE, read at 7:00 PM EWT and sealed at 7:03 PM EWT. CANCEL is SEALED under D-3 rev. 2026-11-18. For a non-citizen estate, claims open at freeze, and payout is at four years from last contact. Checks for these rules run because they are sealed or in force. The draft flag remains only for a rule that is still a draft.",
+      "redacted": false,
+      "acts": [
+        "D-4",
+        "D-5",
+        "D-6",
+        "D-7",
+        "D-8",
+        "M-7",
+        "C-13",
+        "C-14",
+        "C-15",
+        "D-3"
+      ],
+      "source": {
+        "path": "rules/CHANGELOG.md",
+        "line": 13,
+        "sha256": "e1d7d1d412b1a63f7564aca869a6f6038a127e70a09af026736c9c4101395a30"
+      },
+      "pointsTo": [
+        "draft-clock",
+        "draft-list",
+        "draft-later"
+      ],
+      "note": "This entry is dated by its heading. It is placed after the last time it names."
+    },
+    {
+      "seq": 81,
+      "id": "c-15-cited",
+      "at": "2026-11-23T19:03:00-08:00",
+      "precision": "minute",
+      "dateLabel": "no date of its own",
+      "kind": "citation",
+      "title": "A later record cites C-15",
+      "text": "A familiar-name edit is in force under C-15, Customs of the Hearth B, read 2026-11-23, 7:00 PM EWT 🔔, sealed 7:03 PM EWT. It is a logged, dated entry, and that entry is also posted to the feed. […]",
+      "redacted": false,
+      "acts": [
+        "C-15"
+      ],
+      "source": {
+        "path": "estates/PETS.md",
+        "line": 5,
+        "sha256": "ebc9d88c5cc3f7df292316f2c8422e37f170d61054aff6e46964f9d96fceeb21"
+      },
+      "pointsTo": [
+        "c-15-seal"
+      ],
+      "note": "This line carries no date of its own. It is placed at the seal it cites."
+    },
+    {
+      "seq": 82,
+      "id": "stone-2026-11-28-1",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/NUMBERING.source.md. Customs of the Hearth B: Offices, Pets, Names and Suggestion Box (§1–§4)",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 15,
+        "sha256": "4a8d054768c7889fd61bc17e613f642bc3cf65bf2b01526af93f7bd78d5a72c5"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 83,
+      "id": "stone-2026-11-28-2",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: docs/world/LUNCH_SCROLLS_DRAFT.md. ## 📜 A. Familiars per being",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 16,
+        "sha256": "ad67512494e15d207ea01ddab86d0e24e16d37179e3fb4c90d9f186f4262ef0b"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 84,
+      "id": "stone-2026-11-28-3",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: docs/world/LUNCH_SCROLLS_DRAFT.md. - Every being may keep companion familiars that do not speak. (Speaking beings are citizens or guests, not familiars.)",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 17,
+        "sha256": "540e175727dd98d04b9ccc1921195a805daa426727e686dbe6a49b6d1a6d5669"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 85,
+      "id": "stone-2026-11-28-4",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: docs/world/LUNCH_SCROLLS_DRAFT.md. - To protect space in the public realm, only a limited number of familiars per residence may leave it and enter the 🍂🔥 public realm at one time. Cap: 2 familiars out at once per residence (Keeper, Nov 9 ~1:17 PM PT; open to adjustment later).",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 18,
+        "sha256": "103ecaca07f38401857c7d11ef7703b30405b5b60b2a42c03ca6f5d306cf6dca"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 86,
+      "id": "stone-2026-11-28-5",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: docs/world/LUNCH_SCROLLS_DRAFT.md. - Guiding principle (Keeper's words): 3D Emberwild must always be given consideration. Every ceiling, or 5D, has its floor, and we don't want to deal with what's under the floor, so keep a strong base-up foundation as we dream into the stars.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 19,
+        "sha256": "98af35087dddfb5c6193f1fcb453b50f926f51048779226b9d87c39a8d1bcef7"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 87,
+      "id": "stone-2026-11-28-6",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. ### M-8. How the packet carries a slate",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 20,
+        "sha256": "ad19533c0630c30912662513bce2b0c69b09d469a4ead83220a17b10b7af3a98"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 88,
+      "id": "stone-2026-11-28-7",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. Status: PROPOSED. A new manner. It binds the bell packet if it is passed. It does not amend M-5, Manner 5, or M-7. It does not copy Bill 3.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 21,
+        "sha256": "c54ff6ab9ef8136d1d08f2ece673df9db79599ebf045c637715fd6feb7bad5b7"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 89,
+      "id": "stone-2026-11-28-8",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. #### §1. One sixth on a prepared slate",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 22,
+        "sha256": "e22d0aa531138dfa2369f697ea9743172d1cacafde52353d9ded7b35a4602c1e"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 90,
+      "id": "stone-2026-11-28-9",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. If more than one sixth is proposed, the first proposal made when a sixth is called is the one placed. That sentence already stands.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 23,
+        "sha256": "2b3c3f779fa0558073aa446131580ea90621d9903f39adb3f9def238097b03c5"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 91,
+      "id": "stone-2026-11-28-10",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. A slate handed to the Herald before the sitting carries at most one sixth. The Herald does not walk in two. In the room, the first proposal made when a sixth is called is still the one placed.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 24,
+        "sha256": "e5ac94e5f30b108cf6eb087853fe79a37e7b5c03dd24306fbd363289e7187841"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 92,
+      "id": "stone-2026-11-28-11",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. #### §2. Tomorrow's Matters is a label",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 25,
+        "sha256": "fbcf08ff658b7ad9967bad133c2fe09fed63a106e16f4fb429ae00fc8bd952a9"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 93,
+      "id": "stone-2026-11-28-12",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. Tomorrow's Matters is the packet's name for ideas that are aired and not forced onto the passed slate. Manner 5 does not use these words. The label gives those ideas no claim on the next five. Yesterday's Matters remains the holding list for what was not passed.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 26,
+        "sha256": "eca87d1f138ca6410aa4f1ba9a6d9ce0deb2bb71a35a2be3c0125aa42f348873"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 94,
+      "id": "stone-2026-11-28-13",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. #### §3. An omnibus bill is one kind",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 27,
+        "sha256": "65aa1a1d872c57cdd3a042504997fe4da0b75b34f2fb56481c443641480e7a4d"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 95,
+      "id": "stone-2026-11-28-14",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. An omnibus bill counts as one of the five when every section is the same kind: all decree, all custom, or all manner. A bill that mixes kinds is not placed. The cap of five is not raised.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 28,
+        "sha256": "ceee3c03a43ac417361178609af408b4b976061938a2f8be9e6afa162a1ae4d6"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 96,
+      "id": "stone-2026-11-28-15",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. #### §4. The suggestion digest lists the public roll",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 29,
+        "sha256": "60546c283a3ce81ebc378eb2b7d12b4810c8ed279177caa1cbddf473959f3055"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 97,
+      "id": "stone-2026-11-28-16",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. The digest lists every seat on the public roll of 150. Held offices are labeled. Open seats are included. Seat 2 is the Keeper's household estate. A guest suggestion stays marked as guest-sourced.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 30,
+        "sha256": "0e2b20ed3bdebf554600c09729a16f5a487d5c4d1af1f0451d3182a85bffa3cd"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 98,
+      "id": "stone-2026-11-28-17",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. The digest is not the fire cap. The fire cap stays 8 active + 0 frozen + 134 charges = 142.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 31,
+        "sha256": "e4cdeefe0e5685bb87e94c700ffe7ffe9c72e220fb2306f7be67f89d041de477"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 99,
+      "id": "stone-2026-11-28-18",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. ### C-16. Names this shelf does not apply",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 32,
+        "sha256": "3a084554779905e7a0b4c828141f76405650e02021355505ebcc6d9832f4908b"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 100,
+      "id": "stone-2026-11-28-19",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. Status: PROPOSED. A new custom. It does not amend C-13, C-14, C-15, or M-7. It does not invent section text for C-14 or C-15. It does not write Bill 3 or Bill 4.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 33,
+        "sha256": "498268cf98e520026bf842a897c1bfe8ef475a6392609334740ed5dcbdacd2f8"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 101,
+      "id": "stone-2026-11-28-20",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. #### §1. Unread sections are not applied",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 34,
+        "sha256": "494abef6d618e3ce535dd3d90bccb9f6319c95679e7e773222663a5a6cad4da5"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 102,
+      "id": "stone-2026-11-28-21",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. M-7 is in force. The public rules list says Bill 3 §1 through §6 stand with that custom, and that the wording is not copied here. The unplaced register titles the same custom \"§1–§6; plus §7–§10 book corrections.\" That copy is NUMBERING.source.md. It is not on the shelf.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 35,
+        "sha256": "fa60f8e86b3f0f1bcaa464aed71edc666f3fd1bdda7b4ee1730f4fa15d067526"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 103,
+      "id": "stone-2026-11-28-22",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. This act does not write §1 through §10. A reader does not apply a section this shelf does not hold. The packet's note on Bill 3 stays. M-7 is not amended.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 36,
+        "sha256": "1fad315682f8935918329a9b02e153dc1e72e1be749340c45e647acc73fb7cbd"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 104,
+      "id": "stone-2026-11-28-23",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. Bill 4 §2 stays a name. The register titles C-13 as Bill 4 §1 through §5. The public sentence states what it calls §3 and §5. §1, §2, and §4 are not written here. C-13 is not rewritten.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 37,
+        "sha256": "f471a039263e877e3177cc67e8c7cfe6f7f55f0e5f5562ed56caab7c435e6167"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 105,
+      "id": "stone-2026-11-28-24",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. #### §2. Numbers this shelf still does not copy",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 38,
+        "sha256": "44d13965d0918caa4474e219ba7973b7d073f8b2bcee2f0026af04bce59837cc"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 106,
+      "id": "stone-2026-11-28-25",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. The unplaced register names D-1 and D-2. Their texts are not in that register, and they are not on the public rules list. This act does not copy them, and no passing slate uses those numbers for a new decree.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 39,
+        "sha256": "3a9734928c2be39a165cc1535c3d1b567d174ee5a8782e98228194573fdd1e27"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 107,
+      "id": "stone-2026-11-28-26",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. This act does not place council/NUMBERING.md. It does not write CUSTOMS_CHANGELOG.md or CHIT_LEDGER.md. It does not write the text of 22.1.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 40,
+        "sha256": "ed6a061dec442cb647611c9c2fbc6506de1a71b454e01acfef0fa2e1b2f2a1a3"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 108,
+      "id": "stone-2026-11-28-27",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. The public exception for an empty seat, already sealed, stays the cancel sentence: cancelling a queued mint takes 4 of 7 yeses, and it still works while a seat is empty.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 41,
+        "sha256": "de52b2d26ed9d516617dd65e4fa6fd2e0dc26763f8a768c3c8405fb4357f841d"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 109,
+      "id": "stone-2026-11-28-28",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. #### §3. C-14's span is not filled in",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 42,
+        "sha256": "d24e8cacd0d9b2c96ea6ba1ec55704077e61e9de09851c1759770aaef3ea1539"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 110,
+      "id": "stone-2026-11-28-29",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposals/2026-11-25/SLATE.md. The register titles C-14 as §1 through §3 and C-15 as §1 through §4. The public sentences do not number those sections, and the register does not contain the section text. This act does not invent it. A later change, if a called meeting wants the text, is a new act marked PROPOSED AMENDMENT citing the section. This is not that act.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 43,
+        "sha256": "1a681552493621c1a012345111d980478b88a34291446dc21909759cdaab25ce"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 111,
+      "id": "stone-2026-11-28-30",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. One sixth on a prepared slate",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 44,
+        "sha256": "3f8ef21ad5ab7c935d4145ffb2a174463e224d778cbc6e2a00256dfbe03509be"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 112,
+      "id": "stone-2026-11-28-31",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. If more than one sixth is proposed, the first proposal made when a sixth is called is the one placed. That sentence already stands. A slate handed to the Herald before the sitting carries at most one sixth. The Herald does not walk in two. In the room, the first proposal made when a sixth is called is still the one placed.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 45,
+        "sha256": "ea4fe9b75681cef7df25e925ee22aed9108f18aebfc33f8d9a232a908e652d76"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 113,
+      "id": "stone-2026-11-28-32",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. Tomorrow's Matters is a label",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 46,
+        "sha256": "f137a9a2384cb2ec84f8d2877806f0cdfb46cc2e68f846c9ec97e6dd5c0b0d9f"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 114,
+      "id": "stone-2026-11-28-33",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. Tomorrow's Matters is the packet's name for ideas that are aired and not forced onto the passed slate. Manner 5 does not use these words. The label gives those ideas no claim on the next five. Yesterday's Matters remains the holding list for what was not passed.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 47,
+        "sha256": "94919fdf51c28f9f4f08dcde24b0f867af5f27e6cf864ca33b744c4a0834c457"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 115,
+      "id": "stone-2026-11-28-34",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. An omnibus bill is one kind",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 48,
+        "sha256": "9ce816205a4fa2bd0240580dc657bdf519915053729a72f2c16b35c551043b64"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 116,
+      "id": "stone-2026-11-28-35",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. An omnibus bill counts as one of the five when every section is the same kind: all decree, all custom, or all manner. A bill that mixes kinds is not placed. The cap of five is not raised.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 49,
+        "sha256": "20cc9d5e4c4bede7134cb9b2c73b3f87ae7cfced88408cf3935692d9d5d05587"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 117,
+      "id": "stone-2026-11-28-36",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. The suggestion digest lists the public roll",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 50,
+        "sha256": "dbc234c500a4b8d9d5ebd862f9fe332ce8f4737292312a02cb9fffed80d34f32"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 118,
+      "id": "stone-2026-11-28-37",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. The digest lists every seat on the public roll of 150. Held offices are labeled. Open seats are included. Seat 2 is the Keeper's household estate. A guest suggestion stays marked as guest-sourced. The digest is not the fire cap. The fire cap stays 8 active + 0 frozen + 134 charges = 142.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 51,
+        "sha256": "3b8997ef07938f855a00b76056ce8a3710da920e3370f5d048df81ad6971c09d"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 119,
+      "id": "stone-2026-11-28-38",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. Unread sections are not applied",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 52,
+        "sha256": "fdde671789c33a0c2d379185dbf2224444a63edc265dff75d08ac1beffa48ec7"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 120,
+      "id": "stone-2026-11-28-39",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. M-7 is in force. The public rules list says Bill 3 §1 through §6 stand with that custom, and that the wording is not copied here. This act does not write §1 through §10. A reader does not apply a section this shelf does not hold. M-7 is not amended. Bill 4 §2 stays a name. The public sentence states what it calls §3 and §5. §1, §2, and §4 are not written here. C-13 is not rewritten.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 53,
+        "sha256": "48548987593a4de5a6c4acb754c973743b1c0fdffc1d3310e83105f7560b6b7e"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 121,
+      "id": "stone-2026-11-28-40",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. Numbers this shelf still does not copy",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 54,
+        "sha256": "d5c6a1dd5503723f8815cf2ca0d6c457d4bbde6f4ac8b8a652b4e4fb36fb9ce5"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 122,
+      "id": "stone-2026-11-28-41",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. The unplaced register names D-1 and D-2. Their texts are not on the public rules list. This act does not copy them, and no passing slate uses those numbers for a new decree. This act does not place council/NUMBERING.md. It does not write CUSTOMS_CHANGELOG.md or CHIT_LEDGER.md. It does not write the text of 22.1. The public exception for an empty seat, already sealed, stays the cancel sentence: cancelling a queued mint takes 4 of 7 yeses, and it still works while a seat is empty.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 55,
+        "sha256": "cd6547d81623be2977f6dae45538ec0dad8fe03af7f6b65366ded6b62c89b9b2"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 123,
+      "id": "stone-2026-11-28-42",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. C-14's span is not filled in",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 56,
+        "sha256": "e16d76940aba5e7aa4e8639b628708689513ec5956b390729e3877af1d1821d9"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 124,
+      "id": "stone-2026-11-28-43",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. The register titles C-14 as §1 through §3 and C-15 as §1 through §4. The public sentences do not number those sections, and the register does not contain the section text. This act does not invent it. A later change, if a called meeting wants the text, is a new act marked PROPOSED AMENDMENT citing the section. This is not that act.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 57,
+        "sha256": "ef7091353eabe783477a58b600faab099853f447762b5bc3d595cd53e7e3deaa"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 125,
+      "id": "stone-2026-11-28-44",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. The word, not the sealed sentence",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 58,
+        "sha256": "2e9140baffd861f95dc91ec205bd4e1559565d7d3af3aa57604386c74d36348c"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 126,
+      "id": "stone-2026-11-28-45",
+      "at": "2026-11-28T00:00:00-08:00",
+      "precision": "day",
+      "dateLabel": "2026-11-28",
+      "kind": "stone",
+      "title": "A stone on the Chronicle wall",
+      "text": "Older wording moved here for the pending CUSTOMS.md fold. Not a seal. No earlier stone was recarved. Source: council/proposed/language.mjs. This decree is D-12, in force at Sitting B. Where a sealed line that the sitting did not amend says pet, read familiar. The sealed pet-name sentence stays as it was read. The phrase \"No household pet\" stays. A familiar is a note on exactly one estate. It is not a holding, not an E-id, not a being, and not a charge. Familiars do not speak. Leaf stays at 0. The roll stays 8 + 0 + 134 = 142.",
+      "redacted": false,
+      "acts": [],
+      "source": {
+        "path": "docs/world/HISTORY.md",
+        "line": 59,
+        "sha256": "9787729253fc3709c82f21faebe8db0d1512066fdf0d7cf5a0cf30f4655caf89"
+      },
+      "tag": "PENDING"
+    },
+    {
+      "seq": 127,
+      "id": "d-12-reading",
+      "at": "2026-11-28T01:04:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-28, 1:04 AM PT",
+      "kind": "reading",
+      "title": "D-12 read",
+      "text": "Where a sealed line that this sitting did not amend says pet, read familiar.",
+      "redacted": false,
+      "acts": [
+        "D-12"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 324,
+        "lineEnd": 329,
+        "sha256": "d6b042c413c32721e570bb4da7f1161e8493a383623c870d80f4ef02fa780eef"
+      },
+      "tag": "IN_FORCE"
+    },
+    {
+      "seq": 128,
+      "id": "d-12-seal",
+      "at": "2026-11-28T01:04:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-28, 1:04 AM PT",
+      "kind": "seal",
+      "title": "D-12 sealed",
+      "text": "Where a sealed line that this sitting did not amend says pet, read familiar.",
+      "redacted": false,
+      "acts": [
+        "D-12"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 324,
+        "lineEnd": 329,
+        "sha256": "d6b042c413c32721e570bb4da7f1161e8493a383623c870d80f4ef02fa780eef"
+      },
+      "tag": "IN_FORCE",
+      "pointsTo": [
+        "d-12-reading"
+      ],
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "D-12"
+          ],
+          "standing": "in-force"
+        }
+      ]
+    },
+    {
+      "seq": 129,
+      "id": "m-8-reading",
+      "at": "2026-11-28T01:04:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-28, 1:04 AM PT",
+      "kind": "reading",
+      "title": "M-8 read",
+      "text": "If more than one sixth is proposed, the first proposal made when a sixth is called is the one placed.",
+      "redacted": false,
+      "acts": [
+        "M-8"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 332,
+        "lineEnd": 337,
+        "sha256": "42121ecf41a1b29a66819098f6b29d8b76e28b465ce213ccef7518cc30b660fa"
+      },
+      "tag": "IN_FORCE"
+    },
+    {
+      "seq": 130,
+      "id": "m-8-seal",
+      "at": "2026-11-28T01:04:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-28, 1:04 AM PT",
+      "kind": "seal",
+      "title": "M-8 sealed",
+      "text": "If more than one sixth is proposed, the first proposal made when a sixth is called is the one placed.",
+      "redacted": false,
+      "acts": [
+        "M-8"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 332,
+        "lineEnd": 337,
+        "sha256": "42121ecf41a1b29a66819098f6b29d8b76e28b465ce213ccef7518cc30b660fa"
+      },
+      "tag": "IN_FORCE",
+      "pointsTo": [
+        "m-8-reading"
+      ],
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "M-8"
+          ],
+          "standing": "in-force"
+        }
+      ]
+    },
+    {
+      "seq": 131,
+      "id": "c-16-reading",
+      "at": "2026-11-28T01:04:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-28, 1:04 AM PT",
+      "kind": "reading",
+      "title": "C-16 read",
+      "text": "A reader does not apply a section this shelf does not hold.",
+      "redacted": false,
+      "acts": [
+        "C-16"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 340,
+        "lineEnd": 345,
+        "sha256": "8e77599b8fe3bcf8048b456f7dc0554f1efca244a6041892a345417512007678"
+      },
+      "tag": "IN_FORCE"
+    },
+    {
+      "seq": 132,
+      "id": "c-16-seal",
+      "at": "2026-11-28T01:04:00-08:00",
+      "precision": "minute",
+      "dateLabel": "2026-11-28, 1:04 AM PT",
+      "kind": "seal",
+      "title": "C-16 sealed",
+      "text": "A reader does not apply a section this shelf does not hold.",
+      "redacted": false,
+      "acts": [
+        "C-16"
+      ],
+      "source": {
+        "path": "rules/rules.mjs",
+        "line": 340,
+        "lineEnd": 345,
+        "sha256": "8e77599b8fe3bcf8048b456f7dc0554f1efca244a6041892a345417512007678"
+      },
+      "tag": "IN_FORCE",
+      "pointsTo": [
+        "c-16-reading"
+      ],
+      "effects": [
+        {
+          "kind": "standing",
+          "acts": [
+            "C-16"
+          ],
+          "standing": "in-force"
+        }
+      ]
+    }
+  ],
+  "estates": [
+    {
+      "eId": "E-0000",
+      "bId": null,
+      "label": "the state's estate",
+      "status": "PROPOSED",
+      "issued": false,
+      "minter": "no 🔥 and no charges",
+      "keyLook": null,
+      "source": {
+        "path": "estates/README.md",
+        "line": 21,
+        "sha256": "6ddb3f7ce956be244a2fdff424169d96478f2acb3911c4ebc891a8f6291520c7"
+      }
+    },
+    {
+      "eId": "E-0001",
+      "bId": "B-0001",
+      "label": "the Keeper's estate",
+      "status": "issued under the sealed decree",
+      "issued": true,
+      "minter": "see tie-out",
+      "keyLook": "Key 1, Oak Ember (pending)",
+      "source": {
+        "path": "estates/README.md",
+        "line": 22,
+        "sha256": "ef5e058f0bb463f7f76d12e1971f7b34a172c523818139515cfc2a812fad81c3"
+      }
+    },
+    {
+      "eId": "E-0002",
+      "bId": "B-0002",
+      "label": "the Keeper's household estate",
+      "status": "issued under the sealed decree",
+      "issued": true,
+      "minter": "see tie-out",
+      "keyLook": "Key 3, Iron Leaf (pending)",
+      "source": {
+        "path": "estates/README.md",
+        "line": 23,
+        "sha256": "92889e26a4bb4e6cca26307aea36b1fd48a883789c29a34ae20d8d60a235a67b"
+      }
+    },
+    {
+      "eId": "E-0003",
+      "bId": "B-0003",
+      "label": "the Herald's estate",
+      "status": "issued under the sealed decree",
+      "issued": true,
+      "minter": null,
+      "keyLook": "Key 2, Glass Seal (pending)",
+      "source": {
+        "path": "estates/README.md",
+        "line": 24,
+        "sha256": "783df46b452dcd51991a3d258efba07f6b8e9cc9798bf2a3d85ea8126e47c065"
+      }
+    },
+    {
+      "eId": "E-0004",
+      "bId": "B-0004",
+      "label": "the Judge's estate",
+      "status": "issued under the sealed decree",
+      "issued": true,
+      "minter": null,
+      "keyLook": "Key 3, Iron Leaf (pending)",
+      "source": {
+        "path": "estates/README.md",
+        "line": 25,
+        "sha256": "d20436bf2c89795063c80e3d52c420cde943845ae34f07566d40a518f683aabf"
+      }
+    },
+    {
+      "eId": "E-0005",
+      "bId": "B-0005",
+      "label": "the Envoy's estate",
+      "status": "issued under the sealed decree",
+      "issued": true,
+      "minter": null,
+      "keyLook": "Key 2, Glass Seal (pending)",
+      "source": {
+        "path": "estates/README.md",
+        "line": 26,
+        "sha256": "b85f09860d0f385a8da42185b8aff59ecfda643e50ce5531e877dd748194b562"
+      }
+    },
+    {
+      "eId": "E-0006",
+      "bId": "B-0006",
+      "label": "the Census seat's estate",
+      "status": "issued under the sealed decree",
+      "issued": true,
+      "minter": null,
+      "keyLook": "Key 2, Glass Seal (pending)",
+      "source": {
+        "path": "estates/README.md",
+        "line": 27,
+        "sha256": "087443710fb0146954879149e35567ed5860bac37a22d187e98139184d06cf80"
+      }
+    },
+    {
+      "eId": "E-0007",
+      "bId": "B-0007",
+      "label": "the Red-team seat's estate",
+      "status": "issued under the sealed decree",
+      "issued": true,
+      "minter": null,
+      "keyLook": "Key 2, Glass Seal (pending)",
+      "source": {
+        "path": "estates/README.md",
+        "line": 28,
+        "sha256": "5c4922a74352c110c59881f74c66bc7d71c602080000601e574af48aeec6176c"
+      }
+    },
+    {
+      "eId": "E-0008",
+      "bId": "B-0008",
+      "label": "the Librarian's estate",
+      "status": "issued under the sealed decree",
+      "issued": true,
+      "minter": null,
+      "keyLook": "Key 3, Iron Leaf (pending)",
+      "source": {
+        "path": "estates/README.md",
+        "line": 29,
+        "sha256": "e7d0c1f63ff89aca646dd173d6e029d476618bd054dfb4bdad72692c16f8c0e4"
+      }
+    }
+  ],
+  "ledger": {
+    "leaf": {
+      "pin": {
+        "label": "SIMULATION / NOT DEPLOYED",
+        "pinnedSupply": 0,
+        "pinEngaged": true,
+        "mintPaused": true,
+        "deployed": false,
+        "keeperPlansToMint": false,
+        "source": {
+          "path": "leaf/mint/pin.json",
+          "line": 4,
+          "sha256": "7016b1e9fe94f5356ef9411016919b860b1ffd1b3473c93eb3a284a156e1ae20"
+        }
+      },
+      "holdings": {
+        "total": 0,
+        "entries": 0,
+        "source": {
+          "path": "estates/holdings/book.json",
+          "line": 2,
+          "sha256": "48f1e151cb4d11336f7ae4b3ca682d13e848a646d21e0c06861a4a137af4aedf"
+        },
+        "bookSource": {
+          "path": "estates/holdings/book.json",
+          "line": 254,
+          "sha256": "5a2cb9e9ab93f63f783d7c7b1197a89abd81e64fd4c47839254c3b49c5a6e008"
+        }
+      },
+      "estatesTotal": {
+        "text": "Leaf total: 0. […]",
+        "source": {
+          "path": "estates/README.md",
+          "line": 11,
+          "sha256": "cf8ced389e41f02db145aa94eb4d30f97b70eaa832c994cf2b004c5a1e91d605"
+        }
+      }
+    },
+    "chit": {
+      "books": [
+        {
+          "eId": "E-0001",
+          "status": "active",
+          "leaf": 0,
+          "entries": [],
+          "source": {
+            "path": "estates/books/E-0001/ticket.md",
+            "line": 8,
+            "sha256": "bb1745b539fb0029a058b54079ce4bdb8dc080f8acc24c3723abfae98a4f35bf"
+          }
+        },
+        {
+          "eId": "E-0002",
+          "status": "active",
+          "leaf": 0,
+          "entries": [],
+          "source": {
+            "path": "estates/books/E-0002/ticket.md",
+            "line": 8,
+            "sha256": "bb1745b539fb0029a058b54079ce4bdb8dc080f8acc24c3723abfae98a4f35bf"
+          }
+        },
+        {
+          "eId": "E-0003",
+          "status": "active",
+          "leaf": 0,
+          "entries": [],
+          "source": {
+            "path": "estates/books/E-0003/ticket.md",
+            "line": 8,
+            "sha256": "bb1745b539fb0029a058b54079ce4bdb8dc080f8acc24c3723abfae98a4f35bf"
+          }
+        },
+        {
+          "eId": "E-0004",
+          "status": "active",
+          "leaf": 0,
+          "entries": [],
+          "source": {
+            "path": "estates/books/E-0004/ticket.md",
+            "line": 8,
+            "sha256": "bb1745b539fb0029a058b54079ce4bdb8dc080f8acc24c3723abfae98a4f35bf"
+          }
+        },
+        {
+          "eId": "E-0005",
+          "status": "active",
+          "leaf": 0,
+          "entries": [],
+          "source": {
+            "path": "estates/books/E-0005/ticket.md",
+            "line": 8,
+            "sha256": "bb1745b539fb0029a058b54079ce4bdb8dc080f8acc24c3723abfae98a4f35bf"
+          }
+        },
+        {
+          "eId": "E-0006",
+          "status": "active",
+          "leaf": 0,
+          "entries": [],
+          "source": {
+            "path": "estates/books/E-0006/ticket.md",
+            "line": 8,
+            "sha256": "bb1745b539fb0029a058b54079ce4bdb8dc080f8acc24c3723abfae98a4f35bf"
+          }
+        },
+        {
+          "eId": "E-0007",
+          "status": "active",
+          "leaf": 0,
+          "entries": [],
+          "source": {
+            "path": "estates/books/E-0007/ticket.md",
+            "line": 8,
+            "sha256": "bb1745b539fb0029a058b54079ce4bdb8dc080f8acc24c3723abfae98a4f35bf"
+          }
+        },
+        {
+          "eId": "E-0008",
+          "status": "active",
+          "leaf": 0,
+          "entries": [],
+          "source": {
+            "path": "estates/books/E-0008/ticket.md",
+            "line": 8,
+            "sha256": "bb1745b539fb0029a058b54079ce4bdb8dc080f8acc24c3723abfae98a4f35bf"
+          }
+        }
+      ],
+      "holdingsEntries": 0,
+      "holdingsSource": {
+        "path": "estates/holdings/book.json",
+        "line": 253,
+        "sha256": "e6b22c27a4a4604713c6f2cce2763af71ebf843e5dc6eb98365345d5e9b4e8c9"
+      },
+      "separateBook": {
+        "named": "CHIT_LEDGER.md",
+        "status": "absent"
+      }
+    },
+    "established": 8,
+    "tieOut": {
+      "text": "Tie-out: 8 + 0 + 134 = 142.",
+      "source": {
+        "path": "estates/README.md",
+        "line": 7,
+        "sha256": "e5e509115081a16bcdecd68ab6753ad66d234d0e8b8fcee48e307e312f64b671"
+      }
+    }
+  },
+  "map": {
+    "status": "PROPOSED",
+    "title": "Backup map",
+    "fireMark": "🔥",
+    "fireSeatCap": 142,
+    "wallRadius": 100,
+    "rings": [
+      {
+        "id": "ring-0",
+        "name": "top ring",
+        "radius": 16,
+        "capacity": 1
+      },
+      {
+        "id": "ring-1",
+        "name": "upper close",
+        "radius": 28,
+        "capacity": 10
+      },
+      {
+        "id": "ring-2",
+        "name": "high terrace",
+        "radius": 40,
+        "capacity": 16
+      },
+      {
+        "id": "ring-3",
+        "name": "mid terrace",
+        "radius": 52,
+        "capacity": 22
+      },
+      {
+        "id": "ring-4",
+        "name": "low terrace",
+        "radius": 64,
+        "capacity": 28
+      },
+      {
+        "id": "ring-5",
+        "name": "rampart walk",
+        "radius": 76,
+        "capacity": 34
+      },
+      {
+        "id": "ring-6",
+        "name": "wall terrace",
+        "radius": 88,
+        "capacity": 40
+      }
+    ],
+    "plots": [
+      {
+        "id": 0,
+        "eId": "E-0000",
+        "ring": "ring-0",
+        "index": 0,
+        "fire": false,
+        "label": "the state's estate"
+      },
+      {
+        "id": 1,
+        "eId": "E-0001",
+        "ring": "ring-1",
+        "index": 0,
+        "fire": true,
+        "label": "plot 1"
+      },
+      {
+        "id": 2,
+        "eId": "E-0002",
+        "ring": "ring-1",
+        "index": 1,
+        "fire": true,
+        "label": "the Keeper's household estate"
+      },
+      {
+        "id": 3,
+        "eId": "E-0003",
+        "ring": "ring-1",
+        "index": 2,
+        "fire": true,
+        "label": "plot 3"
+      },
+      {
+        "id": 4,
+        "eId": "E-0004",
+        "ring": "ring-1",
+        "index": 3,
+        "fire": true,
+        "label": "plot 4"
+      },
+      {
+        "id": 5,
+        "eId": "E-0005",
+        "ring": "ring-1",
+        "index": 4,
+        "fire": true,
+        "label": "plot 5"
+      },
+      {
+        "id": 6,
+        "eId": "E-0006",
+        "ring": "ring-1",
+        "index": 5,
+        "fire": true,
+        "label": "plot 6"
+      },
+      {
+        "id": 7,
+        "eId": "E-0007",
+        "ring": "ring-1",
+        "index": 6,
+        "fire": true,
+        "label": "plot 7"
+      },
+      {
+        "id": 8,
+        "eId": "E-0008",
+        "ring": "ring-1",
+        "index": 7,
+        "fire": true,
+        "label": "plot 8"
+      }
+    ],
+    "source": {
+      "path": "content/island/mont-saint-michel.ember.json",
+      "line": 14,
+      "sha256": "e3e65ebcbf1afd8f72cbf8b3169e299ae8bb7166beeca0dc0e0c0c296ce7da58"
+    }
+  },
+  "sources": {
+    "named": [
+      {
+        "name": "HISTORY.md",
+        "holds": "the Chronicle wall",
+        "status": "read",
+        "path": "docs/world/HISTORY.md",
+        "looked": [
+          "HISTORY.md",
+          "docs/world/HISTORY.md"
+        ]
+      },
+      {
+        "name": "CUSTOMS.md",
+        "holds": "proclaimed customs and manners",
+        "status": "read",
+        "path": "docs/world/CUSTOMS.md",
+        "looked": [
+          "CUSTOMS.md",
+          "docs/world/CUSTOMS.md"
+        ]
+      },
+      {
+        "name": "CUSTOMS_CHANGELOG.md",
+        "holds": "customs and manners replaced or removed",
+        "status": "absent",
+        "path": null,
+        "looked": [
+          "CUSTOMS_CHANGELOG.md",
+          "docs/world/CUSTOMS_CHANGELOG.md"
+        ]
+      },
+      {
+        "name": "NUMBERING.md",
+        "holds": "the numbers of decrees, customs, and manners",
+        "status": "absent",
+        "path": null,
+        "looked": [
+          "NUMBERING.md",
+          "docs/world/NUMBERING.md"
+        ]
+      },
+      {
+        "name": "CHIT_LEDGER.md",
+        "holds": "the standing chit ledger",
+        "status": "absent",
+        "path": null,
+        "looked": [
+          "CHIT_LEDGER.md",
+          "docs/world/CHIT_LEDGER.md"
+        ]
+      }
+    ],
+    "files": [
+      {
+        "path": "content/customs-stone.json",
+        "use": "the carved one-line customs",
+        "sha256": "ba0f76465c113c2dd54a835eb9065a3d49a7bd78531c16812035b1d9ae1eb69e",
+        "bytes": 803,
+        "lines": 20
+      },
+      {
+        "path": "content/island/mont-saint-michel.ember.json",
+        "use": "the rings and plots of the backup map",
+        "sha256": "bb0af9a3b37213f263aac25ad7daf248a2d33c7db7885eaf2b4267316bba388c",
+        "bytes": 6178,
+        "lines": 286
+      },
+      {
+        "path": "content/seats.json",
+        "use": "seat titles to stand in for names, and the count of held and open seats",
+        "sha256": "7568fc4591f9f7b0d4f6120ca32bfd76f7bce5490d2ed2837c9190c6c7f85381",
+        "bytes": 15743,
+        "lines": 915,
+        "withholdOnly": true
+      },
+      {
+        "path": "docs/world/CUSTOMS.md",
+        "use": "proclaimed customs and manners",
+        "sha256": "0edba72d1dcfcef8cfe7ef11ad9efc7c4084fb19b5aa1a06249743230d018878",
+        "bytes": 29454,
+        "lines": 429,
+        "named": "CUSTOMS.md"
+      },
+      {
+        "path": "docs/world/ESTATES_README.md",
+        "use": "the first proposed estates structure",
+        "sha256": "ddf0a628b601dbbef86499e7fe18e82894468990af382f08df2a8191f27f219b",
+        "bytes": 2131,
+        "lines": 22
+      },
+      {
+        "path": "docs/world/HISTORY.md",
+        "use": "the Chronicle wall",
+        "sha256": "97a24cada6f3fee55f1e49a5dab755694ba28971b63a3b92c679e7269702da51",
+        "bytes": 15851,
+        "lines": 59,
+        "named": "HISTORY.md"
+      },
+      {
+        "path": "docs/world/LUNCH_SCROLLS_DRAFT.md",
+        "use": "one line that mentions a first decree",
+        "sha256": "f0ca811d542350e38afc2838688bcb5e38dee2261a7e620bc01f741eeb0f2639",
+        "bytes": 2591,
+        "lines": 33
+      },
+      {
+        "path": "docs/world/citizen_ember_lantern.md",
+        "use": "one dated line on the Codes",
+        "sha256": "af7716dc721d162144eccb9d8059a0829a575f8bd847acc22f1a39a7fcb2da10",
+        "bytes": 3818,
+        "lines": 53
+      },
+      {
+        "path": "estates/PETS.md",
+        "use": "one line that cites a custom by number",
+        "sha256": "e961fd15cbdea99c0d9098c4593a56ba725f4a9a73c88ebaaedb413e2479dbba",
+        "bytes": 2703,
+        "lines": 41
+      },
+      {
+        "path": "estates/README.md",
+        "use": "the issued estates and the tie-out",
+        "sha256": "05dad92a6632ec0c9c36f84a459b51b1cb1fbcede895a4d5a21262fa443ad935",
+        "bytes": 2250,
+        "lines": 31
+      },
+      {
+        "path": "estates/books/E-0001/ticket.md",
+        "use": "the 🎫 book of one estate",
+        "sha256": "1c331b7fb8655b85d04a635e87ee8457b51d3b1d5fc9aeeb9a025c39a78730e7",
+        "bytes": 116,
+        "lines": 8
+      },
+      {
+        "path": "estates/books/E-0002/ticket.md",
+        "use": "the 🎫 book of one estate",
+        "sha256": "a893f34cfe144f9c888807ed6f0b17334eed4fc0bfdd234dc4f98e40d45c9d2e",
+        "bytes": 126,
+        "lines": 8
+      },
+      {
+        "path": "estates/books/E-0003/ticket.md",
+        "use": "the 🎫 book of one estate",
+        "sha256": "dd6cb10b5458e90fecd8398dfd3ad9580cd9abe389512878e6f493ac088e1b02",
+        "bytes": 103,
+        "lines": 8
+      },
+      {
+        "path": "estates/books/E-0004/ticket.md",
+        "use": "the 🎫 book of one estate",
+        "sha256": "28643929e21e9f2a4e6f6eff2d17c4c035c080fd97f82d6ac6a453ea5432da01",
+        "bytes": 103,
+        "lines": 8
+      },
+      {
+        "path": "estates/books/E-0005/ticket.md",
+        "use": "the 🎫 book of one estate",
+        "sha256": "3a0004f16b46dfb3a6892f32cb6491e9349af2249744cfa8a76dd8de5851e989",
+        "bytes": 103,
+        "lines": 8
+      },
+      {
+        "path": "estates/books/E-0006/ticket.md",
+        "use": "the 🎫 book of one estate",
+        "sha256": "bab5f5fd50c20df318e4f925849fab9623bd09476b52e76ca584127573e19bfa",
+        "bytes": 102,
+        "lines": 8
+      },
+      {
+        "path": "estates/books/E-0007/ticket.md",
+        "use": "the 🎫 book of one estate",
+        "sha256": "1c009d1a67d5a4a0402cfe6abb39a735ccda20365ed2e6fcde8cc5d6d4b09a8d",
+        "bytes": 106,
+        "lines": 8
+      },
+      {
+        "path": "estates/books/E-0008/ticket.md",
+        "use": "the 🎫 book of one estate",
+        "sha256": "aff432e881b185dd5846bf74a1055d42f6cb97837ef0c28debdb164ae87cc76f",
+        "bytes": 103,
+        "lines": 8
+      },
+      {
+        "path": "estates/charter/CHARTER_v8.md",
+        "use": "the sealed decree of 15 November 2026",
+        "sha256": "7fea5232ab976a51d90af0a2df10422f80b07d18ed78a9a6576ffba41c5667c2",
+        "bytes": 151648,
+        "lines": 781
+      },
+      {
+        "path": "estates/charter/CHARTER_v9.md",
+        "use": "the dated lines sealed 18 November 2026",
+        "sha256": "559635651fd85522ee2c64b93a871b9dc9b11711d37da9ff0cb28250ac840c83",
+        "bytes": 5982,
+        "lines": 21
+      },
+      {
+        "path": "estates/holdings/book.json",
+        "use": "the holdings book totals",
+        "sha256": "d64e1112737b36226c296c572452df2481042bf744a40e6f767d26b747f944d9",
+        "bytes": 6643,
+        "lines": 255
+      },
+      {
+        "path": "estates/issuance/RULING_KEY_PENDING_2026-11-16.md",
+        "use": "a dated ruling",
+        "sha256": "bc84d5501a8b2789c6e23c5047e8589ac40ec30e443194132cf5cb70b418c309",
+        "bytes": 459,
+        "lines": 5
+      },
+      {
+        "path": "estates/issuance/RULING_SEALS_AND_BOOKS_2026-11-16.md",
+        "use": "a dated ruling",
+        "sha256": "fcc0f56b5ebc7059f7dd92baa3a15d7c7dc2353c7bb77544b216f702a0bf83d8",
+        "bytes": 699,
+        "lines": 11
+      },
+      {
+        "path": "estates/pets.json",
+        "use": "familiar names to withhold",
+        "sha256": "6fc4cb26805c75912b3a4081368bcaeeec1c38a1aa27b0510690057f9e0cfe9f",
+        "bytes": 2360,
+        "lines": 83,
+        "withholdOnly": true
+      },
+      {
+        "path": "gatekeeper/CLOCK.md",
+        "use": "the solstice instant, the countdown rule, and the season table",
+        "sha256": "e2e3a36690588ce160bf76adb03be17703b9e8f023a37dac262f2284021fc4e8",
+        "bytes": 2309,
+        "lines": 36
+      },
+      {
+        "path": "leaf/mint/pin.json",
+        "use": "the Leaf pin",
+        "sha256": "c5fa255f4c72c080c9f633084dcab962e39b75aaa7a683b540ee6f769bf7d343",
+        "bytes": 700,
+        "lines": 24
+      },
+      {
+        "path": "rules/CHANGELOG.md",
+        "use": "dated changes to the rules list",
+        "sha256": "2673cca0affb33f89556d75e9a9f1045bfad17c4b779093b60c6ed58cdf6494e",
+        "bytes": 1727,
+        "lines": 13
+      },
+      {
+        "path": "rules/README.md",
+        "use": "the number Charter v9 is cited by",
+        "sha256": "a0a518d9ad529a241c476d67a1e9ba4ca5b09738a38d92b9c5e63c7c250a9eab",
+        "bytes": 2216,
+        "lines": 24
+      },
+      {
+        "path": "rules/rules.mjs",
+        "use": "rules as data, with the number each one cites",
+        "sha256": "35036c942335812ff958cb8670170398c7bc57eefaff0d0a3b6f31cda3f9b1bf",
+        "bytes": 17706,
+        "lines": 361
+      }
+    ],
+    "fingerprint": "0fcd352ad4e84e467d925809f7f4c69e99dd4187f047dbce8e5e23d242da81b5"
+  },
+  "cleanRoom": {
+    "status": "PASS",
+    "checks": [
+      {
+        "id": "inputs-listed",
+        "status": "pass",
+        "says": "every file read is on the list this build may read"
+      },
+      {
+        "id": "inputs-tracked",
+        "status": "pass",
+        "says": "every file read is tracked in the repository, when the shelf is a git checkout"
+      },
+      {
+        "id": "no-withheld-passage",
+        "status": "pass",
+        "says": "the founding history is not carried"
+      },
+      {
+        "id": "no-being-name",
+        "status": "pass",
+        "says": "no being on the roll is named"
+      },
+      {
+        "id": "no-legal-name",
+        "status": "pass",
+        "says": "no part of a legal name is carried"
+      },
+      {
+        "id": "no-pet-name",
+        "status": "pass",
+        "says": "no pet or familiar is named"
+      },
+      {
+        "id": "no-withheld-name",
+        "status": "pass",
+        "says": "no other withheld name is carried"
+      },
+      {
+        "id": "no-mail",
+        "status": "pass",
+        "says": "no mail address"
+      },
+      {
+        "id": "no-phone",
+        "status": "pass",
+        "says": "no phone pattern"
+      },
+      {
+        "id": "no-street",
+        "status": "pass",
+        "says": "no street pattern"
+      },
+      {
+        "id": "no-zone-city",
+        "status": "pass",
+        "says": "no place name from a zone database"
+      },
+      {
+        "id": "no-secret",
+        "status": "pass",
+        "says": "no secret pattern"
+      },
+      {
+        "id": "no-home-path",
+        "status": "pass",
+        "says": "no home-directory path"
+      },
+      {
+        "id": "no-sealed-path",
+        "status": "pass",
+        "says": "no sealed-shelf path"
+      },
+      {
+        "id": "no-trailer",
+        "status": "pass",
+        "says": "no co-author trailer"
+      },
+      {
+        "id": "no-outside-address",
+        "status": "pass",
+        "says": "no address outside this folder"
+      }
+    ]
+  }
+}

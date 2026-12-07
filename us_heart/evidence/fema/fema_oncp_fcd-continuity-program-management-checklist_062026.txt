@@ -1,0 +1,1191 @@
+Continuity Program
+Management Checklists
+An Implementation Tool for Federal Continuity
+Directive: Federal Executive Branch Continuity
+Program Management Requirements
+June 2026
+Continuity Program Management Checklists
+
+
+
+
+                                      This page intentionally left blank
+Continuity Program Management Checklists
+
+
+Table of Contents
+     1.   Background .............................................................................................................................1
+          1.1.       Purpose ............................................................................................................................ 1
+          1.2.       Policy ................................................................................................................................ 1
+          1.3.       Point of Contact ............................................................................................................... 2
+     2.   Checklists ................................................................................................................................3
+          2.1.       Handling (Section 2)........................................................................................................ 3
+                     2.1.1.      Operations Security (Section 2.2) ................................................................................. 3
+
+          2.2.       Continuity Roles, Coordination, and Collaboration (Section 5) .................................... 3
+                     2.2.1.      Roles and Positions (Section 5.1) ................................................................................. 3
+
+          2.3.       Essential Functions (Section 6) ...................................................................................... 4
+          2.4.       Programs and Plans (Section 7) ..................................................................................... 4
+                     2.4.1.      Program Management (Section 7.1.1) ......................................................................... 4
+                     2.4.2.      Continuity Plan Activation (Section 7.2) ..................................................................... 10
+                     2.4.3.      Continuity Operations (Section 7.3) ............................................................................ 11
+                     2.4.4.      Establishing a New Normal (Section 7.4) ................................................................... 12
+
+          2.5.       Reconstitution (Section 8) ........................................................................................... 12
+          2.6.       Staff and Organization (Annex A)................................................................................. 14
+                     2.6.1.      Roles, Responsibilities, and Integration (Section A.1) ............................................... 14
+                     2.6.2.      Orders of Succession (Annex A.2) ............................................................................... 15
+                     2.6.3.      Delegations of Authority (Annex A.3) .......................................................................... 15
+                     2.6.4.      Organizational Personnel (Annex A.4) ........................................................................ 16
+
+          2.7.       Equipment and Systems (Annex B) ............................................................................. 18
+                     2.7.1.      Equipment and Resources (Annex B.1) ...................................................................... 18
+                     2.7.2.      Communications (Annex B.2) ...................................................................................... 18
+
+          2.8.       Information and Date (Annex C) .................................................................................. 19
+                     2.8.1.      Information and Data Secuirty (Annex C.1) ................................................................ 19
+                     2.8.2.      Essential Records (Annex C.2) .................................................................................... 19
+
+          2.9.       Sites (Annex D) ............................................................................................................. 21
+                     2.9.1.      Alternate Sites (Annex D.1) ......................................................................................... 21
+                     2.9.2.      Telework and Remote Work Flexiblity (Annex D.2) .................................................... 23
+
+
+
+
+                                                                                                                                                             i
+Continuity Program Management Checklists
+
+
+
+1.      Background
+1.1.      Purpose
+This document, Continuity Program Management Checklists, is a tool supporting Federal Continuity
+Directive (FCD): Federal Executive Branch Continuity Program Management Requirements. It is
+designed to help executive department and agency Leadership, Continuity Coordinators, and Mission
+Owners apply the requirements and standards of the FCD to their organization, ensuring resilience
+and the continued performance of essential functions and services under all conditions.
+
+These checklists summarize the requirements and key recommendations in the FCD and provide
+step by step recommendations for efficient implementation. This streamlined checklist format is
+designed to help an organization record and monitor its compliance with National Continuity Policy
+and the FCD. Accordingly, each checklist begins by identifying the corresponding section in the FCD
+to which it applies.
+
+
+1.2.      Policy
+Presidential Policy Directive 40 (PPD-40), National Continuity Policy, outlines the overarching
+continuity requirements for the Federal Executive Branch and directs the Secretary of Homeland
+Security, through the FEMA Administrator, to develop and publish FCDs and to coordinate the
+implementation of continuity activities among Federal Executive Branch organizations. This
+document, Continuity Program Management Checklists, directly supports interagency
+implementation of the FCDs.
+
+
+
+
+                                Figure 1: Continuity Planning Framework
+
+
+
+
+                                                                                                      1
+Continuity Program Management Checklists
+
+
+
+
+            Using the Checklists
+
+   This resource is not a stand-alone document; rather, it should be used in tandem with FCD:
+   Federal Executive Branch Continuity Program Management Requirements. Continuity
+   personnel may refer to it when building and reviewing organizational continuity programs. It is
+   also not a replacement for the Federal Continuity Assessment Tools (FCATs) or other FEMA
+   Office of National Continuity Programs (ONCP) reporting requirements, which remain.
+
+
+1.3.      Point of Contact
+For assistance with the information contained in this tool, please contact FEMA ONCP at FEMA-
+NationalContinuity@fema.dhs.gov.
+
+
+
+
+                                                                                                     2
+Continuity Program Management Checklists
+
+
+
+2.       Checklists
+These checklists were distilled from FCD: Federal Executive Branch Continuity Program
+Requirements. Following each heading is the corresponding section number and/or letter in the FCD.
+
+
+2.1.      Handling (Section 2)
+
+2.1.1.    OPERATIONS SECURITY (SECTION 2.2)
+
+Table 1: Operations Security
+ Requirements and Standards
+  Protect continuity plan and program information in accordance with National Security
+    Presidential Memorandum/NSPM-28, National Operations Security Program.
+
+
+2.2.      Continuity Roles, Coordination, and Collaboration (Section 5)
+
+2.2.1.    ROLES AND POSITIONS (SECTION 5.1)
+
+Table 2: Roles and Positions
+ Requirements and Standards
+  Appoint a Continuity Coordinator who ensures continuity capabilities in the organization
+    and provides recommendations for continuity policy. The Continuity Coordinator must,
+    among other requirements:
+           Represent the organization on the Continuity Advisory Group;
+           Coordinate across the Federal Executive Branch to understand the
+            interdependencies of the organization’s Primary Mission Essential Functions
+            (PMEFs) and Mission Essential Functions (MEFs); and
+           Ensure continuity requirements are integrated into the organization’s strategic
+            planning or budget submission processes.
+  Designate a Continuity Program Manager responsible for managing day-to-day
+   continuity programs and reporting to the Continuity Coordinator on all continuity
+   program activities.
+  Identify Mission Owners accountable for performing each essential function. Mission
+   Owners must, among other requirements:
+           Lead the business process analysis, risk assessment/business impact analysis,
+            and ongoing risk mitigation efforts for their essential function, as established in
+            FCD: Federal Executive Branch Essential Functions Risk Identification and
+            Management;
+           Ensure that continuity requirements are integrated into the strategic planning,
+            operational planning, and budgeting processes for each of their accountable
+            essential functions;
+
+
+
+                                                                                                  3
+Continuity Program Management Checklists
+
+
+ Requirements and Standards
+         Support organization-wide continuity planning and preparedness initiatives;
+           Identify and communicate to the Continuity Coordinator and/or Continuity
+            Program Manager any needs for technical assistance, organization-level risk
+            mitigation initiatives, or other support; and
+           Designate specific, pre-identified personnel, including continuity personnel, who
+            mobilize to continue the performance of essential functions.
+
+
+2.3.      Essential Functions (Section 6)
+Table 3: Essential Functions
+ Requirements and Standards
+  Identify organization essential functions and analyze the resources and processes
+    needed to perform them.
+  Identify the risks to essential functions and decide how best to mitigate them.
+
+
+2.4.      Programs and Plans (Section 7)
+
+2.4.1.    PROGRAM MANAGEMENT (SECTION 7.1.1)
+
+Table 4: Program Requirements
+ Requirements and Standards
+  Standardize a continuity program management process that supports continuity
+    program requirements and accounts for:
+           Identifying the processes, resources, and dependencies that support essential
+            functions and activities;
+           Managing risk, including identifying and assessing potential threats and
+            hazards as well as their associated impacts;
+           Determining acceptable levels of risk and required mitigation resources and
+            funding requirements;
+           Assessing and validate continuity policies, plans, procedures, and operational
+            capabilities through evaluations;
+           Training personnel required to support the continued performance of essential
+            functions;
+           Documenting plan effectiveness during tests, exercises, and real-world events
+            by conducting after-action reviews and implementing corrective action efforts
+            that address gaps and shortfalls in plan execution; and
+           Incorporating continuity options as a fundamental part of day-to-day operations.
+
+
+
+
+                                                                                                4
+Continuity Program Management Checklists
+
+
+Table 5: Program Management
+ Requirements and Standards
+  Develop continuity planning, programming, budgeting, and execution procedures and
+    documentation that include:
+           Multi-year (three to five years) goals, objectives, and leadership guidance for the
+            maintenance and continuous improvement of the program;
+           A project plan with associated dates and milestones as well as resource and
+            funding considerations;
+           Procedures to regularly monitor and report progress along with how
+            accomplishments are assessed;
+           Potential program implementation issues, concerns, and obstacles, as well as a
+            remediation strategy;
+           Planning, training, evaluation, corrective action, and continuous improvement
+            milestones and activities;
+           Metrics to monitor the specific tasks that need to be accomplished to ensure
+            the program remains viable and successful;
+           Acquisitions or investments necessary for staff, equipment and systems,
+            information and data, and site construction or maintenance projects;
+           Operating expenses to meet the multi-year goals outlined in the Multi-Year
+            Strategic Plan (MYSP);
+           Investments in strategies that mitigate challenges, threats, and hazards and
+            aim to close gaps and address vulnerabilities;
+           Office of Management and Budget (OMB) statutory requirements and
+            administrative priorities when assessing the critical continuity resources;
+           Funding requirements to accomplish continuity program goals, objectives, and
+            tasks;
+           Funding necessary for sufficient staff and organization, equipment and systems,
+            and information and data necessary to support operations from the
+            organization’s alternate site or another directed work location;
+           Emergency procurement of equipment, supplies, services, and personnel to
+            support continuity operations;
+  Create contracts and memoranda of understanding/memoranda of agreement
+   (MOUs/MOAs), as applicable, to ensure the continued performance of essential
+   functions during a disruption to normal operations for a minimum of 30 days or until
+   normal operations are resumed.
+  Involve each part of the organization in the budgeting effort.
+  Engage leaders at the Secretary and Deputy Secretary (or equivalent) levels directly in
+   the budgeting process.
+  Integrate continuity programs into strategic plan objectives, performance metrics, and
+   funding.
+  Measure appropriated funds versus the organization’s projected costs.
+
+
+
+                                                                                                  5
+Continuity Program Management Checklists
+
+
+ Requirements and Standards
+  Identify tolerable downtimes and acceptable degradation levels.
+  Maintain a continuous improvement process that evaluates relevant
+   programs/subprograms, reviews planned activities for the current fiscal year, and
+   recommends resource allocation for the upcoming fiscal year.
+  Identify multiple options for the seamless continued performance of essential functions
+   as the situation, mission, and functions require.
+
+Table 6: Continuity Planning
+ Requirements and Standards
+  Develop a continuity plan that includes:
+           Activities required within the four phases of continuity—Readiness and
+            Preparedness, Activation, Continuity Operations, and Establishing a New
+            Normal;
+           A process for attaining and reporting the organization’s operational capability,
+            reflecting the status of headquarters (HQ) and other facilities, such as regional
+            or field offices, where PMEFs and MEFs are performed;
+           A process for determining the organization’s operational status and continuity
+            decision-making protocols. Organizations must establish internal procedures for
+            executing changes to directed Readiness Levels, as appropriate;
+           Triggers for activation and a decision matrix for activation with warning and
+            without warning during duty and non-duty hours;
+           A process or methodology to ensure operations can be sustained within
+            tolerable downtimes or degradation levels for a minimum of 30 days following a
+            disruption to normal operations or until normal operations are resumed. This
+            includes planning for the challenges posed by disruptions to normal operations
+            that extend past 30 days;
+           Detailed processes and procedures for the use of continuity options following a
+            disruption to normal operations, including:
+               Activating alternate sites;
+               Activating personnel designated to relocate;
+               Transitioning responsibilities to the personnel designated to accept the
+                organization’s devolution; and
+               Using other methods (e.g., emergency telework, rebalancing work across
+                distributed operations sites, or any mix of both relocation and devolution).
+           A summary of the organization’s essential functions;
+           Documentation of continuity capabilities and operations, including emergency
+            budgeting and acquisition, orders of succession, delegations of authority,
+            organization-level continuity options (including the use of primary, distributed,
+            alternate, and devolution sites), communications, essential records, personnel,
+            and program roles and responsibilities;
+           Approval and a signature from the Organization Head or deputy; and
+
+
+                                                                                                6
+Continuity Program Management Checklists
+
+
+ Requirements and Standards
+         A requirement to review the continuity plan annually and update as required
+          and document the name, position title, and contact information of the senior-
+          most person and an alternate who conducted the review.
+
+Table 7: Steady-State Readiness Reporting
+ Requirements and Standards
+  Submit Quick Look reports and Continuity Status Reports (CSRs):
+           Monthly;
+           For exercises that include reporting activities or the occurrence of real-world
+            events;
+           Upon a directed change in the Readiness Level; and
+           During incidents that might trigger partial or full activation of the organization’s
+            continuity plans and related continuity options.
+
+Table 8: Continuity Training
+ Requirements and Standards
+  Incorporate continuity requirements into an organization-wide training program that
+    include:
+           Training to enhance readiness and ensure understanding of continuity plans,
+            processes, and procedures;
+           Annual continuity awareness briefings for the entire workforce, and new
+            personnel as they onboard;
+           Annual training on roles and responsibilities for all continuity personnel who are
+            assigned to activate, support, and/or sustain essential functions and essential
+            supporting activities including:
+               Individual-level training on their position-specific responsibilities and tasks
+                and the use of continuity capabilities such as contingency communications
+                equipment, alternate sites, and access to backup records;
+               Organizational continuity plans that involve using or relocating to alternate
+                sites or other work arrangements, such as telework;
+               Reconstitution plans and procedures to resume normal operations at a
+                primary operating facility, a temporary location, or a replacement primary
+                operating facility;
+               Communications and information technology (IT) system planning necessary
+                to support or sustain continuity operations; and
+               Procedures to identify, protect, and make available the electronic and hard
+                copy essential records, documents, references, and records; information
+                systems; and data management software and equipment (including
+                classified and other sensitive data) needed to support or sustain continuity
+                operations.
+
+
+
+                                                                                                   7
+Continuity Program Management Checklists
+
+
+ Requirements and Standards
+         Annual training for the organization’s leadership on relevant threats and
+          hazards, essential functions, succession, continuity communications, and
+          deployment requirements;
+           Annual training for all organizational and subcomponent personnel designated
+            within the organization’s orders of succession or other key positions who
+            assume the authority and responsibility of the organization’s leadership if that
+            leadership is incapacitated or becomes otherwise unavailable during a
+            continuity activation; and
+           Annual training for those officials listed in the delegations of authority on all pre-
+            delegated authorities, including limitations, conditions, and restrictions that
+            have been delegated.
+
+Table 9: Continuity Training Management
+ Requirements and Standards
+  Review training completion metrics and learner feedback to evaluate if training
+    improvements are needed.
+  Assess the effectiveness of training through evaluation of exercises and real-world
+   event reporting to determine if learning outcomes have been achieved or if more
+   training is necessary.
+  Document all training events, including the date of the event, participants, and
+   outcomes. During biennial (every two years) organizational assessments,
+   documentation must be made available to FEMA evaluators.
+  Incorporate threats, hazards, and vulnerabilities identified through organizational risk
+   assessments into continuity training.
+  Conduct and document a debriefing or hot wash after training events. This may take the
+   form of a survey to allow participants the opportunity to identify strengths and
+   weaknesses in materials and to recommend revisions to the organization’s training and
+   continuity plans.
+
+Table 10: Continuity Evaluation
+ Requirements and Standards
+  All personnel assigned to perform or support a PMEF annually validate that all required
+    capabilities are accessible and operational from an alternate site, devolution site,
+    and/or other location to which they are assigned in continuity plans and procedures.
+  Conduct an annual exercise for each PMEF and biennial exercise for each MEF that
+   validates the ability to sustain performance of the essential function using one or more
+   continuity options established in organization plan(s). As part of these exercises, the
+   organization must:
+           Confirm that the personnel designated to perform or support the essential
+            function have the necessary authorities, training, and other resources required
+            to perform their duties under the organization’s continuity plans and
+            procedures;
+
+
+
+                                                                                                     8
+Continuity Program Management Checklists
+
+
+ Requirements and Standards
+         Test and validate the equipment and systems required to perform the function,
+          including intra- and interagency communications capabilities;
+           Verify that the relevant site, data, and information resources required to
+            perform and support the essential function are sufficient and accessible; and
+           Document exercise findings in an After-Action Report (AAR). The AAR must be
+            validated by the Continuity Coordinator and the Mission Owner(s) of each
+            essential function addressed in the exercise, and the AAR must be made
+            available to FEMA ONCP.
+  Conduct an annual exercise to validate the ability to sustain command and control of
+   the organization using one or more continuity options established in its plan(s).
+           Exercise requirements may be combined with and/or accomplished in
+            conjunction with a FEMA National Continuity Exercise. When participating in a
+            FEMA National Continuity Exercise:
+               Provide evaluators, data collectors, facilitators, controllers, and other
+                required exercise personnel, as requested;
+               Develop scenario content and injects that enable participants to perform
+                essential functions; and
+               Evaluate the exercise (consistent with the exercise’s evaluation plan) and
+                submit findings for inclusion in the overall Eagle Horizon AAR/Improvement
+                Plan.
+  Document all continuity exercises, including the date and outcomes of the event.
+   During biennial organizational assessments, documentation—including exercise plans,
+   AARs, and corrective action plans—must be made available to FEMA evaluators.
+  Participate in interagency communications testing activities as established in Office of
+   Science and Technology Policy (OSTP)/OMB Directive D-16-1, Minimum Requirements
+   for Federal Executive Branch Continuity Communications Capabilities;
+  Conduct monthly tests of alert rosters and key partner, stakeholder, and essential
+   function critical point of contact call-down lists
+  Conduct quarterly tests of alert and notification procedures for continuity personnel.
+  Conduct annual tests of recovery strategies (i.e., disaster recovery plans and/or IT
+   contingency plans) for essential records (both classified and unclassified), critical
+   information systems (both classified and unclassified), services, and data.
+  Conduct annual tests of information systems (both classified and unclassified) and
+   access to essential records at alternate sites.
+  Conduct quarterly tests of the internal and external interoperability and viability of
+   primary and contingency communications and IT systems.
+  Conduct annual tests of primary and backup infrastructure systems and services, such
+   as power, water, and fuel, at alternate sites.
+  Conduct annual tests of telework capabilities as outlined in the organization’s continuity
+   plan, including the IT infrastructure required to support telework during a continuity
+   activation.
+
+
+
+
+                                                                                                9
+Continuity Program Management Checklists
+
+
+Table 11: Continuity Evaluation Management
+ Requirements and Standards
+  Document all evaluation events, including the date of the event, participants, and
+    outcomes.
+  Utilize an all-hazards approach to affirm the viability of essential functions using the
+   threats, hazards, and vulnerabilities identified through organizational risk assessments.
+  Maintain a continuous improvement program (CIP) that tracks the implementation of
+   corrective actions identified in post-exercise improvement plans and issues, reporting
+   at least annually to the Continuity Coordinator, Mission Owners, and enterprise risk
+   management stakeholders to inform ongoing organization- and MEF-level risk
+   assessment efforts.
+  Provide FEMA ONCP with FCAT results.
+  Provide documentation of required items and actions to FEMA evaluators, as
+   requested, during biennial organizational assessments.
+
+
+2.4.2.     CONTINUITY PLAN ACTIVATION (SECTION 7.2)
+
+Table 12: Continuity Evaluation Management
+ Requirements and Standards
+  Document continuity plan activation procedures that include:
+           Reviewing, assessing, and deciding whether to activate continuity and/or
+            devolution plans;
+           Alerting and notifying personnel, including continuity personnel, mutual aid
+            partners, staff at alternate or distributed sites, staff at subordinate and HQ
+            organizations, all other employees, and stakeholders;
+           Opening sites;
+           Energizing (turning on or restarting) systems;
+           Relocating, if necessary, to alternate sites;
+           Devolving, if necessary, to devolution sites;
+           Activating remote work/telework procedures;
+           Accounting for continuity personnel and other staff;
+           Receiving personnel;
+           Identifying available organizational leadership;
+           Establishing communications; and
+           Reporting continuity status changes.
+
+
+
+
+                                                                                               10
+Continuity Program Management Checklists
+
+
+2.4.3.    CONTINUITY OPERATIONS (SECTION 7.3)
+
+Table 13: Continuity Operations
+ Requirements and Standards
+  Document continuity of operations procedures and include:
+           Performing essential functions;
+           Continuing to account for personnel, including locating and identifying
+            leadership;
+           Establishing communications with interdependent organizations and other
+            internal and external stakeholders, including the media and the public;
+           Providing guidance to personnel;
+           Coordinating the emergency procurement of equipment, supplies, services, and
+            personnel to support continuity operations;
+           Performing and capturing information from regular hot washes or other
+            continuous improvement activities;
+           Preparing for the reconstitution of the primary site and establishing a new
+            normal; and
+           Reporting continuity status changes, as necessary.
+
+Table 14: Devolution
+ Requirements and Standards
+  Develop a plan for devolution that includes:
+           The transfer of statutory authority and responsibility to other staff and sites
+            when the primary operating staff and/or sites are not available;
+           Both active and passive triggers that initiate the activation and implementation
+            of the devolution plan;
+           How and when direction and control of organizational operations will transfer to
+            and from the devolution site;
+           Resources needed to facilitate an immediate and seamless transfer and
+            continued performance of essential functions to the devolution site;
+           Application of the continuity planning framework factors—Staff and
+            Organization, Equipment and Systems, Information and Data, and Sites—to
+            ensure the performance of essential functions;
+           Mandatory reporting requirements (e.g., CSRs); and
+           Procedures for the transition of responsibilities to personnel at the primary
+            operating facilities upon termination of devolution.
+  Maintain a roster of trained personnel capable of performing devolution operations
+   (Devolution Emergency Response Group (DERG) members). The roster should include
+   not only primary personnel but also enough alternates or backup personnel. Rosters
+   must be updated periodically and include, at a minimum, names, offices, email
+   addresses, and government-issued cell phone numbers.
+
+
+                                                                                               11
+Continuity Program Management Checklists
+
+
+ Requirements and Standards
+  Provide annual training on the roles and responsibilities for personnel, including host or
+    contractor personnel, who are assigned to activate, support, and sustain devolution
+    operations. Training must include:
+           Organizational devolution plan processes and procedures;
+           Communications and IT systems that will be used during devolution operations;
+           Identification, protection, and availability of electronic and hard copy
+            documents, references, records, information systems, and data management
+            software and equipment (including classified and other sensitive data) needed
+            to support devolved essential functions during devolution operations; and
+           A process for how the organization identifies and conducts its essential
+            functions during an increased threat situation or after a disruption to normal
+            operations activates the devolution plan.
+  Ensure that DERG personnel, from their designated devolution site, annually test that
+   required capabilities are operational.
+  Familiarize DERG members with devolution plan processes and procedures.
+  Familiarize DERG personnel with reconstitution plans and procedures for the original
+   primary operating facility and the replacement primary operating facility.
+
+
+2.4.4.    ESTABLISHING A NEW NORMAL (SECTION 7.4)
+
+Table 15: Establishing a New Normal
+ Requirements and Standards
+  Establish that the organization can perform all essential functions and operations at the
+    new or restored facility;
+  Return activated continuity personnel to their normal duty assignments;
+  Phase down continuity facility operations and supervise the return of operations,
+   personnel, records, and equipment to the primary or other operating facility using a
+   priority-based approach.
+  Conduct a hot wash and/or after-action conference to gather areas for improvement,
+   strengths, and lessons learned from the organization’s response to the disruption.
+  Prepare an AAR and incorporate approved recommendations into a CIP.
+  Revise and update plans, procedures, and checklists, as appropriate.
+
+
+2.5.      Reconstitution (Section 8)
+Table 16: Reconstitution
+ Requirements and Standards
+  Appoint a Reconstitution Manager who is responsible for planning, managing, and
+    reporting on the recovery of the organization.
+
+
+
+                                                                                                12
+Continuity Program Management Checklists
+
+
+ Requirements and Standards
+  Identify reconstitution teams with dedicated leadership, staff, and training resources
+    separate from those of the continuity personnel and teams.
+  Complete and submit the SF-2050 to GSA annually.
+  Organizational HQs submit an RSR, providing the initial, monthly (or as requested), and
+   final status of the organization’s reconstitution efforts as it establishes a new normal.
+  Develop reconstitution programming, planning, and budgeting, that include:
+           Developing and maintaining a reconstitution plan or annex;
+           Coordinating with partners and service providers to identify external sources of
+            required expertise, such as structural engineers or similar experts, to conduct
+            building safety evaluations and/or damage assessments;
+           Assessing the status of the affected site(s), including any facilities;
+           Determining how much time is needed to repair the affected site or facility
+            and/or acquire a new site or facility;
+           Supervising site or facility repairs;
+           Replacing or replenishing products used or depleted during the disruption;
+           Notifying decision-makers of the status of repairs, including estimates of when
+            the repairs will be completed;
+           Assessing the status of personnel;
+           Hiring and training replacement personnel;
+           Assessing the status of records;
+           Repairing and replacing damaged records; and
+           Implementing a priority-based, phased approach to reconstitution.
+
+
+
+
+            Additional Resource
+
+   For questions regarding reconstitution or assistance with the submission of the RSR, please
+   contact FEMA ONCP at FEMA-NCP-Reconstitution@fema.dhs.gov.
+
+
+
+
+                                                                                                 13
+Continuity Program Management Checklists
+
+
+2.6.      Staff and Organization (Annex A)
+Table 17: Staff and Organization
+
+ Requirements and Standards
+  Identify all continuity personnel in a structure that is organized to support decision-making and
+   the performance of essential functions.
+  Integrate continuity into all aspects of their mission and across all groups within the
+   organization to improve and increase the resilience of essential functions.
+  Identify and document orders of succession and delegations of authority to ensure that key
+   personnel can assume key leadership and functional positions as needed.
+
+
+2.6.1.    ROLES, RESPONSIBILITIES, AND INTEGRATION (SECTION A.1)
+
+Table 18: Staff and Organization
+
+ Requirements and Standards
+  Identify continuity personnel, consisting of leadership and staff who have the operational
+   knowledge, technical expertise, and assets available to perform essential functions at primary
+   sites or alternate sites following relocation, through telework or remote work, or by assuming
+   devolved functions.
+  Ensure that decision-makers, Mission Owners, and representatives from across the
+   organization collaborate with the Continuity Coordinator and Continuity Program Manager to
+   engage with continuity programs, integrate them into the planning process, and be
+   accountable for essential function resilience.
+  Identify Emergency Response Group (ERG) and DERG members to perform, or ensure the
+   performance of, the organization’s essential functions and services.
+  Leadership ensures that each part of the organization is involved and accountable in the
+   continuity planning effort.
+  Leaders at the Secretary and Deputy Secretary (or equivalent) levels engage directly to ensure
+   the resilience of essential functions and that National Continuity, including Federal Mission
+   Resilience, remains at the forefront of all intra- and interagency efforts.
+  Mission Owners are held accountable for performing an essential function that must be
+   sustained during or quickly resumed following a disruption to normal operations.
+  Mission Owners integrate continuity into day-to-day operations and empower their personnel
+   to increase the resilience of essential functions.
+
+
+
+
+                                                                                                   14
+Continuity Program Management Checklists
+
+
+2.6.2.    ORDERS OF SUCCESSION (ANNEX A.2)
+
+Table 19: Orders of Succession
+
+ Requirements and Standards
+  Establish an order of succession to ensure that a designated official is available to serve as
+   acting Organization Head until an official is appointed by the President or other appropriate
+   authority, replaced by the permanently appointed official, or otherwise relieved of the duty of
+   serving as acting Organization Head. Orders of succession must:
+          Include a minimum of three positions (rather than names) permitted to succeed the
+           identified leadership position;
+          Outline a process and the criteria to activate procedures for the transition of
+           successors;
+          Establish procedures for notifying appropriate personnel when succession is
+           implemented;
+          Be included in essential records and accessible at all alternate sites; and
+          Be reviewed and updated periodically.
+  Include an individual who is geographically dispersed in all orders of succession, when
+   possible.
+  Heads of Category I and II HQ departments and agencies, as identified in Presidential Policy
+   Directive 40, National Continuity Policy, must include at least one individual who is
+   geographically dispersed from the Organization Head and other individuals, in their orders of
+   succession when possible.
+
+
+2.6.3.    DELEGATIONS OF AUTHORITY (ANNEX A.3)
+
+Table 20: Delegations of Authority
+ Requirements and Standards
+  Include written delegations of authority as an essential record that are available at all
+    alternate sites. Delegations of authority must include:
+           The explicit authority—including any exceptions to that authority—of an official
+            so designated to exercise organizational direction;
+           The authority of officials to re-delegate functions and activities, as appropriate;
+           The circumstances leading to the delegations of authority taking effect and
+            being terminated;
+           The conditions under which delegations would take place, including the method
+            of notification and the duration of the delegations; and
+           The limitations to the authorities granted by the orders of succession or
+            delegations of authority, including the ability to re-delegate authority.
+  Inform officials listed in the delegations of authority, in writing, about who might be
+   expected to assume authority in a continuity activation.
+
+
+
+                                                                                                     15
+Continuity Program Management Checklists
+
+
+ Requirements and Standards
+  Establish procedures for notifying appropriate personnel upon implementation of the
+    delegation of authority.
+  Review and update delegations of authority periodically.
+  Coordinate the development and revision of delegations of authority with the General
+   Counsel to ensure legal sufficiency.
+
+
+2.6.4.      ORGANIZATIONAL PERSONNEL (ANNEX A.4)
+
+Table 21: Personal Preparedness
+
+ Requirements and Standards
+  Utilize and support non-continuity personnel who may be affected by a continuity activation.
+  Have the means and process in place to contact and account for employees, and
+   communicate this process to all employees.
+  Facilitate dialogue among the head of Human Resources, Telework Managing Officer, and
+   Continuity Program Manager when developing continuity plans and programs. Topics to be
+   addressed include the designation of employees who are deemed critical and who must report
+   to the continuity facility, those who are telework-capable to support continuity operations, and
+   those who will be excused from duty due to the emergency (i.e., those who have not been
+   designated as critical employees).
+  The Organization Head, or designee, identifies and designates those personnel considered to
+   be critical to the organization’s operations during any change in normal operating status, such
+   as a continuity activation, Occupant Emergency Plan activation, or closure procedures that
+   prevent employees from reporting to their normal operating facility.
+  Provide guidance to continuity personnel and all other staff in preparing for, planning for, and
+   staying informed during an emergency. This includes how to procure drive-away and supply
+   kits, 1 create a family emergency plan, 2 and stay informed about the different types of
+   emergencies and appropriate responses. 3
+
+Table 22: Personnel
+
+ Requirements and Standards
+  Develop and implement processes to identify, document, and prepare continuity personnel to
+   conduct or support continuity operations.
+  Define the expectations, roles, and responsibilities of continuity personnel.
+
+
+
+1 How to Build a Kit for Emergencies | FEMA.gov
+
+
+
+2 Have an Emergency Plan for Your Family | FEMA.gov
+
+
+
+3 Build A Kit | Ready.gov
+
+
+
+
+                                                                                                      16
+Continuity Program Management Checklists
+
+
+
+ Requirements and Standards
+  Inform continuity personnel and alternates in writing of their continuity roles and
+   responsibilities, and obtain a signed acceptance of these roles and responsibilities.
+  Maintain a roster of trained personnel capable of performing continuity operations. The roster
+   should include not only primary personnel but a sufficient number of alternates or backup
+   personnel. Rosters must be reviewed and updated periodically and include, at a minimum,
+   names and office and government-issued cell telephone numbers.
+  If bargaining unit employees are included as continuity personnel, ensure that all applicable
+   collective bargaining obligations are satisfied.
+  Develop a strategy and plan for utilizing and supporting non-continuity personnel during
+   continuity activations.
+  Provide the ability to communicate with and coordinate activities with non-continuity
+   personnel.
+  Provide guidance on the roles and responsibilities of non-continuity personnel. Organizations
+   communicate how and the extent to which non-continuity personnel are expected to remain in
+   contact with the organization.
+  Develop and communicate procedures for how the organization will account for personnel in
+   the affected area during a disruption to normal operations.
+  Account for all continuity personnel no later than 12 hours after activation of the
+   organization’s continuity plan.
+  Account for all employees in the affected area within five days after activation.
+  Implement a process to communicate the organization’s operating status to all staff and
+   stakeholders (e.g., telephone hotline, website, radio or TV broadcast, email).
+  Implement a process to contact all staff, including contractors, in the event of an emergency in
+   the affected area.
+  Establish procedures and provide the ability to communicate and coordinate activities,
+   including alerts and notifications with all affected parties. This includes personnel, continuity
+   sites, support teams, and entities with which the affected organization interacts (other
+   organizations, customers, and stakeholders) before, during, and after a disruption to normal
+   operations.
+  Communicate how and the extent to which employees are expected to remain in contact with
+   the organization during any emergency.
+  Develop and implement a process to communicate guidance to all staff on pay, leave, staffing,
+   and other human resources matters.
+  Provide information, provisions, and procedures to assist disaster survivors with special
+   human resources concerns following a disruption to normal operations.
+  Establish and maintain procedures to provide guidance to non-continuity personnel.
+  Coordinate in advance with labor unions to develop and come to an agreement on procedures
+   that affect union employees.
+  Obtain, as an official record, a signed acceptance of these roles and responsibilities.
+
+
+
+
+                                                                                                       17
+Continuity Program Management Checklists
+
+
+2.7.      Equipment and Systems (Annex B)
+Table 23: Equipment and Systems
+
+ Requirements and Standards
+  Build the capacity to identify and acquire needed equipment during a disruption to normal
+   operations.
+  Ensure that equipment and communications systems are compliant with relevant standards
+   and regularly tested to ensure proper functionality during a disruption to normal operations.
+
+
+2.7.1.    EQUIPMENT AND RESOURCES (ANNEX B.1)
+
+Table 24: Equipment and Systems
+
+ Requirements and Standards
+  Plan for supply chain disruptions and pre-position needed resources to ensure the continued
+   performance of essential functions.
+
+
+2.7.2.    COMMUNICATIONS (ANNEX B.2)
+
+Table 25: Communications
+
+ Requirements and Standards
+  Meet the requirements in OSTP/OMB Directive D-16-1, Minimum Requirements for Federal
+   Executive Branch Continuity Communications Capabilities, if applicable.
+  Properly train and educate all personnel required to operate essential equipment and systems
+   on the Primary, Alternate, Contingency, Emergency methodology.
+  Request Telecommunications Service Priority (TSP) restoration priority on circuits associated
+   with essential functions before a service outage occurs.
+  Pre-position at least one Government Emergency Telecommunications Service (GETS) card for
+   emergency use at all primary and alternate sites.
+  Issue GETS cards to all continuity personnel.
+  Test GETS and Wireless Priority Service (WPS) regularly.
+  Report all non-National Security System (NSS) High Value Assets (HVAs) to the Department of
+   Homeland Security.
+  Ensure that organization HVA lists are compliant with OMB M-19-03, Strengthening the
+   Cybersecurity of Federal Agencies by Enhancing the High Value Asset Program, its successor,
+   or other criteria defined by OMB.
+
+
+
+
+                                                                                                   18
+Continuity Program Management Checklists
+
+
+2.8.      Information and Date (Annex C)
+Table 26: Information and Data
+
+ Requirements and Standards
+  Pre-identify, protect, and back up the information and data needed to ensure the continued
+   performance of essential functions must be. These essential records may be in the form of
+   hard copies or in electronic format, stored on systems and networks.
+  Outline how essential records will be identified and protected, and review them annually to
+   ensure that essential records are safeguarded and readily available.
+
+
+2.8.1.    INFORMATION AND DATA SECUIRTY (ANNEX C.1)
+
+Table 27: Information and Data Security
+
+ Requirements and Standards
+  Implement preventive activities to protect information and data and mitigate the effects of
+   cyber incidents.
+  Provide security for the information and information systems that support operations and
+   assets, including those provided or managed by another organization, contractor, or other
+   source.
+  Ensure that redundant data management software applications and equipment provide the
+   appropriate controls to protect classified, sensitive, and personally identifiable information.
+
+
+2.8.2.    ESSENTIAL RECORDS (ANNEX C.2)
+
+Table 28: Essential Records
+
+ Requirements and Standards
+  In addition to originals or copies of essential records—regardless of their format—consider the
+   protection and use of complementary information systems, technology, applications,
+   infrastructure, and references needed to support the continued performance of essential
+   functions and continuity operations during an activation.
+  Establish an essential records program for the identification, protection, and availability of
+   electronic and hard copy essential records, as well as the electronic information systems
+   needed to support essential functions during all-hazards emergencies.
+  Protect the information needed to resume normal operations for reconstitution.
+  Include an inventory of and access instructions in the essential records plan for all emergency
+   plans, including the continuity plan and related records that detail the organization’s response
+   to an emergency.
+  Include instructions for moving essential records from the primary site to the alternate site, if
+   necessary, in both the continuity plan and the essential records plan.
+
+
+
+                                                                                                       19
+Continuity Program Management Checklists
+
+
+
+ Requirements and Standards
+  Ensure the official essential records program:
+           Identifies and protects records that specify how the organization will operate in an
+            emergency or disaster, including appropriate policies, authorities, and procedures;
+           Identifies and protects records needed to protect the legal and financial rights of the
+            government and citizens;
+           Identifies and protects records necessary to the organization’s continuity operations,
+            including the performance of essential functions and the reconstitution of normal
+            operations; and
+           Includes the written designation of an Essential Records Manager and the assignment
+            of responsibilities to specifically designated staff.
+  Ensure continuity personnel have appropriate access at alternate sites to the required media
+   (e.g., paper, photographic film, microform and/or electronic forms), equipment, and
+   instructions for retrieving essential records, including but not limited to records stored in
+   cloud-based applications and accessed via the internet or a virtual private network.
+  Conduct an essential records risk assessment at least annually to:
+           Identify the risks associated with retaining essential records in their current locations
+            and determine the difficulty of reconstituting the records if destroyed;
+           Identify off-site storage locations and requirements;
+           Ensure that all appropriate storage methods and formats are used;
+           Determine the requirements to provide alternate storage locations for duplicate
+            records to guarantee the ready availability of essential records under all conditions
+            and address the capture and protection of work-in-progress essential information; and
+           Document the date of the review and, at minimum, the name, position title, and
+            contact information of the senior-most person and an alternate who conducted the
+            review.
+  Implement needed protections for essential records based on risk assessment results. This
+   includes dispersing those records to other organizational locations or storing those records off-
+   site or electronically in an automated system. When determining and selecting protection
+   methods, it is important to consider the special equipment, hardware, software, and access
+   rights or permissions needed for each type of storage system or media.
+  Develop and maintain an essential records packet and include a copy of the packet at
+   alternate sites. An essential records packet is an electronic or hard copy compilation of key
+   information, instructions, and supporting documentation needed to access essential records
+   during an emergency. Packets should be updated on the same schedule as all other essential
+   information so that they remain current and must include:
+           An electronic and/or hard copy list of leadership, Mission Owners, and continuity
+            personnel (such as ERG, DERG, and Out of Area Successors) with up-to-date telephone
+            numbers;
+           An inventory of essential records with the precise locations for these records;
+           Information about how to obtain the necessary access mechanisms (e.g., keys, access
+            readers);
+
+
+
+                                                                                                        20
+Continuity Program Management Checklists
+
+
+
+ Requirements and Standards
+           Alternate site information;
+           Access requirements and lists of equipment sources necessary to access the records
+            (e.g., hardware and software, file storage and synchronization services,
+            microform/microfilm readers, internet access, dedicated telephone lines);
+           Lists of record recovery experts and vendors; and
+           A copy of the organization’s continuity plans.
+  Review the essential records program annually to address new security issues, identify
+   problem areas, and update information to ensure that the latest versions are available.
+   Document the date of the review and, at minimum, the name, position title, and contact
+   information of the senior-most person and an alternate who conducted this review. The review
+   must:
+           Identify any missing essential records that are required for the organization to perform
+            its essential functions;
+           Incorporate into the program additional essential records generated by program,
+            function, or organizational change to existing programs or functions; and
+           Remove records from the essential records inventory and storage locations when they
+            are superseded or are no longer applicable according to the records retention
+            schedule or the National Archives and Records Administration–issued General
+            Records Schedules (GRS 4.1).
+
+
+2.9.      Sites (Annex D)
+Table 29: Sites
+
+ Requirements and Standards
+  Identify alternate sites that are unlikely to be affected by the same incident that disrupts those
+   functions at the primary site.
+  Ensure personnel at alternate sites have access to the equipment, systems, software,
+   information, and data needed to perform essential functions until the organization can
+   reconstitute at a repaired or new facility.
+  Maintain the ability to conduct essential functions and services from an alternate site, whether
+   through distribution, devolution, or relocation.
+
+
+2.9.1.    ALTERNATE SITES (ANNEX D.1)
+
+Table 30: Alternate Sites
+
+ Requirements and Standards
+  Maintain physical alternate sites, as determined by a risk assessment, to continue performing
+   essential functions.
+
+
+
+                                                                                                    21
+Continuity Program Management Checklists
+
+
+
+ Requirements and Standards
+  Select sites that are not uniquely susceptible to risks associated with natural disasters.
+  Ensure that the facilities at alternate sites have access to power, telecommunication services,
+   and the internet that are separate from the grids of the primary facility, whenever possible.
+  Maintain alternate sites located sufficiently distant from the primary site for use in situations
+   causing greater damage and reducing the organization’s ability to operate locally (e.g., flood,
+   earthquake).
+  Establish and maintain alternate sites for relocation during disruptions to normal operations.
+  Review alternate sites for suitability and functionality at least annually, validate continuity
+   requirements, and document the date and names of personnel conducting the
+   review/validation per the organization’s internal process.
+  Establish and implement procedures for the reception, processing, and orientation of
+   continuity personnel.
+  Coordinate with site facility managers to ensure the availability of space and services.
+  Maintain a current, signed MOA/MOU with the owner or occupant of any alternate site that is
+   neither owned nor leased. Review the MOA/MOU annually or following any leadership
+   changes. At a minimum, MOAs/MOUs must specify:
+           The amount of time required for the owner/occupant to have the facility configured for
+            occupancy;
+           Details of the space and services to be provided at the facility;
+           Access control procedures for the allocated space during occupancy; and
+           The date of the review and, at minimum, the name, position title, and contact
+            information of the senior-most person and an alternate who conducted the review.
+  Ensure capabilities exist at alternate sites prior to activation or will become available as soon
+   as possible but not later than 12 hours after activation. These capabilities must include:
+           The performance of essential functions with minimal disruption of operations for a
+            minimum of 30 days or until normal operations are resumed;
+           The replication of essential capabilities by providing systems and configurations that
+            are used in everyday activities;
+           Access to and use of essential records necessary to conduct continuity operations;
+           Interoperable communications, including secure communications if appropriate, with
+            all identified internal and external stakeholders;
+           Up-to-date computer equipment, software, information systems, and other automated
+            data processing equipment necessary to conduct continuity operations;
+           Access to essential resources—such as food, water, fuel, medical, and municipal
+            services—to ensure the health, safety, and security of the facility and its personnel;
+           Emergency/backup power in case the primary power source is disrupted;
+           Lodging to support deployed continuity personnel at or near the facility. This can
+            include lodging within the facility, rooms at private or commercial facilities (e.g., hotels,
+            motels), and/or employee residences if within commuting distance;
+
+
+
+                                                                                                        22
+Continuity Program Management Checklists
+
+
+
+ Requirements and Standards
+           An organization-specific transportation support plan that details navigation information
+            and any en route communication needs the organization decides are necessary for
+            ERG members traveling to, from, and at the physical alternate sites; and
+           Sufficient levels of security to protect against all threats identified in the facility’s risk
+            assessment and physical security surveys. This includes sufficient personnel to
+            provide perimeter, access, and internal security, as required by organizational policy.
+  If reliant on GSA, regardless of geographic location, identify and document the locations of
+   continuity facilities by completing and submitting the GSA SF-336 Alternate Facility Reporting
+   Form. GSA SF-336 requirements include:
+  Annual review and submission of an SF-336 to GSA.
+  Submission of preliminary site documentation using SF-336 to gain approval before
+   committing resources. Submit the form at least 30 days prior to the formal commitment or
+   contract to occupy the facility.
+  Registration and annual submittal of completed forms to GSA via secure methods if classified
+   systems can be accessed.
+  Notification of GSA 30 days prior to vacating an unneeded site by submitting an updated SF-
+   336.
+
+
+
+
+            Additional Resource
+
+   Organizations may contact GSA’s Office of Mission Assurance at 202-219-0338 for further
+   instructions on submitting SF-336. Organizations with classified forms should contact GSA at
+   202-501-0012 for instructions to annually submit their completed forms to GSA via secure
+   methods.
+
+
+2.9.2.    TELEWORK AND REMOTE WORK FLEXIBLITY (ANNEX D.2)
+
+Table 31: Telework and Remote Work
+
+ Requirements and Standards
+  Incorporate telework and remote work arrangements into continuity plans.
+  Assess each activity, task, or responsibility associated with continuity operations to determine
+   if it can be performed via telework or whether it must be performed, in part or in whole, at an
+   alternate site. This includes:
+           Supporting functions or capabilities necessary to ensure the continued performance of
+            essential functions;
+
+
+
+
+                                                                                                             23
+Continuity Program Management Checklists
+
+
+
+ Requirements and Standards
+           Ensuring the ability to perform essential functions and services in case telework is not
+            viable (e.g., significant power and/or telecommunications infrastructure degradation);
+            and
+           Identifying employees who are unable to perform designated functions through
+            telework and must therefore perform continuity operations on-site. In the case of an
+            infectious biological incident, for example, the organization must classify the
+            associated risk exposure level for affected employees. It must also inform them in
+            advance that they are expected to work on-site and provide appropriate or necessary
+            administrative controls, training, and/or personal protective equipment.
+  Identify and document which essential functions can be performed via telework in the
+   continuity plan.
+  Evaluate the use of telework for supporting extended continuity operations and its use by non-
+   ERG personnel.
+  Establish and maintain plans, policies, and procedures for telework in coordination with the
+   organization’s continuity plans. This includes:
+           Coordinating with the organization’s designated Telework Managing Officer when
+            developing and integrating telework considerations into the organization’s continuity
+            plans; and
+           Notifying continuity personnel that they are filling positions identified as telework-
+            capable.
+  Adhere to Office of Personnel Management (OPM) and internal policy and guidance governing
+   the use of telework and remote work. 4
+  Provide for the security of information and information systems during remote work activities
+   according to government standards.
+  Provide access to essential records, databases, and the robust communications necessary to
+   perform the organization’s essential functions at telework and remote work locations.
+
+
+
+
+4 For additional guidance on telework/remote work, refer to OPM’s website, OPM Home – OPM.gov, and the 2025 Guide to
+
+Telework and Remote Work in the Federal Government, at 2025 Guide to Telework and Remote Work in the Federal
+Government (opm.gov).
+
+
+
+                                                                                                                  24
+Continuity Program Management Checklists
+
+
+Table 32: Devolution Sites
+
+ Requirements and Standards
+  Ensure the devolution site:
+           Is able to perform essential functions as soon as possible, but not later than 12 hours
+            after devolution plan activation;
+           Can sustain operations for a minimum of 30 days, or until normal operations are
+            resumed; and
+           Has the communications systems, equipment, and resources pre-positioned or
+            available within the accepted timeframe to assume responsibility for the performance
+            of essential functions.
+
+
+
+
+                                                                                                      25
+

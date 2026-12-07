@@ -1,0 +1,74 @@
+{
+  "simulation": true,
+  "label": "SIMULATION",
+  "layer": 17,
+  "title": "Spend-down inside a 12-month window",
+  "leaf_issued": 0,
+  "world_leaf": 0,
+  "need_to_spend": 100,
+  "rows": [
+    {
+      "spent": 0,
+      "month_12": 1600,
+      "month_13": 2100,
+      "last_safe": 12,
+      "safe_forever": false
+    },
+    {
+      "spent": 50,
+      "month_12": 1600,
+      "month_13": 2050,
+      "last_safe": 12,
+      "safe_forever": false
+    },
+    {
+      "spent": 99,
+      "month_12": 1600,
+      "month_13": 2001,
+      "last_safe": 12,
+      "safe_forever": false
+    },
+    {
+      "spent": 100,
+      "month_12": 1600,
+      "month_13": 2000,
+      "last_safe": 35,
+      "safe_forever": true
+    },
+    {
+      "spent": 200,
+      "month_12": 1600,
+      "month_13": 1900,
+      "last_safe": 35,
+      "safe_forever": true
+    },
+    {
+      "spent": 500,
+      "month_12": 1600,
+      "month_13": 1600,
+      "last_safe": 35,
+      "safe_forever": true
+    }
+  ],
+  "findings": [
+    {
+      "name": "the window, whatever they spend",
+      "result": "PASS",
+      "measured": "months 1 through 12 stay at $1,600 for every spend in the table",
+      "bar": "during the 12-month disregard, countable resources stay at the starting $1,600",
+      "plain": "For twelve months after receipt, the household is at $1,600 whether they have spent the credit or not.",
+      "reading": "The paper window copies the twelve-month shape. It is UNVERIFIED as law, as in layer 13. While it is open, the retained credit is not a resource, so spending it does not change the countable figure. Month 12 is $1,600 at every row. The limit is $2,000, 20 CFR 416.1205(c), from 1 January 1989. The sixteen held answers are not carried out.",
+      "warm": "The year of the window is quiet. Spending during it does not buy safety inside the year. The year is already safe."
+    },
+    {
+      "name": "the month that needs the spend",
+      "result": "PASS",
+      "measured": "spend $100: month 13 is $2,000; spend $99: month 13 is $2,001",
+      "bar": "spending $100 before month 13 leaves resources at the $2,000 limit, and spending $99 leaves them over it",
+      "plain": "They are safe at month 13 if they have spent $100 of the $500 before that month begins. Ninety-nine dollars leaves them at $2,001.",
+      "reading": "After the window, countable resources are $1,600 plus whatever of the $500 is still there. $1,600 + $500 - $X is at or under $2,000 when X is at least $100. Spent $100: month 13 is $2,000, which does not exceed the limit. Spent $99: month 13 is $2,001, which does. The spend has to happen before the first moment of month 13. Spending the $100 during month 13 does not repair the morning the count is taken. A full spend of $500 leaves resources at $1,600 from month 13 on.",
+      "warm": "One hundred dollars, spent while the window is still open, is the line. A dollar less, and the thirteenth month sees two thousand and one."
+    }
+  ],
+  "next": "When a resident dies with no named heir, return the purse to the commons and report the top share and the chairs."
+}

@@ -1,0 +1,1050 @@
+{
+ "source": "https://api.congress.gov/v3/nomination/119 (official Congress.gov API, 119th Congress list, fetched 2026-12-03 America/Los_Angeles)",
+ "count": 58,
+ "nominations": [
+  {
+   "citation": "PN1273-4",
+   "congress": 119,
+   "description": "Hung Cao, of Virginia, to be Secretary of the Navy, vice John Phelan.",
+   "latestAction": {
+    "actionDate": "2026-12-01",
+    "text": "Placed on Senate Executive Calendar. Calendar No. 1064. Subject to nominee's commitment to respond to requests to appear and testify before any duly constituted committee of the Senate."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 1273,
+   "organization": "Department of Defense",
+   "partNumber": "04",
+   "receivedDate": "2026-09-14",
+   "updateDate": "2026-12-02T12:02:29Z",
+   "url": "https://api.congress.gov/v3/nomination/119/1273-4?format=json"
+  },
+  {
+   "citation": "PN1097",
+   "congress": 119,
+   "description": "Michael Chamberlain, of Virginia, to be Director of the Office of Government Ethics for a term of five years, vice David Huitema.",
+   "latestAction": {
+    "actionDate": "2026-11-19",
+    "text": "Committee on Homeland Security and Governmental Affairs. Hearings held."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 1097,
+   "organization": "Office of Government Ethics",
+   "partNumber": "00",
+   "receivedDate": "2026-06-23",
+   "updateDate": "2026-11-20T12:00:44Z",
+   "url": "https://api.congress.gov/v3/nomination/119/1097?format=json"
+  },
+  {
+   "citation": "PN963",
+   "congress": 119,
+   "description": "Nicole Saphier, of New Jersey, to be Medical Director in the Regular Corps of the Public Health Service, subject to qualifications therefor as provided by law and regulations, and to be Surgeon General of the Public Health Service for a term of four years, vice Vivek Hallegere Murthy, resigned.",
+   "latestAction": {
+    "actionDate": "2026-09-30",
+    "text": "Placed on Senate Executive Calendar. Calendar No. 962. Subject to nominee's commitment to respond to requests to appear and testify before any duly constituted committee of the Senate."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 963,
+   "organization": "Public Health Service",
+   "partNumber": "00",
+   "receivedDate": "2026-05-11",
+   "updateDate": "2026-10-01T11:01:12Z",
+   "url": "https://api.congress.gov/v3/nomination/119/963?format=json"
+  },
+  {
+   "citation": "PN1180-3",
+   "congress": 119,
+   "description": "Timothy Westlake, of Wisconsin, to be Assistant Secretary for Mental Health and Substance Use, Department of Health and Human Services, vice Miriam E. Delphin-Rittmon, resigned.",
+   "latestAction": {
+    "actionDate": "2026-09-30",
+    "text": "Placed on Senate Executive Calendar. Calendar No. 963. Subject to nominee's commitment to respond to requests to appear and testify before any duly constituted committee of the Senate."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 1180,
+   "organization": "Department of Health and Human Services",
+   "partNumber": "03",
+   "receivedDate": "2026-07-14",
+   "updateDate": "2026-10-01T11:01:11Z",
+   "url": "https://api.congress.gov/v3/nomination/119/1180-3?format=json"
+  },
+  {
+   "citation": "PN1129",
+   "congress": 119,
+   "description": "Keith Sonderling, of Florida, to be Secretary of Labor, vice Lori Chavez-DeRemer, resigned.",
+   "latestAction": {
+    "actionDate": "2026-09-30",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 47 - 41. Record Vote Number: 256."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 1129,
+   "organization": "Department of Labor",
+   "partNumber": "00",
+   "receivedDate": "2026-07-13",
+   "updateDate": "2026-10-01T11:01:11Z",
+   "url": "https://api.congress.gov/v3/nomination/119/1129?format=json"
+  },
+  {
+   "citation": "PN1179",
+   "congress": 119,
+   "description": "Gerard Klomp, of Utah, to be Deputy Secretary of Health and Human Services, vice James O'Neill, resigned.",
+   "latestAction": {
+    "actionDate": "2026-09-24",
+    "text": "Placed on Senate Executive Calendar. Calendar No. 960. Subject to nominee's commitment to respond to requests to appear and testify before any duly constituted committee of the Senate."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 1179,
+   "organization": "Department of Health and Human Services",
+   "partNumber": "00",
+   "receivedDate": "2026-07-14",
+   "updateDate": "2026-09-25T11:00:31Z",
+   "url": "https://api.congress.gov/v3/nomination/119/1179?format=json"
+  },
+  {
+   "citation": "PN1273-17",
+   "congress": 119,
+   "description": "Heidi Overton, of New Mexico, to be Commissioner of Food and Drugs, Department of Health and Human Services, vice Martin Makary.",
+   "latestAction": {
+    "actionDate": "2026-09-24",
+    "text": "Committee on Health, Education, Labor, and Pensions. Hearings held."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 1273,
+   "organization": "Department of Health and Human Services",
+   "partNumber": "17",
+   "receivedDate": "2026-09-14",
+   "updateDate": "2026-09-25T11:00:28Z",
+   "url": "https://api.congress.gov/v3/nomination/119/1273-17?format=json"
+  },
+  {
+   "citation": "PN12-5",
+   "congress": 119,
+   "description": "Todd Blanche, of Florida, to be Deputy Attorney General, vice Lisa O. Monaco, resigned.",
+   "latestAction": {
+    "actionDate": "2025-03-05",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 52 - 46. Record Vote Number: 105."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of Justice",
+   "partNumber": "05",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-09-03T11:00:22Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-5?format=json"
+  },
+  {
+   "citation": "PN12-33",
+   "congress": 119,
+   "description": "James O'Neill, of California, to be Deputy Secretary of Health and Human Services, vice Andrea Joan Palm, resigned.",
+   "latestAction": {
+    "actionDate": "2025-06-05",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 52 - 43. Record Vote Number: 293."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of Health and Human Services",
+   "partNumber": "33",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-08-29T11:00:20Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-33?format=json"
+  },
+  {
+   "citation": "PN13-13",
+   "congress": 119,
+   "description": "Penny Schwinn, of Tennessee, to be Deputy Secretary of Education, vice Cynthia Minette Marten, resigned.",
+   "latestAction": {
+    "actionDate": "2025-09-03",
+    "text": "Received message of withdrawal of nomination from the President."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 13,
+   "organization": "Department of Education",
+   "partNumber": "13",
+   "receivedDate": "2025-01-22",
+   "updateDate": "2026-08-29T11:00:19Z",
+   "url": "https://api.congress.gov/v3/nomination/119/13-13?format=json"
+  },
+  {
+   "citation": "PN129-16",
+   "congress": 119,
+   "description": "Stanley Woodward, Jr., of the District of Columbia, to be Associate Attorney General, vice Vanita Gupta.",
+   "latestAction": {
+    "actionDate": "2025-10-07",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 547."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 129,
+   "organization": "Department of Justice",
+   "partNumber": "16",
+   "receivedDate": "2025-04-29",
+   "updateDate": "2026-08-29T11:00:18Z",
+   "url": "https://api.congress.gov/v3/nomination/119/129-16?format=json"
+  },
+  {
+   "citation": "PN961-1",
+   "congress": 119,
+   "description": "Francis Brooke, of Virginia, to be Deputy Secretary of the Treasury, vice Michael Faulkender.",
+   "latestAction": {
+    "actionDate": "2026-08-07",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 225."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 961,
+   "organization": "Department of the Treasury",
+   "partNumber": "01",
+   "receivedDate": "2026-05-11",
+   "updateDate": "2026-08-08T15:49:47Z",
+   "url": "https://api.congress.gov/v3/nomination/119/961-1?format=json"
+  },
+  {
+   "citation": "PN1078",
+   "congress": 119,
+   "description": "Todd Blanche, of Florida, to be Attorney General, vice Pamela Bondi.",
+   "latestAction": {
+    "actionDate": "2026-08-08",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 50 - 49. Record Vote Number: 230."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 1078,
+   "organization": "Department of Justice",
+   "partNumber": "00",
+   "receivedDate": "2026-06-08",
+   "updateDate": "2026-08-08T15:49:44Z",
+   "url": "https://api.congress.gov/v3/nomination/119/1078?format=json"
+  },
+  {
+   "citation": "PN1092",
+   "congress": 119,
+   "description": "Walter Clayton, of New York, to be Director of National Intelligence, vice Tulsi Gabbard.",
+   "latestAction": {
+    "actionDate": "2026-07-28",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 211."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 1092,
+   "organization": "Office of the Director of National Intelligence",
+   "partNumber": "00",
+   "receivedDate": "2026-06-11",
+   "updateDate": "2026-07-29T11:00:24Z",
+   "url": "https://api.congress.gov/v3/nomination/119/1092?format=json"
+  },
+  {
+   "citation": "PN11-10",
+   "congress": 119,
+   "description": "Linda McMahon, of Connecticut, to be Secretary of Education.",
+   "latestAction": {
+    "actionDate": "2025-03-03",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 51 - 45. Record Vote Number: 99."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of Education",
+   "partNumber": "10",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-07-07T11:00:18Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-10?format=json"
+  },
+  {
+   "citation": "PN858",
+   "congress": 119,
+   "description": "Markwayne Mullin, of Oklahoma, to be Secretary of Homeland Security, vice Kristi Noem.",
+   "latestAction": {
+    "actionDate": "2026-03-23",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 54 - 45. Record Vote Number: 63."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 858,
+   "organization": "Department of Homeland Security",
+   "partNumber": "00",
+   "receivedDate": "2026-03-09",
+   "updateDate": "2026-07-07T11:00:17Z",
+   "url": "https://api.congress.gov/v3/nomination/119/858?format=json"
+  },
+  {
+   "citation": "PN11-16",
+   "congress": 119,
+   "description": "Tulsi Gabbard, of Hawaii, to be Director of National Intelligence.",
+   "latestAction": {
+    "actionDate": "2025-02-12",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 52 - 48. Record Vote Number: 50."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Office of the Director of National Intelligence",
+   "partNumber": "16",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-06-02T11:00:33Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-16?format=json"
+  },
+  {
+   "citation": "PN12-42",
+   "congress": 119,
+   "description": "Keith Sonderling, of Florida, to be Deputy Secretary of Labor, vice Julie A. Su, resigned.",
+   "latestAction": {
+    "actionDate": "2025-03-12",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 53 - 46. Record Vote Number: 119."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of Labor",
+   "partNumber": "42",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-06-02T11:00:33Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-42?format=json"
+  },
+  {
+   "citation": "PN12-28",
+   "congress": 119,
+   "description": "Martin Makary, of Virginia, to be Commissioner of Food and Drugs, Department of Health and Human Services, vice Robert McKinnon Califf, resigned.",
+   "latestAction": {
+    "actionDate": "2025-03-25",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 56 - 44. Record Vote Number: 143."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of Health and Human Services",
+   "partNumber": "28",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-05-21T11:00:37Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-28?format=json"
+  },
+  {
+   "citation": "PN730-47",
+   "congress": 119,
+   "description": "Casey Means, of California, to be Medical Director in the Regular Corps of the Public Health Service, subject to qualifications therefor as provided by law and regulations, and to be Surgeon General of the Public Health Service for a term of four years, vice Vivek Hallegere Murthy, resigned.",
+   "latestAction": {
+    "actionDate": "2026-05-11",
+    "text": "Received message of withdrawal of nomination from the President."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 730,
+   "organization": "Public Health Service",
+   "partNumber": "47",
+   "receivedDate": "2026-01-13",
+   "updateDate": "2026-05-12T11:00:31Z",
+   "url": "https://api.congress.gov/v3/nomination/119/730-47?format=json"
+  },
+  {
+   "citation": "PN12-30",
+   "congress": 119,
+   "description": "Troy Meink, of Virginia, to be Secretary of the Air Force, vice Frank Kendall III, resigned.",
+   "latestAction": {
+    "actionDate": "2025-05-13",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 74 - 25. Record Vote Number: 246."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of Defense",
+   "partNumber": "30",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-05-08T11:00:35Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-30?format=json"
+  },
+  {
+   "citation": "PN12-12",
+   "congress": 119,
+   "description": "Daniel Driscoll, of North Carolina, to be Secretary of the Army, vice Christine Elizabeth Wormuth, resigned.",
+   "latestAction": {
+    "actionDate": "2025-02-25",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 66 - 28. Record Vote Number: 90."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of Defense",
+   "partNumber": "12",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-05-01T11:00:37Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-12?format=json"
+  },
+  {
+   "citation": "PN12-16",
+   "congress": 119,
+   "description": "Stephen Feinberg, of New York, to be Deputy Secretary of Defense, vice Kathleen Holland Hicks, resigned.",
+   "latestAction": {
+    "actionDate": "2025-03-14",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 59 - 40. Record Vote Number: 126."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of Defense",
+   "partNumber": "16",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-05-01T11:00:37Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-16?format=json"
+  },
+  {
+   "citation": "PN13-10",
+   "congress": 119,
+   "description": "Katharine MacGregor, of Florida, to be Deputy Secretary of the Interior, vice Tommy P. Beaudreau, resigned.",
+   "latestAction": {
+    "actionDate": "2025-05-14",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 54 - 40. Record Vote Number: 250."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 13,
+   "organization": "Department of the Interior",
+   "partNumber": "10",
+   "receivedDate": "2025-01-22",
+   "updateDate": "2026-03-21T11:00:28Z",
+   "url": "https://api.congress.gov/v3/nomination/119/13-10?format=json"
+  },
+  {
+   "citation": "PN12-36",
+   "congress": 119,
+   "description": "John Phelan, of Florida, to be Secretary of the Navy, vice Carlos Del Toro, resigned.",
+   "latestAction": {
+    "actionDate": "2025-03-24",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 62 - 30. Record Vote Number: 136."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of Defense",
+   "partNumber": "36",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-03-21T11:00:28Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-36?format=json"
+  },
+  {
+   "citation": "PN13-4",
+   "congress": 119,
+   "description": "James Danly, of Tennessee, to be Deputy Secretary of Energy, vice David Turk, resigned.",
+   "latestAction": {
+    "actionDate": "2025-05-13",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 52 - 44. Record Vote Number: 248."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 13,
+   "organization": "Department of Energy",
+   "partNumber": "04",
+   "receivedDate": "2025-01-22",
+   "updateDate": "2026-03-21T11:00:28Z",
+   "url": "https://api.congress.gov/v3/nomination/119/13-4?format=json"
+  },
+  {
+   "citation": "PN11-3",
+   "congress": 119,
+   "description": "Douglas Burgum, of North Dakota, to be Secretary of the Interior.",
+   "latestAction": {
+    "actionDate": "2025-01-30",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 80 - 17. Record Vote Number: 26."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of the Interior",
+   "partNumber": "03",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-02-25T12:00:23Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-3?format=json"
+  },
+  {
+   "citation": "PN26-12",
+   "congress": 119,
+   "description": "Paul Dabbar, of New York, to be Deputy Secretary of Commerce, vice Donet Dominic Graves, Jr., resigned.",
+   "latestAction": {
+    "actionDate": "2025-06-25",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 56 - 40. Record Vote Number: 325."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 26,
+   "organization": "Department of Commerce",
+   "partNumber": "12",
+   "receivedDate": "2025-03-10",
+   "updateDate": "2026-02-25T12:00:22Z",
+   "url": "https://api.congress.gov/v3/nomination/119/26-12?format=json"
+  },
+  {
+   "citation": "PN11-15",
+   "congress": 119,
+   "description": "Christopher Wright, of Colorado, to be Secretary of Energy.",
+   "latestAction": {
+    "actionDate": "2025-02-03",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 59 - 38. Record Vote Number: 30."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of Energy",
+   "partNumber": "15",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-02-25T12:00:22Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-15?format=json"
+  },
+  {
+   "citation": "PN13-2",
+   "congress": 119,
+   "description": "Steven Bradbury, of Virginia, to be Deputy Secretary of Transportation, vice Polly Ellen Trottenberg, resigned.",
+   "latestAction": {
+    "actionDate": "2025-03-11",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 51 - 46. Record Vote Number: 113."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 13,
+   "organization": "Department of Transportation",
+   "partNumber": "02",
+   "receivedDate": "2025-01-22",
+   "updateDate": "2026-02-25T12:00:22Z",
+   "url": "https://api.congress.gov/v3/nomination/119/13-2?format=json"
+  },
+  {
+   "citation": "PN246-2",
+   "congress": 119,
+   "description": "John Bartrum, of Indiana, to be Under Secretary for Health of the Department of Veterans Affairs, vice Shereef M. Elnahal, resigned.",
+   "latestAction": {
+    "actionDate": "2025-12-18",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 53 - 43. Record Vote Number: 655."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 246,
+   "organization": "Department of Veterans Affairs",
+   "partNumber": "02",
+   "receivedDate": "2025-06-02",
+   "updateDate": "2026-02-25T12:00:21Z",
+   "url": "https://api.congress.gov/v3/nomination/119/246-2?format=json"
+  },
+  {
+   "citation": "PN11-6",
+   "congress": 119,
+   "description": "Sean Duffy, of Wisconsin, to be Secretary of Transportation.",
+   "latestAction": {
+    "actionDate": "2025-01-28",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 77 - 22. Record Vote Number: 21."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of Transportation",
+   "partNumber": "06",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-01-07T12:00:15Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-6?format=json"
+  },
+  {
+   "citation": "PN11-2",
+   "congress": 119,
+   "description": "Pamela Bondi, of Florida, to be Attorney General.",
+   "latestAction": {
+    "actionDate": "2025-02-04",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 54 - 46. Record Vote Number: 33."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of Justice",
+   "partNumber": "02",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-01-07T12:00:15Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-2?format=json"
+  },
+  {
+   "citation": "PN11-9",
+   "congress": 119,
+   "description": "Howard Lutnick, of New York, to be Secretary of Commerce.",
+   "latestAction": {
+    "actionDate": "2025-02-18",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 51 - 45. Record Vote Number: 57."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of Commerce",
+   "partNumber": "09",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2026-01-07T12:00:15Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-9?format=json"
+  },
+  {
+   "citation": "PN246-10",
+   "congress": 119,
+   "description": "Casey Means, of California, to be Medical Director in the Regular Corps of the Public Health Service, subject to qualifications therefor as provided by law and regulations, and to be Surgeon General of the Public Health Service for a term of four years, vice Vivek Hallegere Murthy, resigned.",
+   "latestAction": {
+    "actionDate": "2026-01-03",
+    "text": "Returned to the President under the provisions of Senate Rule XXXI, paragraph 6 of the Standing Rules of the Senate."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 246,
+   "organization": "Public Health Service",
+   "partNumber": "10",
+   "receivedDate": "2025-06-02",
+   "updateDate": "2026-01-05T14:11:05Z",
+   "url": "https://api.congress.gov/v3/nomination/119/246-10?format=json"
+  },
+  {
+   "citation": "PN25-52",
+   "congress": 119,
+   "description": "Michael Stuart, of West Virginia, to be General Counsel of the Department of Health and Human Services, vice Samuel R. Bagenstos, resigned.",
+   "latestAction": {
+    "actionDate": "2025-10-07",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 51 - 47. Record Vote Number: 547."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 25,
+   "organization": "Department of Health and Human Services",
+   "partNumber": "52",
+   "receivedDate": "2025-02-11",
+   "updateDate": "2025-10-08T11:00:18Z",
+   "url": "https://api.congress.gov/v3/nomination/119/25-52?format=json"
+  },
+  {
+   "citation": "PN11-18",
+   "congress": 119,
+   "description": "Kelly Loeffler, of Georgia, to be Administrator of the Small Business Administration.",
+   "latestAction": {
+    "actionDate": "2025-02-19",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 52 - 46. Record Vote Number: 59."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Small Business Administration",
+   "partNumber": "18",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-09-06T11:00:21Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-18?format=json"
+  },
+  {
+   "citation": "PN13-9",
+   "congress": 119,
+   "description": "Paul Lawrence, of Virginia, to be Deputy Secretary of Veterans Affairs, vice Tanya J. Bradsher, resigned.",
+   "latestAction": {
+    "actionDate": "2025-03-27",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 51 - 45. Record Vote Number: 155."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 13,
+   "organization": "Department of Veterans Affairs",
+   "partNumber": "09",
+   "receivedDate": "2025-01-22",
+   "updateDate": "2025-09-06T11:00:20Z",
+   "url": "https://api.congress.gov/v3/nomination/119/13-9?format=json"
+  },
+  {
+   "citation": "PN11-14",
+   "congress": 119,
+   "description": "Eric Turner, of Texas, to be Secretary of Housing and Urban Development.",
+   "latestAction": {
+    "actionDate": "2025-02-05",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 55 - 44. Record Vote Number: 35."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of Housing and Urban Development",
+   "partNumber": "14",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-08-30T11:00:21Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-14?format=json"
+  },
+  {
+   "citation": "PN11-22",
+   "congress": 119,
+   "description": "Russell Vought, of Virginia, to be Director of the Office of Management and Budget.",
+   "latestAction": {
+    "actionDate": "2025-02-06",
+    "text": "Motion by Senator Thune to reconsider tabled in Senate by Yea-Nay Vote. 52 - 47. Record Vote Number: 38."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Executive Office of the President",
+   "partNumber": "22",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-08-30T11:00:21Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-22?format=json"
+  },
+  {
+   "citation": "PN12-14",
+   "congress": 119,
+   "description": "Troy Edgar, of California, to be Deputy Secretary of Homeland Security, vice John K. Tien, resigned.",
+   "latestAction": {
+    "actionDate": "2025-03-06",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 53 - 43. Record Vote Number: 108."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of Homeland Security",
+   "partNumber": "14",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-08-30T11:00:21Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-14?format=json"
+  },
+  {
+   "citation": "PN11-5",
+   "congress": 119,
+   "description": "Douglas Collins, of Georgia, to be Secretary of Veterans Affairs.",
+   "latestAction": {
+    "actionDate": "2025-02-04",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 77 - 23. Record Vote Number: 32."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of Veterans Affairs",
+   "partNumber": "05",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-08-30T11:00:21Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-5?format=json"
+  },
+  {
+   "citation": "PN11-19",
+   "congress": 119,
+   "description": "John Ratcliffe, of Texas, to be Director of the Central Intelligence Agency.",
+   "latestAction": {
+    "actionDate": "2025-01-23",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 74 - 25. Record Vote Number: 13."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Central Intelligence Agency",
+   "partNumber": "19",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-08-30T11:00:21Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-19?format=json"
+  },
+  {
+   "citation": "PN11-11",
+   "congress": 119,
+   "description": "Kristi Noem, of South Dakota, to be Secretary of Homeland Security.",
+   "latestAction": {
+    "actionDate": "2025-01-25",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 59 - 34. Record Vote Number: 17."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of Homeland Security",
+   "partNumber": "11",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-08-30T11:00:21Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-11?format=json"
+  },
+  {
+   "citation": "PN12-43",
+   "congress": 119,
+   "description": "Stephen Vaden, of Tennessee, to be Deputy Secretary of Agriculture, vice Xochitl Torres Small, resigned.",
+   "latestAction": {
+    "actionDate": "2025-06-10",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 51 - 44. Record Vote Number: 301."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of Agriculture",
+   "partNumber": "43",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-08-30T11:00:20Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-43?format=json"
+  },
+  {
+   "citation": "PN11-4",
+   "congress": 119,
+   "description": "Lori Chavez-DeRemer, of Oregon, to be Secretary of Labor.",
+   "latestAction": {
+    "actionDate": "2025-03-10",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 67 - 32. Record Vote Number: 111."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of Labor",
+   "partNumber": "04",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-06-27T11:01:13Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-4?format=json"
+  },
+  {
+   "citation": "PN11-12",
+   "congress": 119,
+   "description": "Brooke Rollins, of Texas, to be Secretary of Agriculture.",
+   "latestAction": {
+    "actionDate": "2025-02-13",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 72 - 28. Record Vote Number: 53."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of Agriculture",
+   "partNumber": "12",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-06-27T11:01:13Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-12?format=json"
+  },
+  {
+   "citation": "PN26-20",
+   "congress": 119,
+   "description": "Andrew Hughes, of Texas, to be Deputy Secretary of Housing and Urban Development, vice Adrianne Todman, resigned.",
+   "latestAction": {
+    "actionDate": "2025-06-10",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 51 - 43. Record Vote Number: 303."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 26,
+   "organization": "Department of Housing and Urban Development",
+   "partNumber": "20",
+   "receivedDate": "2025-03-10",
+   "updateDate": "2025-06-11T11:00:19Z",
+   "url": "https://api.congress.gov/v3/nomination/119/26-20?format=json"
+  },
+  {
+   "citation": "PN12-38",
+   "congress": 119,
+   "description": "Michael Rigas, of Virginia, to be Deputy Secretary of State for Management and Resources, vice Richard R. Verma, resigned.",
+   "latestAction": {
+    "actionDate": "2025-05-14",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 51 - 46. Record Vote Number: 252."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of State",
+   "partNumber": "38",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-05-15T11:00:27Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-38?format=json"
+  },
+  {
+   "citation": "PN11-8",
+   "congress": 119,
+   "description": "Robert F. Kennedy, Jr., of California, to be Secretary of Health and Human Services.",
+   "latestAction": {
+    "actionDate": "2025-02-13",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 52 - 48. Record Vote Number: 52."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of Health and Human Services",
+   "partNumber": "08",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-05-10T11:00:18Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-8?format=json"
+  },
+  {
+   "citation": "PN12-32",
+   "congress": 119,
+   "description": "Janette Nesheiwat, of New York, to be Medical Director in the Regular Corps of the Public Health Service, subject to qualifications therefor as provided by law and regulations, and to be Surgeon General of the Public Health Service for a term of four years, vice Vivek Hallegere Murthy, resigned.",
+   "latestAction": {
+    "actionDate": "2025-05-07",
+    "text": "Received message of withdrawal of nomination from the President."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Public Health Service",
+   "partNumber": "32",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-05-08T11:00:18Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-32?format=json"
+  },
+  {
+   "citation": "PN11-13",
+   "congress": 119,
+   "description": "Marco Rubio, of Florida, to be Secretary of State.",
+   "latestAction": {
+    "actionDate": "2025-01-20",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 99 - 0. Record Vote Number: 8."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of State",
+   "partNumber": "13",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-04-18T11:00:16Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-13?format=json"
+  },
+  {
+   "citation": "PN12-15",
+   "congress": 119,
+   "description": "Michael Faulkender, of Maryland, to be Deputy Secretary of the Treasury, vice Adewale O. Adeyemo, resigned.",
+   "latestAction": {
+    "actionDate": "2025-03-26",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 53 - 43. Record Vote Number: 149."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of the Treasury",
+   "partNumber": "15",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-03-27T11:00:20Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-15?format=json"
+  },
+  {
+   "citation": "PN12-25",
+   "congress": 119,
+   "description": "Christopher Landau, of Maryland, to be Deputy Secretary of State, vice Kurt Campbell, resigned.",
+   "latestAction": {
+    "actionDate": "2025-03-24",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 60 - 31. Record Vote Number: 137."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 12,
+   "organization": "Department of State",
+   "partNumber": "25",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-03-25T11:00:23Z",
+   "url": "https://api.congress.gov/v3/nomination/119/12-25?format=json"
+  },
+  {
+   "citation": "PN11-17",
+   "congress": 119,
+   "description": "Jamieson Greer, of Maryland, to be United States Trade Representative, with the rank of Ambassador Extraordinary and Plenipotentiary.",
+   "latestAction": {
+    "actionDate": "2025-02-26",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 56 - 43. Record Vote Number: 94."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Executive Office of the President",
+   "partNumber": "17",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-02-27T12:00:17Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-17?format=json"
+  },
+  {
+   "citation": "PN11-23",
+   "congress": 119,
+   "description": "Lee Zeldin, of New York, to be Administrator of the Environmental Protection Agency.",
+   "latestAction": {
+    "actionDate": "2025-01-29",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 24."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Environmental Protection Agency",
+   "partNumber": "23",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-01-30T12:00:17Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-23?format=json"
+  },
+  {
+   "citation": "PN11-1",
+   "congress": 119,
+   "description": "Scott Bessent, of South Carolina, to be Secretary of the Treasury.",
+   "latestAction": {
+    "actionDate": "2025-01-27",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 68 - 29. Record Vote Number: 19."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of the Treasury",
+   "partNumber": "01",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-01-28T12:00:19Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-1?format=json"
+  },
+  {
+   "citation": "PN11-7",
+   "congress": 119,
+   "description": "Peter Hegseth, of Tennessee, to be Secretary of Defense.",
+   "latestAction": {
+    "actionDate": "2025-01-24",
+    "text": "Confirmed by the Senate by Yea-Nay Vote. 51 - 50. Record Vote Number: 15."
+   },
+   "nominationType": {
+    "isCivilian": true
+   },
+   "number": 11,
+   "organization": "Department of Defense",
+   "partNumber": "07",
+   "receivedDate": "2025-01-20",
+   "updateDate": "2025-01-25T12:00:16Z",
+   "url": "https://api.congress.gov/v3/nomination/119/11-7?format=json"
+  }
+ ]
+}

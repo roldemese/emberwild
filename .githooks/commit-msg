@@ -1,0 +1,5 @@
+#!/bin/sh
+# Drop every Co-authored-by trailer before the commit is saved. Other trailers stay.
+set -e
+root=$(CDPATH= cd -- "$(dirname "$0")/.." && pwd)
+exec node "$root/scripts/push-gate.mjs" --strip "$1"

@@ -1,0 +1,1 @@
+{"item": 2, "seed": 20261109, "n": 2000000, "result": "FAIL", "bar": "a hold of 7 days or less catches at least 99.5 percent and still pays by day 7", "caught_day_0": 0.712446, "caught_day_7": 0.731568, "smallest_hold_for_99_5": 158, "paid7_at_that_hold": 0.0, "any_hold_meets_both": false}

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Emberwild act or bill record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "recordType", "id", "kind", "status", "title", "source", "sections"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "recordType": { "enum": ["act", "bill"] },
+    "id": { "type": "string" },
+    "kind": { "enum": ["decree", "custom", "manner"] },
+    "status": { "enum": ["PROPOSED", "PROPOSED AMENDMENT", "APPROVED_NOT_PASSED", "PROCLAIMED", "SEALED", "IN_FORCE", "UNVERIFIED"] },
+    "title": { "anyOf": [{ "$ref": "#/$defs/text" }, { "type": "null" }] },
+    "source": { "anyOf": [{ "$ref": "#/$defs/source" }, { "type": "null" }] },
+    "sections": { "type": "array", "items": { "$ref": "#/$defs/section" } }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "recordType": { "const": "act" } } },
+      "then": {
+        "allOf": [
+          {
+            "if": { "properties": { "kind": { "const": "decree" } } },
+            "then": { "properties": { "id": { "pattern": "^D-[1-9][0-9]*$" } } }
+          },
+          {
+            "if": { "properties": { "kind": { "const": "custom" } } },
+            "then": { "properties": { "id": { "pattern": "^C-[1-9][0-9]*$" } } }
+          },
+          {
+            "if": { "properties": { "kind": { "const": "manner" } } },
+            "then": { "properties": { "id": { "pattern": "^M-[1-9][0-9]*$" } } }
+          }
+        ]
+      },
+      "else": { "properties": { "id": { "pattern": "^Bill [1-9][0-9]*[A-Z]?$" } } }
+    },
+    {
+      "if": { "properties": { "status": { "const": "UNVERIFIED" } } },
+      "then": {
+        "properties": { "sections": { "maxItems": 0 } }
+      },
+      "else": {
+        "properties": {
+          "title": { "$ref": "#/$defs/text" },
+          "source": { "$ref": "#/$defs/source" },
+          "sections": { "minItems": 1 }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "text": { "type": "string", "pattern": "\\S" },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "line"],
+      "properties": {
+        "file": { "type": "string", "pattern": "^(?:[A-Za-z0-9_][A-Za-z0-9_.-]*/)*[A-Za-z0-9_][A-Za-z0-9_.-]*$" },
+        "line": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+        "endLine": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 }
+      }
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "text", "source"],
+      "properties": {
+        "id": { "$ref": "#/$defs/text" },
+        "title": { "$ref": "#/$defs/text" },
+        "text": { "$ref": "#/$defs/text" },
+        "source": { "$ref": "#/$defs/source" }
+      }
+    }
+  }
+}

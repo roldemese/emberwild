@@ -1,0 +1,452 @@
+record_date,account_type,open_millions,close_millions
+2008-09-02,Federal Reserve Account,4681,4029
+2008-09-02,Tax and Loan Note Accounts (Table V),2192,32434
+2008-09-03,Federal Reserve Account,4029,5606
+2008-09-03,Tax and Loan Note Accounts (Table V),32434,6047
+2008-09-04,Federal Reserve Account,5606,4649
+2008-09-04,Tax and Loan Note Accounts (Table V),6047,5260
+2008-09-05,Federal Reserve Account,4649,4434
+2008-09-05,Tax and Loan Note Accounts (Table V),5260,1177
+2008-09-08,Federal Reserve Account,4434,4570
+2008-09-08,Tax and Loan Note Accounts (Table V),1177,1996
+2008-09-09,Federal Reserve Account,4570,5127
+2008-09-09,Tax and Loan Note Accounts (Table V),1996,16572
+2008-09-10,Federal Reserve Account,5127,5412
+2008-09-10,Tax and Loan Note Accounts (Table V),16572,11285
+2008-09-11,Federal Reserve Account,5412,4175
+2008-09-11,Tax and Loan Note Accounts (Table V),11285,5691
+2008-09-12,Federal Reserve Account,4175,4798
+2008-09-12,Tax and Loan Note Accounts (Table V),5691,12846
+2008-09-15,Federal Reserve Account,4798,5069
+2008-09-15,Tax and Loan Note Accounts (Table V),12846,16124
+2008-09-16,Federal Reserve Account,5069,5440
+2008-09-16,Tax and Loan Note Accounts (Table V),16124,31681
+2008-09-17,Federal Reserve Account,5440,5512
+2008-09-17,Tax and Loan Note Accounts (Table V),31681,32049
+2008-09-18,Federal Reserve Account,5512,5345
+2008-09-18,Supplementary Financing Prog,0,39988
+2008-09-18,Tax and Loan Note Accounts (Table V),32049,6907
+2008-09-19,Federal Reserve Account,5345,5378
+2008-09-19,Supplementary Financing Prog,39988,99971
+2008-09-19,Tax and Loan Note Accounts (Table V),6907,13780
+2008-09-22,Federal Reserve Account,5378,4428
+2008-09-22,Supplementary Financing Prog,99971,159806
+2008-09-22,Tax and Loan Note Accounts (Table V),13780,24733
+2008-09-23,Federal Reserve Account,4428,4535
+2008-09-23,Supplementary Financing Prog,159806,159806
+2008-09-23,Tax and Loan Note Accounts (Table V),24733,23091
+2008-09-24,Federal Reserve Account,4535,5175
+2008-09-24,Supplementary Financing Prog,159806,159806
+2008-09-24,Tax and Loan Note Accounts (Table V),23091,16513
+2008-09-25,Federal Reserve Account,5175,4976
+2008-09-25,Supplementary Financing Prog,159806,199806
+2008-09-25,Tax and Loan Note Accounts (Table V),16513,28644
+2008-09-26,Federal Reserve Account,4976,3899
+2008-09-26,Supplementary Financing Prog,199806,239769
+2008-09-26,Tax and Loan Note Accounts (Table V),28644,25496
+2008-09-29,Federal Reserve Account,3899,5464
+2008-09-29,Supplementary Financing Prog,239769,299491
+2008-09-29,Tax and Loan Note Accounts (Table V),25496,30522
+2008-09-30,Federal Reserve Account,5464,32988
+2008-09-30,Supplementary Financing Prog,299491,299491
+2008-09-30,Tax and Loan Note Accounts (Table V),30522,39129
+2008-10-01,Federal Reserve Account,32988,5278
+2008-10-01,Supplementary Financing Prog,299491,344473
+2008-10-01,Tax and Loan Note Accounts (Table V),39129,44138
+2008-10-02,Federal Reserve Account,5278,5535
+2008-10-02,Supplementary Financing Prog,344473,354409
+2008-10-02,Tax and Loan Note Accounts (Table V),44138,48771
+2008-10-03,Federal Reserve Account,5535,11101
+2008-10-03,Supplementary Financing Prog,354409,399355
+2008-10-03,Tax and Loan Note Accounts (Table V),48771,19925
+2008-10-06,Federal Reserve Account,11101,4894
+2008-10-06,Supplementary Financing Prog,399355,399355
+2008-10-06,Tax and Loan Note Accounts (Table V),19925,25351
+2008-10-07,Federal Reserve Account,4894,6095
+2008-10-07,Supplementary Financing Prog,399355,429324
+2008-10-07,Tax and Loan Note Accounts (Table V),25351,17742
+2008-10-08,Federal Reserve Account,6095,5544
+2008-10-08,Supplementary Financing Prog,429324,459246
+2008-10-08,Tax and Loan Note Accounts (Table V),17742,11535
+2008-10-09,Federal Reserve Account,5544,4804
+2008-10-09,Supplementary Financing Prog,459246,469193
+2008-10-09,Tax and Loan Note Accounts (Table V),11535,12403
+2008-10-10,Federal Reserve Account,4804,4648
+2008-10-10,Supplementary Financing Prog,469193,499129
+2008-10-10,Tax and Loan Note Accounts (Table V),12403,8172
+2008-10-14,Federal Reserve Account,4648,3987
+2008-10-14,Supplementary Financing Prog,499129,499129
+2008-10-14,Tax and Loan Note Accounts (Table V),8172,10740
+2008-10-15,Federal Reserve Account,3987,23983
+2008-10-15,Supplementary Financing Prog,499129,499129
+2008-10-15,Tax and Loan Note Accounts (Table V),10740,13007
+2008-10-16,Federal Reserve Account,23983,10293
+2008-10-16,Supplementary Financing Prog,499129,499109
+2008-10-16,Tax and Loan Note Accounts (Table V),13007,35819
+2008-10-17,Federal Reserve Account,10293,8064
+2008-10-17,Supplementary Financing Prog,499109,499109
+2008-10-17,Tax and Loan Note Accounts (Table V),35819,27906
+2008-10-20,Federal Reserve Account,8064,39452
+2008-10-20,Supplementary Financing Prog,499109,558987
+2008-10-20,Tax and Loan Note Accounts (Table V),27906,67934
+2008-10-21,Federal Reserve Account,39452,32602
+2008-10-21,Supplementary Financing Prog,558987,558987
+2008-10-21,Tax and Loan Note Accounts (Table V),67934,70920
+2008-10-22,Federal Reserve Account,32602,55625
+2008-10-22,Supplementary Financing Prog,558987,558987
+2008-10-22,Tax and Loan Note Accounts (Table V),70920,79897
+2008-10-23,Federal Reserve Account,55625,136672
+2008-10-23,Supplementary Financing Prog,558987,558864
+2008-10-23,Tax and Loan Note Accounts (Table V),79897,19955
+2008-10-24,Federal Reserve Account,136672,131905
+2008-10-24,Supplementary Financing Prog,558864,558864
+2008-10-24,Tax and Loan Note Accounts (Table V),19955,20779
+2008-10-27,Federal Reserve Account,131905,132693
+2008-10-27,Supplementary Financing Prog,558864,558864
+2008-10-27,Tax and Loan Note Accounts (Table V),20779,22337
+2008-10-28,Federal Reserve Account,132693,20589
+2008-10-28,Supplementary Financing Prog,558864,558864
+2008-10-28,Tax and Loan Note Accounts (Table V),22337,14450
+2008-10-29,Federal Reserve Account,20589,19484
+2008-10-29,Supplementary Financing Prog,558864,558864
+2008-10-29,Tax and Loan Note Accounts (Table V),14450,15695
+2008-10-30,Federal Reserve Account,19484,27494
+2008-10-30,Supplementary Financing Prog,558864,558851
+2008-10-30,Tax and Loan Note Accounts (Table V),15695,10097
+2008-10-31,Federal Reserve Account,27494,43998
+2008-10-31,Supplementary Financing Prog,558851,558851
+2008-10-31,Tax and Loan Note Accounts (Table V),10097,12109
+2008-11-03,Federal Reserve Account,43998,25419
+2008-11-03,Supplementary Financing Prog,558851,558851
+2008-11-03,Tax and Loan Note Accounts (Table V),12109,9422
+2008-11-04,Federal Reserve Account,25419,19041
+2008-11-04,Supplementary Financing Prog,558851,558851
+2008-11-04,Tax and Loan Note Accounts (Table V),9422,10173
+2008-11-05,Federal Reserve Account,19041,18652
+2008-11-05,Supplementary Financing Prog,558851,558851
+2008-11-05,Tax and Loan Note Accounts (Table V),10173,10520
+2008-11-06,Federal Reserve Account,18652,68773
+2008-11-06,Supplementary Financing Prog,558851,558892
+2008-11-06,Tax and Loan Note Accounts (Table V),10520,10576
+2008-11-07,Federal Reserve Account,68773,63322
+2008-11-07,Supplementary Financing Prog,558892,558892
+2008-11-07,Tax and Loan Note Accounts (Table V),10576,10530
+2008-11-10,Federal Reserve Account,63322,60354
+2008-11-10,Supplementary Financing Prog,558892,558892
+2008-11-10,Tax and Loan Note Accounts (Table V),10530,10548
+2008-11-12,Federal Reserve Account,60354,52985
+2008-11-12,Supplementary Financing Prog,558892,558892
+2008-11-12,Tax and Loan Note Accounts (Table V),10548,3115
+2008-11-13,Federal Reserve Account,52985,58912
+2008-11-13,Supplementary Financing Prog,558892,508956
+2008-11-13,Tax and Loan Note Accounts (Table V),3115,2082
+2008-11-14,Federal Reserve Account,58912,58338
+2008-11-14,Supplementary Financing Prog,508956,508956
+2008-11-14,Tax and Loan Note Accounts (Table V),2082,2097
+2008-11-17,Federal Reserve Account,58338,46608
+2008-11-17,Supplementary Financing Prog,508956,508956
+2008-11-17,Tax and Loan Note Accounts (Table V),2097,1997
+2008-11-18,Federal Reserve Account,46608,74265
+2008-11-18,Supplementary Financing Prog,508956,508956
+2008-11-18,Tax and Loan Note Accounts (Table V),1997,1994
+2008-11-19,Federal Reserve Account,74265,68457
+2008-11-19,Supplementary Financing Prog,508956,508956
+2008-11-19,Tax and Loan Note Accounts (Table V),1994,1722
+2008-11-20,Federal Reserve Account,68457,91193
+2008-11-20,Supplementary Financing Prog,508956,479054
+2008-11-20,Tax and Loan Note Accounts (Table V),1722,1996
+2008-11-21,Federal Reserve Account,91193,83394
+2008-11-21,Supplementary Financing Prog,479054,479054
+2008-11-21,Tax and Loan Note Accounts (Table V),1996,1920
+2008-11-24,Federal Reserve Account,83394,68933
+2008-11-24,Supplementary Financing Prog,479054,479054
+2008-11-24,Tax and Loan Note Accounts (Table V),1920,1926
+2008-11-25,Federal Reserve Account,68933,24054
+2008-11-25,Supplementary Financing Prog,479054,479054
+2008-11-25,Tax and Loan Note Accounts (Table V),1926,1992
+2008-11-26,Federal Reserve Account,24054,17355
+2008-11-26,Supplementary Financing Prog,479054,479054
+2008-11-26,Tax and Loan Note Accounts (Table V),1992,1961
+2008-11-28,Federal Reserve Account,17355,66385
+2008-11-28,Supplementary Financing Prog,479054,434107
+2008-11-28,Tax and Loan Note Accounts (Table V),1961,1964
+2008-12-01,Federal Reserve Account,66385,75691
+2008-12-01,Financial Institution Account,0,2000
+2008-12-01,Supplementary Financing Program,434107,434107
+2008-12-01,Tax and Loan Note Accounts (Table V),1964,1899
+2008-12-02,Federal Reserve Account,75691,77800
+2008-12-02,Financial Institution Account,2000,4000
+2008-12-02,Supplementary Financing Program,434107,434107
+2008-12-02,Tax and Loan Note Accounts (Table V),1899,1836
+2008-12-03,Federal Reserve Account,77800,57345
+2008-12-03,Financial Institution Account,4000,4000
+2008-12-03,Supplementary Financing Program,434107,434107
+2008-12-03,Tax and Loan Note Accounts (Table V),1836,1580
+2008-12-04,Federal Reserve Account,57345,55986
+2008-12-04,Financial Institution Account,4000,4000
+2008-12-04,Supplementary Financing Program,434107,404123
+2008-12-04,Tax and Loan Note Accounts (Table V),1580,1969
+2008-12-05,Federal Reserve Account,55986,49761
+2008-12-05,Financial Institution Accoun,4000,4000
+2008-12-05,Supplementary Financing Prog,404123,404123
+2008-12-05,Tax and Loan Note Accounts (Table V),1969,1992
+2008-12-08,Federal Reserve Account,49761,52080
+2008-12-08,Financial Institution Accoun,4000,4000
+2008-12-08,Supplementary Financing Prog,404123,404123
+2008-12-08,Tax and Loan Note Accounts (Table V),1992,1995
+2008-12-09,Federal Reserve Account,52080,47707
+2008-12-09,Financial Institution Accoun,4000,4000
+2008-12-09,Supplementary Financing Prog,404123,404123
+2008-12-09,Tax and Loan Note Accounts (Table V),1995,1988
+2008-12-10,Federal Reserve Account,47707,41646
+2008-12-10,Financial Institution Accoun,4000,4000
+2008-12-10,Supplementary Financing Prog,404123,404123
+2008-12-10,Tax and Loan Note Accounts (Table V),1988,1711
+2008-12-11,Federal Reserve Account,41646,48819
+2008-12-11,Financial Institution Accoun,4000,2000
+2008-12-11,Supplementary Financing Prog,404123,364177
+2008-12-11,Tax and Loan Note Accounts (Table V),1711,2015
+2008-12-12,Federal Reserve Account,48819,46964
+2008-12-12,Financial Institution Accoun,2000,2000
+2008-12-12,Supplementary Financing Prog,364177,364177
+2008-12-12,Tax and Loan Note Accounts (Table V),2015,1971
+2008-12-15,Federal Reserve Account,46964,122021
+2008-12-15,Financial Institution Account,2000,1515
+2008-12-15,Supplementary Financing Program,364177,364177
+2008-12-15,Tax and Loan Note Accounts (Table V),1971,1671
+2008-12-16,Federal Reserve Account,122021,125252
+2008-12-16,Financial Institution Account,1515,1515
+2008-12-16,Supplementary Financing Program,364177,364177
+2008-12-16,Tax and Loan Note Accounts (Table V),1671,1822
+2008-12-17,Federal Reserve Account,125252,120443
+2008-12-17,Financial Institution Account,1515,1515
+2008-12-17,Supplementary Financing Program,364177,364177
+2008-12-17,Tax and Loan Note Accounts (Table V),1822,1915
+2008-12-18,Federal Reserve Account,120443,127195
+2008-12-18,Financial Institution Accoun,1515,1515
+2008-12-18,Supplementary Financing Prog,364177,289247
+2008-12-18,Tax and Loan Note Accounts (Table V),1915,2013
+2008-12-19,Federal Reserve Account,127195,126586
+2008-12-19,Financial Institution Accoun,1515,1515
+2008-12-19,Supplementary Financing Prog,289247,289247
+2008-12-19,Tax and Loan Note Accounts (Table V),2013,1987
+2008-12-22,Federal Reserve Account,126586,132738
+2008-12-22,Financial Institution Accoun,1515,1515
+2008-12-22,Supplementary Financing Prog,289247,289247
+2008-12-22,Tax and Loan Note Accounts (Table V),1987,1914
+2008-12-23,Federal Reserve Account,132738,123782
+2008-12-23,Financial Institution Accoun,1515,1420
+2008-12-23,Supplementary Financing Prog,289247,289247
+2008-12-23,Tax and Loan Note Accounts (Table V),1914,1970
+2008-12-24,Federal Reserve Account,123782,118058
+2008-12-24,Financial Institution Accoun,1420,811
+2008-12-24,Supplementary Financing Prog,289247,289247
+2008-12-24,Tax and Loan Note Accounts (Table V),1970,2181
+2008-12-26,Federal Reserve Account,118058,115831
+2008-12-26,Financial Institution Accoun,811,0
+2008-12-26,Supplementary Financing Prog,289247,259325
+2008-12-26,Tax and Loan Note Accounts (Table V),2181,1901
+2008-12-29,Federal Reserve Account,115831,115724
+2008-12-29,Financial Institution Accoun,0,0
+2008-12-29,Supplementary Financing Prog,259325,259325
+2008-12-29,Tax and Loan Note Accounts (Table V),1901,1954
+2008-12-30,Federal Reserve Account,115724,112203
+2008-12-30,Financial Institution Accoun,0,0
+2008-12-30,Supplementary Financing Prog,259325,259325
+2008-12-30,Tax and Loan Note Accounts (Table V),1954,1916
+2008-12-31,Federal Reserve Account,112203,106123
+2008-12-31,Financial Institution Accoun,0,0
+2008-12-31,Supplementary Financing Prog,259325,259325
+2008-12-31,Tax and Loan Note Accounts (Table V),1916,1199
+2020-03-02,Federal Reserve Account,357251,403798
+2020-03-02,Supplementary Financing Program Account,0,0
+2020-03-02,Short-Term Cash Investments (Table V),0,0
+2020-03-03,Federal Reserve Account,403798,386591
+2020-03-03,Supplementary Financing Program Account,0,0
+2020-03-03,Short-Term Cash Investments (Table V),0,0
+2020-03-04,Federal Reserve Account,386591,381302
+2020-03-04,Supplementary Financing Program Account,0,0
+2020-03-04,Short-Term Cash Investments (Table V),0,0
+2020-03-05,Federal Reserve Account,381302,379451
+2020-03-05,Supplementary Financing Program Account,0,0
+2020-03-05,Short-Term Cash Investments (Table V),0,0
+2020-03-06,Federal Reserve Account,379451,375464
+2020-03-06,Supplementary Financing Program Account,0,0
+2020-03-06,Short-Term Cash Investments (Table V),0,0
+2020-03-09,Federal Reserve Account,375464,390574
+2020-03-09,Supplementary Financing Program Account,0,0
+2020-03-09,Short-Term Cash Investments (Table V),0,0
+2020-03-10,Federal Reserve Account,390574,395134
+2020-03-10,Supplementary Financing Program Account,0,0
+2020-03-10,Short-Term Cash Investments (Table V),0,0
+2020-03-11,Federal Reserve Account,395134,372337
+2020-03-11,Supplementary Financing Program Account,0,0
+2020-03-11,Short-Term Cash Investments (Table V),0,0
+2020-03-12,Federal Reserve Account,372337,318828
+2020-03-12,Supplementary Financing Program Account,0,0
+2020-03-12,Short-Term Cash Investments (Table V),0,0
+2020-03-13,Federal Reserve Account,318828,325866
+2020-03-13,Supplementary Financing Program Account,0,0
+2020-03-13,Short-Term Cash Investments (Table V),0,0
+2020-03-16,Federal Reserve Account,325866,417801
+2020-03-16,Supplementary Financing Program Account,0,0
+2020-03-16,Short-Term Cash Investments (Table V),0,0
+2020-03-17,Federal Reserve Account,417801,422448
+2020-03-17,Supplementary Financing Program Account,0,0
+2020-03-17,Short-Term Cash Investments (Table V),0,0
+2020-03-18,Federal Reserve Account,422448,401354
+2020-03-18,Supplementary Financing Program Account,0,0
+2020-03-18,Short-Term Cash Investments (Table V),0,0
+2020-03-19,Federal Reserve Account,401354,392511
+2020-03-19,Supplementary Financing Program Account,0,0
+2020-03-19,Short-Term Cash Investments (Table V),0,0
+2020-03-20,Federal Reserve Account,392511,382896
+2020-03-20,Supplementary Financing Program Account,0,0
+2020-03-20,Short-Term Cash Investments (Table V),0,0
+2020-03-23,Federal Reserve Account,382896,394910
+2020-03-23,Supplementary Financing Program Account,0,0
+2020-03-23,Short-Term Cash Investments (Table V),0,0
+2020-03-24,Federal Reserve Account,394910,410766
+2020-03-24,Supplementary Financing Program Account,0,0
+2020-03-24,Short-Term Cash Investments (Table V),0,0
+2020-03-25,Federal Reserve Account,410766,384890
+2020-03-25,Supplementary Financing Program Account,0,0
+2020-03-25,Short-Term Cash Investments (Table V),0,0
+2020-03-26,Federal Reserve Account,384890,382097
+2020-03-26,Supplementary Financing Program Account,0,0
+2020-03-26,Short-Term Cash Investments (Table V),0,0
+2020-03-27,Federal Reserve Account,382097,397619
+2020-03-27,Supplementary Financing Program Account,0,0
+2020-03-27,Short-Term Cash Investments (Table V),0,0
+2020-03-30,Federal Reserve Account,397619,407730
+2020-03-30,Supplementary Financing Program Account,0,0
+2020-03-30,Short-Term Cash Investments (Table V),0,0
+2020-03-31,Federal Reserve Account,407730,515257
+2020-03-31,Supplementary Financing Program Account,0,0
+2020-03-31,Short-Term Cash Investments (Table V),0,0
+2020-04-01,Federal Reserve Account,515257,506933
+2020-04-01,Supplementary Financing Program Account,0,0
+2020-04-01,Short-Term Cash Investments (Table V),0,0
+2020-04-02,Federal Reserve Account,506933,615537
+2020-04-02,Supplementary Financing Program Account,0,0
+2020-04-02,Short-Term Cash Investments (Table V),0,0
+2020-04-03,Federal Reserve Account,615537,673488
+2020-04-03,Supplementary Financing Program Account,0,0
+2020-04-03,Short-Term Cash Investments (Table V),0,0
+2020-04-06,Federal Reserve Account,673488,676457
+2020-04-06,Supplementary Financing Program Account,0,0
+2020-04-06,Short-Term Cash Investments (Table V),0,0
+2020-04-07,Federal Reserve Account,676457,750414
+2020-04-07,Supplementary Financing Program Account,0,0
+2020-04-07,Short-Term Cash Investments (Table V),0,0
+2020-04-08,Federal Reserve Account,750414,827178
+2020-04-08,Supplementary Financing Program Account,0,0
+2020-04-08,Short-Term Cash Investments (Table V),0,0
+2020-04-09,Federal Reserve Account,827178,898910
+2020-04-09,Supplementary Financing Program Account,0,0
+2020-04-09,Short-Term Cash Investments (Table V),0,0
+2020-04-10,Federal Reserve Account,898910,881941
+2020-04-10,Supplementary Financing Program Account,0,0
+2020-04-10,Short-Term Cash Investments (Table V),0,0
+2020-04-13,Federal Reserve Account,881941,868878
+2020-04-13,Supplementary Financing Program Account,0,0
+2020-04-13,Short-Term Cash Investments (Table V),0,0
+2020-04-14,Federal Reserve Account,868878,958940
+2020-04-14,Supplementary Financing Program Account,0,0
+2020-04-14,Short-Term Cash Investments (Table V),0,0
+2020-04-15,Federal Reserve Account,958940,856155
+2020-04-15,Supplementary Financing Program Account,0,0
+2020-04-15,Short-Term Cash Investments (Table V),0,0
+2020-04-16,Federal Reserve Account,856155,909739
+2020-04-16,Supplementary Financing Program Account,0,0
+2020-04-16,Short-Term Cash Investments (Table V),0,0
+2020-04-17,Federal Reserve Account,909739,889042
+2020-04-17,Supplementary Financing Program Account,0,0
+2020-04-17,Short-Term Cash Investments (Table V),0,0
+2020-04-20,Federal Reserve Account,889042,857911
+2020-04-20,Supplementary Financing Program Account,0,0
+2020-04-20,Short-Term Cash Investments (Table V),0,0
+2020-04-21,Federal Reserve Account,857911,924544
+2020-04-21,Supplementary Financing Program Account,0,0
+2020-04-21,Short-Term Cash Investments (Table V),0,0
+2020-04-22,Federal Reserve Account,924544,949999
+2020-04-22,Supplementary Financing Program Account,0,0
+2020-04-22,Short-Term Cash Investments (Table V),0,0
+2020-04-23,Federal Reserve Account,949999,1006551
+2020-04-23,Supplementary Financing Program Account,0,0
+2020-04-23,Short-Term Cash Investments (Table V),0,0
+2020-04-24,Federal Reserve Account,1006551,965931
+2020-04-24,Supplementary Financing Program Account,0,0
+2020-04-24,Short-Term Cash Investments (Table V),0,0
+2020-04-27,Federal Reserve Account,965931,961804
+2020-04-27,Supplementary Financing Program Account,0,0
+2020-04-27,Short-Term Cash Investments (Table V),0,0
+2020-04-28,Federal Reserve Account,961804,1040169
+2020-04-28,Supplementary Financing Program Account,0,0
+2020-04-28,Short-Term Cash Investments (Table V),0,0
+2020-04-29,Federal Reserve Account,1040169,1076232
+2020-04-29,Supplementary Financing Program Account,0,0
+2020-04-29,Short-Term Cash Investments (Table V),0,0
+2020-04-30,Federal Reserve Account,1076232,1180035
+2020-04-30,Supplementary Financing Program Account,0,0
+2020-04-30,Short-Term Cash Investments (Table V),0,0
+2020-05-01,Federal Reserve Account,1180035,1100958
+2020-05-01,Supplementary Financing Program Account,0,0
+2020-05-01,Short-Term Cash Investments (Table V),0,0
+2020-05-04,Federal Reserve Account,1100958,1099175
+2020-05-04,Supplementary Financing Program Account,0,0
+2020-05-04,Short-Term Cash Investments (Table V),0,0
+2020-05-05,Federal Reserve Account,1099175,1167077
+2020-05-05,Supplementary Financing Program Account,0,0
+2020-05-05,Short-Term Cash Investments (Table V),0,0
+2020-05-06,Federal Reserve Account,1167077,1143268
+2020-05-06,Supplementary Financing Program Account,0,0
+2020-05-06,Short-Term Cash Investments (Table V),0,0
+2020-05-07,Federal Reserve Account,1143268,1198455
+2020-05-07,Supplementary Financing Program Account,0,0
+2020-05-07,Short-Term Cash Investments (Table V),0,0
+2020-05-08,Federal Reserve Account,1198455,1193614
+2020-05-08,Supplementary Financing Program Account,0,0
+2020-05-08,Short-Term Cash Investments (Table V),0,0
+2020-05-11,Supplementary Financing Program Account,0,0
+2020-05-11,Federal Reserve Account,1193614,1151999
+2020-05-11,Short-Term Cash Investments (Table V),0,0
+2020-05-12,Federal Reserve Account,1151999,1172993
+2020-05-12,Supplementary Financing Program Account,0,0
+2020-05-12,Short-Term Cash Investments (Table V),0,0
+2020-05-13,Federal Reserve Account,1172993,1138172
+2020-05-13,Supplementary Financing Program Account,0,0
+2020-05-13,Short-Term Cash Investments (Table V),0,0
+2020-05-14,Federal Reserve Account,1138172,1206011
+2020-05-14,Supplementary Financing Program Account,0,0
+2020-05-14,Short-Term Cash Investments (Table V),0,0
+2020-05-15,Federal Reserve Account,1206011,1185006
+2020-05-15,Supplementary Financing Program Account,0,0
+2020-05-15,Short-Term Cash Investments (Table V),0,0
+2020-05-18,Federal Reserve Account,1185006,1188332
+2020-05-18,Supplementary Financing Program Account,0,0
+2020-05-18,Short-Term Cash Investments (Table V),0,0
+2020-05-19,Federal Reserve Account,1188332,1218209
+2020-05-19,Supplementary Financing Program Account,0,0
+2020-05-19,Short-Term Cash Investments (Table V),0,0
+2020-05-20,Federal Reserve Account,1218209,1193297
+2020-05-20,Supplementary Financing Program Account,0,0
+2020-05-20,Short-Term Cash Investments (Table V),0,0
+2020-05-21,Federal Reserve Account,1193297,1270885
+2020-05-21,Supplementary Financing Program Account,0,0
+2020-05-21,Short-Term Cash Investments (Table V),0,0
+2020-05-22,Federal Reserve Account,1270885,1302819
+2020-05-22,Supplementary Financing Program Account,0,0
+2020-05-22,Short-Term Cash Investments (Table V),0,0
+2020-05-26,Federal Reserve Account,1302819,1364378
+2020-05-26,Supplementary Financing Program Account,0,0
+2020-05-26,Short-Term Cash Investments (Table V),0,0
+2020-05-27,Federal Reserve Account,1364378,1326897
+2020-05-27,Supplementary Financing Program Account,0,0
+2020-05-27,Short-Term Cash Investments (Table V),0,0
+2020-05-28,Federal Reserve Account,1326897,1414981
+2020-05-28,Supplementary Financing Program Account,0,0
+2020-05-28,Short-Term Cash Investments (Table V),0,0
+2020-05-29,Federal Reserve Account,1414981,1449129
+2020-05-29,Supplementary Financing Program Account,0,0
+2020-05-29,Short-Term Cash Investments (Table V),0,0

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <title>The Living Chronicle &amp; Solstice Observatory</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./atlas.css">
+  <script type="module" src="./atlas.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#scrubber">Skip to the time scrubber</a>
+
+  <header class="mast">
+    <p class="mast-mark" aria-hidden="true">🍂🔥</p>
+    <h1>The Living Chronicle <span class="amp">&amp;</span> Solstice Observatory</h1>
+    <p class="mast-line">Scrub any moment from the naming of Emberwild to the solstice opening, and read what the open shelf held then.</p>
+    <p class="mast-fine">This page is for reading. It does not mint, send a notice, or move a holding. The Leaf stays at 0.</p>
+  </header>
+
+  <main id="atlas" data-ready="false">
+    <section class="observatory card" aria-labelledby="observatory-heading">
+      <div class="obs-clock">
+        <h2 id="observatory-heading">Solstice observatory</h2>
+        <p class="obs-label">The 🍂🔥 clock, now</p>
+        <p class="obs-stamp" id="live-stamp" role="timer" aria-live="off">…</p>
+        <p class="obs-date" id="live-date">&nbsp;</p>
+        <div class="countdown" id="countdown" role="group" aria-label="Time until Year 1 opens">
+          <div class="count-cell"><span class="count-number" id="count-days">–</span><span class="count-unit">days</span></div>
+          <div class="count-cell"><span class="count-number" id="count-hours">–</span><span class="count-unit">hours</span></div>
+          <div class="count-cell"><span class="count-number" id="count-minutes">–</span><span class="count-unit">minutes</span></div>
+          <div class="count-cell"><span class="count-number" id="count-seconds">–</span><span class="count-unit">seconds</span></div>
+        </div>
+        <p class="obs-target" id="opening-line">&nbsp;</p>
+        <p class="obs-fine" id="clock-rule">&nbsp;</p>
+      </div>
+      <div class="obs-sky" id="sky" aria-hidden="true"></div>
+    </section>
+
+    <section class="scrub card" id="scrub" aria-labelledby="scrub-heading">
+      <div class="scrub-head">
+        <h2 id="scrub-heading">The moment shown</h2>
+        <p class="scrub-stamp"><output id="scrub-stamp" for="scrubber">…</output> <span class="scrub-date" id="scrub-date"></span> <span class="live-flag" id="live-flag" hidden>following the clock</span></p>
+      </div>
+      <div class="track" id="track">
+        <div class="track-marks" id="track-marks" aria-hidden="true"></div>
+        <input type="range" id="scrubber" min="0" max="1" step="1" value="0" aria-label="Moment on the record, in 🍂🔥 time" aria-describedby="scrub-keys">
+        <div class="track-ends" aria-hidden="true"><span id="track-begin"></span><span id="track-record"></span><span id="track-end"></span></div>
+      </div>
+      <div class="scrub-controls">
+        <button type="button" data-jump="begin">The naming</button>
+        <button type="button" data-step="-1" aria-label="Earlier dated line">◀ Earlier line</button>
+        <button type="button" data-step="1" aria-label="Later dated line">Later line ▶</button>
+        <button type="button" data-jump="record">End of the record</button>
+        <button type="button" data-jump="now">Now</button>
+        <button type="button" data-jump="opening">Solstice opening</button>
+        <label class="scrub-field">Go to <input type="datetime-local" id="scrub-field" step="60"> <abbr title="Emberwild Time">EWT</abbr></label>
+      </div>
+    </section>
+
+    <div class="scrub-notes">
+      <p class="scrub-summary" id="moment-summary" aria-live="polite"></p>
+      <p class="scrub-keys" id="scrub-keys">On the scrubber, arrow keys move one hour. Shift and an arrow move one minute. Page Up and Page Down move one day. Home and End go to the naming and the opening.</p>
+    </div>
+
+    <div class="moment">
+      <div class="moment-col">
+        <section class="card acts" aria-labelledby="acts-heading">
+          <h2 id="acts-heading">Acts at this moment</h2>
+          <p class="panel-line" id="acts-counts"></p>
+          <div id="acts-groups"></div>
+          <p class="panel-fine">Choose an act to trace its lineage.</p>
+        </section>
+
+        <section class="card leaf" aria-labelledby="leaf-heading">
+          <h2 id="leaf-heading"><span aria-hidden="true">🍂</span> Leaf</h2>
+          <p class="figure"><span class="figure-number" id="leaf-number">–</span> <span class="figure-unit">🍂</span></p>
+          <ul class="facts" id="leaf-facts"></ul>
+          <h3>What the record says of the Leaf</h3>
+          <ul class="line-links" id="leaf-lines"></ul>
+        </section>
+      </div>
+
+      <div class="moment-col">
+        <section class="card estates" aria-labelledby="estates-heading">
+          <h2 id="estates-heading">Estate map</h2>
+          <p class="panel-line" id="estates-line"></p>
+          <div class="map" id="map"></div>
+          <div id="roll-wrap">
+            <p class="roll-line" id="roll-line"></p>
+            <div id="roll"></div>
+          </div>
+          <div class="estate-detail" id="estate-detail" aria-live="polite"></div>
+          <p class="panel-fine" id="estates-fine"></p>
+        </section>
+
+        <section class="card chit" aria-labelledby="chit-heading">
+          <h2 id="chit-heading"><span aria-hidden="true">🎫</span> Chit ledger</h2>
+          <p class="figure"><span class="figure-number" id="chit-number">–</span> <span class="figure-unit" id="chit-unit"></span></p>
+          <ul class="facts" id="chit-facts"></ul>
+          <h3>Chit lines in force</h3>
+          <ul class="line-links" id="chit-lines"></ul>
+        </section>
+      </div>
+    </div>
+
+    <section class="card lineage" id="lineage" aria-labelledby="lineage-heading">
+      <h2 id="lineage-heading">Provenance and amendment</h2>
+      <div class="principles" id="principle-line"></div>
+      <div id="lineage-body">
+        <p class="panel-fine">No act is chosen yet.</p>
+      </div>
+    </section>
+
+    <section class="card chronicle" id="chronicle" aria-labelledby="chronicle-heading">
+      <h2 id="chronicle-heading">The chronicle, line by line</h2>
+      <div class="principles" id="chronicle-rule"></div>
+      <p class="panel-line" id="chronicle-line"></p>
+      <div id="chronicle-body"></div>
+    </section>
+
+    <section class="card shelf" id="shelf" aria-labelledby="shelf-heading">
+      <h2 id="shelf-heading">The shelf this was read from</h2>
+      <div id="shelf-body"></div>
+      <p class="panel-line">The same record, set for paper: <a href="./folio/founding-folio.html">the Founding Folio</a> (<a href="./folio/FOUNDING_FOLIO.md">plain text</a>).</p>
+    </section>
+  </main>
+
+  <noscript>
+    <p class="noscript">This atlas needs scripts to scrub time. The same record is set for reading in <a href="./folio/founding-folio.html">the Founding Folio</a>, which needs none.</p>
+  </noscript>
+
+  <footer class="foot">
+    <p>Everything on this page is served from this folder. It asks nothing of any other host, and it keeps nothing about a visitor.</p>
+  </footer>
+</body>
+</html>

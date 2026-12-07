@@ -1,0 +1,43 @@
+{
+  "shapes": [
+    {
+      "shape": "Japanese, Chinese, and Korean names",
+      "result": "PASS",
+      "detail": "田中たろう posted; 佐藤はな posted; 山田けん posted; 鈴木みさき posted; 高橋ゆい posted; 伊藤さくら posted; 王伟ㄨㄤˊㄨㄟˇ posted; 李娜ㄌㄧˇㄋㄚˋ posted; 金민준 posted"
+    },
+    {
+      "shape": "Cherokee pay",
+      "result": "PASS",
+      "detail": "ᏢᎪᎩ rejected; same skeleton true"
+    },
+    {
+      "shape": "Armenian son",
+      "result": "PASS",
+      "detail": "Տօո rejected; same skeleton true"
+    },
+    {
+      "shape": "Coptic cop",
+      "result": "PASS",
+      "detail": "ⲥⲟⲣ rejected; same skeleton true"
+    },
+    {
+      "shape": "Georgian soy",
+      "result": "PASS",
+      "detail": "Ⴝჿყ rejected; same skeleton true"
+    },
+    {
+      "shape": "Cyrillic pay",
+      "result": "PASS",
+      "detail": "рау rejected; same skeleton true"
+    },
+    {
+      "shape": "one Cyrillic letter",
+      "result": "PASS",
+      "detail": "rejected SIMULATION: one being holds one seat."
+    }
+  ],
+  "falseRejects": [],
+  "ref": "5cf1a5b",
+  "sha": "5cf1a5b203a864828822dc9ef1d3d4c7fc5844bd",
+  "result": "PASS"
+}

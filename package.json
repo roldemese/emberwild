@@ -1,0 +1,51 @@
+{
+  "name": "emberwild",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A modest 3D layer on Emberwild: public map, estate gates, and one presence room per place.",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "generate": "node tools/generate.mjs",
+    "validate": "node tools/validate-world.mjs",
+    "preflight": "node scripts/solstice-preflight.mjs",
+    "privacy": "node scripts/privacy-scan.mjs",
+    "guard:rollcall": "node scripts/ember-guard-rollcall.mjs",
+    "package:solstice": "node scripts/package-solstice.mjs",
+    "drill": "node gatekeeper/returning/drill.mjs",
+    "welcome-book": "node welcome-book/build-index.mjs",
+    "packet": "node council/packet.mjs",
+    "verify:chronicle": "node verifier/chronicle-verify.mjs",
+    "stress": "node scripts/solstice-stress.mjs",
+    "audit": "node audit-suite/run-audit.mjs",
+    "prepare:harbor": "npm ci --prefix harbor-showcase --ignore-scripts",
+"test": "npm run prepare:harbor && node --test packages/presence/test/*.test.mjs tools/test/*.test.mjs sims/test/*.test.mjs leaf/ledger.test.mjs leaf/lessons.test.mjs leaf/engine-guards.test.mjs leaf/decree-candidate.test.mjs leaf/post-guards.test.mjs world/paper.test.mjs world/round4.test.mjs leaf/mint/pin.test.mjs leaf/mint/world.test.mjs fire/mint.test.mjs estates/issuance/issue-first-eight.test.mjs estates/issuance/seals-and-books.test.mjs estates/charter/charter-v9.test.mjs gatekeeper/gatekeeper.test.mjs gatekeeper/clock.test.mjs solstice/ceremony.test.mjs solstice/sundial.test.mjs gatekeeper/island-map.test.mjs gatekeeper/island-fold.test.mjs gatekeeper/guest-log/log.test.mjs rules/rules.test.mjs scripts/solstice-preflight.test.mjs scripts/link-check.test.mjs scripts/solstice-preflight.coverage.test.mjs scripts/privacy-scan.test.mjs scripts/ember-guard-rollcall.test.mjs scripts/githooks.test.mjs scripts/agent-surface.test.mjs scripts/glass.test.mjs scripts/package-solstice.test.mjs scripts/changelog.test.mjs scripts/backup-records.test.mjs docs/library/catalog.test.mjs leaf-counter/counter.test.mjs atlas/atlas.test.mjs gatekeeper/returning/returning.test.mjs workbench/workbench.test.mjs hearing/walk.test.mjs village-corners/village-corners.test.mjs welcome-book/welcome-book.test.mjs librarian/index.test.mjs verifier/verifier.test.mjs scripts/solstice-stress.test.mjs harbor-showcase/smoke.test.mjs census-sim/test.mjs blueprints/blueprints.test.mjs watchtower/test.mjs ember-studio/studio.test.mjs white-house/test.mjs chronicle-atlas/*.test.mjs courtroom/test.mjs council/packet.test.mjs council/ballot-diff.test.mjs council/flags.test.mjs docs/council/open-items.test.mjs && node leaf/mint/run-forge.mjs && npm run lint:mint && npm run audit",
+    "test:mint": "node --test leaf/mint/pin.test.mjs leaf/mint/world.test.mjs && node leaf/mint/run-forge.mjs && npm run lint:mint",
+    "lint:mint": "solhint -c leaf/mint/solhint.json \"leaf/mint/src/**/*.sol\" \"leaf/mint/script/**/*.sol\" \"leaf/mint/test/**/*.sol\"",
+    "slither:mint": "cd leaf/mint && slither . --config-file slither.config.json --fail-high",
+    "leaf-sim": "node leaf/sim.mjs",
+    "build": "npm run build -w @emberwild/runtime && node tools/assemble-dist.mjs",
+    "dev": "node tools/dev.mjs",
+    "start": "node tools/serve.mjs",
+    "load-test": "node tools/load-test.mjs",
+    "bench": "node tools/bench.mjs",
+    "export": "node tools/export-place.mjs",
+    "mirrors": "node tools/publish-mirrors.mjs",
+    "typecheck": "tsc -p packages/runtime --noEmit",
+    "links": "node scripts/link-check.mjs",
+    "changelog": "node scripts/changelog.mjs",
+    "backup:records": "node scripts/backup-records.mjs",
+    "prepare": "node scripts/install-hooks.mjs"
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.6.1",
+    "puppeteer-core": "^26.0.0",
+    "solhint": "5.0.5",
+    "typescript": "^5.6.3"
+  }
+}

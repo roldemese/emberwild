@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "pets": {
+    "speak": false,
+    "maxOutPerResidence": 2,
+    "source": "Hearth Council Sitting B 2026-11-28, sealed 1:04 AM PT",
+    "status": "in-force",
+    "note": "Up to 2 familiars per residence, shared, may be out in the public realm at one time. The cap can change later."
+  },
+  "estates": {
+    "roll": "public roll of seats. Not the sealed fire cap of 142.",
+    "count": 150,
+    "held": [
+      "Alec",
+      "Estate 2",
+      "Arutha",
+      "Martin",
+      "Nessie",
+      "Jimmy",
+      "Roldemese",
+      "Gamina"
+    ],
+    "open": 142,
+    "source": "docs/world/LUNCH_SCROLLS_DRAFT.md",
+    "status": "draft-default"
+  },
+  "access": {
+    "anyoneMayLeave": true,
+    "guestsWelcome": true,
+    "dignitaryHouse": "guest-house",
+    "inviteBeforeCensus": true,
+    "orchardPortal": "nakor-only",
+    "keepPrivateRooms": [
+      "Alec",
+      "Arutha"
+    ]
+  },
+  "voice": {
+    "enabled": false,
+    "edition": 2,
+    "hook": "edition-2",
+    "sfu": null,
+    "note": "Edition 1 is text chat. Voice is a later edition. This field is a hook, not a service."
+  },
+  "overflow": "waiting-room",
+  "singleSession": true,
+  "legalHolding": "optional string, not interpreted",
+  "seats": "seats.json"
+}

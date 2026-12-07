@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="dark">
+    <meta name="referrer" content="no-referrer">
+    <meta name="robots" content="noindex, nofollow">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; img-src 'self' blob: data:; style-src 'self'; script-src 'self' 'unsafe-inline'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    >
+    <meta
+      name="description"
+      content="A procedural, silent Three.js study of the Emberwild lagoon at dusk."
+    >
+    <title>Emberwild Harbor · Dusk Sky</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.js",
+          "three/addons/": "./node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="./main.mjs"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#harbor-controls">Skip to harbor controls</a>
+    <canvas
+      id="harbor"
+      aria-label="Interactive 3D view of Emberwild Lagoon, the ridge Keep, Beacon Lantern, autumn shore, dock, heron, and three ships"
+      aria-describedby="scene-description"
+    ></canvas>
+
+    <div id="loading" class="loading" role="status" aria-live="polite">
+      <span class="loading-mark" aria-hidden="true"></span>
+      <span>Kindling the harbor light…</span>
+    </div>
+
+    <header class="masthead glass">
+      <div>
+        <p class="eyebrow">Emberwild · harbor study</p>
+        <h1>Lagoon at the edge of night</h1>
+      </div>
+      <p class="edition">PROCEDURAL / SILENT / LOCAL</p>
+    </header>
+
+    <section class="clock-card glass" aria-labelledby="clock-heading">
+      <p id="clock-heading" class="eyebrow">Live EWT · Bill 1 §6</p>
+      <time id="clock-stamp">Synchronizing…</time>
+      <p class="clock-note">No D0 · Year 1 opens at the solstice instant</p>
+    </section>
+
+    <main id="harbor-controls" class="control-deck glass" tabindex="-1">
+      <section class="time-controls" aria-labelledby="light-heading">
+        <div class="control-heading">
+          <div>
+            <p class="eyebrow" id="light-heading">Sky passage</p>
+            <p class="time-value"><span id="time-readout">6:00 PM</span> · <span id="light-phase">dusk</span></p>
+          </div>
+          <button id="live-time" class="compact-button" type="button" aria-pressed="true">
+            Live light
+          </button>
+        </div>
+        <label class="range-wrap" for="time-slider">
+          <span class="sr-only">Visual time of day</span>
+          <input
+            id="time-slider"
+            type="range"
+            min="0"
+            max="1439"
+            step="1"
+            value="1080"
+          >
+          <span class="range-labels" aria-hidden="true">
+            <span>Midnight</span>
+            <span>Dawn</span>
+            <span>Noon</span>
+            <span>Dusk</span>
+          </span>
+        </label>
+      </section>
+
+      <section class="camera-controls" aria-labelledby="camera-heading">
+        <p class="eyebrow" id="camera-heading">Camera passage</p>
+        <div class="preset-grid">
+          <button type="button" data-camera="Skipper's Helm" aria-pressed="false">Skipper’s Helm</button>
+          <button type="button" data-camera="Lantern Tower" aria-pressed="false">Lantern Tower</button>
+          <button type="button" data-camera="Lagoon Heron" aria-pressed="false">Lagoon Heron</button>
+          <button type="button" data-camera="Wide Harbor" aria-pressed="true">Wide Harbor</button>
+        </div>
+      </section>
+
+      <section class="capture-controls" aria-label="Local capture">
+        <button id="snapshot" class="snapshot-button" type="button">
+          <span aria-hidden="true">◫</span>
+          Save PNG
+        </button>
+        <span id="snapshot-status" role="status" aria-live="polite"></span>
+      </section>
+    </main>
+
+    <aside class="ledger-pins glass" aria-label="Pinned world counts">
+      <span>🍂 0</span>
+      <span>E-0000 · 0🎫</span>
+      <span>ROLL · 142</span>
+    </aside>
+
+    <div id="ship-labels" class="ship-labels" aria-hidden="true"></div>
+
+    <p id="scene-description" class="sr-only">
+      The Evening Star, The Rosen, and The Gabriel rest on a twilight lagoon. A heron
+      waits in the reeds while a beacon burns below the Keep and autumn oak ridge.
+      Drag to orbit, use the wheel to move closer, or choose a camera passage.
+    </p>
+
+    <section id="webgl-fallback" class="fallback glass" hidden>
+      <h2>The lagoon needs WebGL</h2>
+      <p>Enable hardware acceleration in a modern browser, then reload this local page.</p>
+    </section>
+
+    <noscript>
+      <p class="noscript">This procedural harbor needs JavaScript and WebGL to render.</p>
+    </noscript>
+  </body>
+</html>

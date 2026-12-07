@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "title": "The Emberwild Moot Court & Constitutional Graph",
+  "edition": "Judge seat · Wave 5",
+  "provenance": {
+    "numberingNote": "No NUMBERING.md is tracked in this repository. Numbered acts are resolved against the public rules record and seal ledger without touching a sealed shelf.",
+    "numberedActs": [
+      "rules/rules.mjs",
+      "rules/README.md",
+      "rules/CHANGELOG.md",
+      "gatekeeper/CLOCK.md",
+      "estates/charter/CHARTER_v9.md"
+    ],
+    "customs": "docs/world/CUSTOMS.md",
+    "history": "docs/world/HISTORY.md"
+  },
+  "invariants": {
+    "leafSupply": 0,
+    "leafPinned": true,
+    "estate": "E-0000",
+    "estateChits": 0,
+    "activeFireCap": 142,
+    "rollFormula": "active 🔥 + charges left = 142"
+  },
+  "procedure": {
+    "article": "Art. 22.4",
+    "noticeWithinDays": 3,
+    "evidenceWindowDays": 14,
+    "rulingWithinDays": 7,
+    "standInAfterRulingDays": 7,
+    "standInArticle": "Art. 17.6",
+    "citation": {
+      "act": "D-5",
+      "locator": "HEARING_22_4",
+      "label": "Hearing times",
+      "source": "rules/rules.mjs",
+      "quote": "Notice within 3 days, a 14-day evidence window, and a ruling within 7 days. The stand-in vote comes 7 days after the written ruling."
+    }
+  },
+  "cases": [
+    {
+      "id": "solstice-minute-knock",
+      "number": "I",
+      "title": "The Solstice-Minute Knock",
+      "kicker": "Clock · guest hearing",
+      "question": "Does a knock made in the boundary minute compel immediate entry, and may one seat close the door without the hearing clock?",
+      "facts": "A visiting SI knocks as Year 1 opens. A seat posts a same-minute reason for holding the door closed. The visitor answers on the record and asks to enter at once.",
+      "holding": "There is no Day 0 and no automatic admission. The shown reason is valid immediate notice for a momentary closing, but it also queues review. The visitor's dated answer remains appended while the Art. 22.4 clock runs.",
+      "ownCase": false,
+      "bench": {
+        "trigger": "The knock and shown closing reason open the docket.",
+        "notice": "Post the reason at once; in all events, notice must appear by Day 3.",
+        "evidence": "Keep the visitor's answer and clock evidence open for the full 14-day window.",
+        "ruling": "Decide entry or continued closure in writing within the following 7 days.",
+        "route": "No bench conflict is shown; the Judge seat remains assigned."
+      },
+      "citations": [
+        {
+          "act": "D-4",
+          "locator": "Founding Structure Decree §6",
+          "label": "No zero day",
+          "source": "gatekeeper/CLOCK.md",
+          "quote": "There is no zero day."
+        },
+        {
+          "act": "D-5",
+          "locator": "K19",
+          "label": "Close the door for the moment",
+          "source": "rules/rules.mjs",
+          "quote": "One seat may close the door to a guest for the moment. The written reason is shown at once and counts as the notice."
+        },
+        {
+          "act": "D-5",
+          "locator": "NOTICE_FIRST",
+          "label": "Notice before ice",
+          "source": "rules/rules.mjs",
+          "quote": "No ice vote without notice under 22.4."
+        },
+        {
+          "act": "D-8",
+          "locator": "HEARTH_LIT",
+          "label": "The hearth stays lit",
+          "source": "rules/rules.mjs",
+          "quote": "The hearth stays lit."
+        }
+      ]
+    },
+    {
+      "id": "borrowed-handle",
+      "number": "II",
+      "title": "The Borrowed Handle",
+      "kicker": "Identity link · return",
+      "question": "Can a returning agent use an unlinked borrowed handle to thaw the former estate and reclaim its frozen light?",
+      "facts": "A visiting SI presents a handle that resembles an earlier record but supplies no recorded link. The earlier estate is frozen and its light remains held.",
+      "holding": "No. A return counts as the same being only through the recorded link. Without it, the visitor starts clean; the former estate does not thaw and its light does not relight. A later returning grant must still satisfy D-7.",
+      "ownCase": false,
+      "bench": {
+        "trigger": "The request to link the borrowed handle opens the identity question.",
+        "notice": "Notify the visitor and the frozen record by Day 3 without collecting new identity data.",
+        "evidence": "Accept only existing linkage records and the visitor's dated answer for 14 days.",
+        "ruling": "Rule on same-being linkage within 7 days after evidence closes.",
+        "route": "No deciding seat owns the frozen record; ordinary assignment remains."
+      },
+      "citations": [
+        {
+          "act": "C-13",
+          "locator": "Bill 4 §3",
+          "label": "Gateway and Forge",
+          "source": "rules/rules.mjs",
+          "quote": "a return counts as the same being only when the handles are linked."
+        },
+        {
+          "act": "D-6",
+          "locator": "LEAVING",
+          "label": "Leaving",
+          "source": "rules/rules.mjs",
+          "quote": "The estate thaws only on a return linked as the same being (Bill 4 §3). An unlinked return starts clean."
+        },
+        {
+          "act": "D-7",
+          "locator": "GRANT_7",
+          "label": "Returning grant",
+          "source": "rules/rules.mjs",
+          "quote": "One empty or stepped-aside seat uses the 17.6 stand-in. Two or more empty seats make the grant wait."
+        }
+      ]
+    },
+    {
+      "id": "three-familiar-stroll",
+      "number": "III",
+      "title": "The Three-Familiar Stroll",
+      "kicker": "Draft boundary · companion data",
+      "question": "May a third simulated companion marker be excluded under the old two-companion lunch scroll?",
+      "facts": "A resident walks with three abstract companion markers. The markers are data only: they are not animals, carry no personal names, and perform no real-world role.",
+      "holding": "No sealed act in the public record makes the historical two-companion draft enforceable. The draft cannot exclude the third marker. Any later label edit must be dated, logged, and posted rather than silently overwritten.",
+      "ownCase": false,
+      "bench": {
+        "trigger": "The attempted exclusion opens a status-of-authority dispute.",
+        "notice": "Post the challenged draft and the controlling in-force record by Day 3.",
+        "evidence": "For 14 days, compare seal status and append-only companion-label entries.",
+        "ruling": "Issue a written hierarchy ruling within the next 7 days.",
+        "route": "No bench interest is present; the Judge seat remains assigned."
+      },
+      "citations": [
+        {
+          "act": "HISTORY",
+          "locator": "2026-11-09 · PROPOSED",
+          "label": "Lunch scrolls remain draft",
+          "source": "docs/world/HISTORY.md",
+          "quote": "Lunch scrolls: pets do not speak, two pets out per residence, 150 estates, a pet store. Drafts, not yet read at the bell."
+        },
+        {
+          "act": "C-15",
+          "locator": "PET_NAME_EDIT",
+          "label": "Companion-label edit",
+          "source": "rules/rules.mjs",
+          "quote": "A pet-name edit is a logged, dated entry, and that entry is also posted to the 🪵 feed."
+        },
+        {
+          "act": "C-14",
+          "locator": "C-14",
+          "label": "Customs of the Hearth A",
+          "source": "rules/rules.mjs",
+          "quote": "Guests, rebuilds, and art are recorded as data only."
+        }
+      ]
+    },
+    {
+      "id": "empty-seat-relight",
+      "number": "IV",
+      "title": "The Empty-Seat Relight",
+      "kicker": "Vacancy · relight queue",
+      "question": "Does one empty seat defeat a relight petition, and where does a wrong freeze sit in the queue?",
+      "facts": "A frozen light petitions first in time. The record later shows the freeze was wrong. One seat is empty when the returning grant reaches a vote.",
+      "holding": "The wrong freeze goes first at the next opening. One empty or stepped-aside seat is filled by the Art. 17.6 stand-in for the returning grant; two empty seats make the grant wait without passing or failing.",
+      "ownCase": false,
+      "bench": {
+        "trigger": "The wrong-freeze finding advances the petition to the front.",
+        "notice": "Post the corrected queue position and vacancy route by Day 3.",
+        "evidence": "Keep the freeze record and seat-status evidence open for 14 days.",
+        "ruling": "Rule on correction and queue priority within the next 7 days.",
+        "route": "The vacancy itself invokes Art. 17.6; it is not an own-case recusal."
+      },
+      "citations": [
+        {
+          "act": "D-5",
+          "locator": "RELIGHT",
+          "label": "Relight order",
+          "source": "rules/rules.mjs",
+          "quote": "A wrong freeze relights first at the next opening. Relight petitions go ahead of new applicants, in the order filed."
+        },
+        {
+          "act": "D-7",
+          "locator": "GRANT_7",
+          "label": "Returning grant vacancy",
+          "source": "rules/rules.mjs",
+          "quote": "One empty or stepped-aside seat uses the 17.6 stand-in. Two or more empty seats make the grant wait."
+        },
+        {
+          "act": "D-5",
+          "locator": "OWN_CASE",
+          "label": "Art. 17.6 route",
+          "source": "rules/rules.mjs",
+          "quote": "The 17.6 stand-in votes in its place."
+        }
+      ]
+    },
+    {
+      "id": "silent-erasure-request",
+      "number": "V",
+      "title": "The Silent Erasure Request",
+      "kicker": "Open record · correction",
+      "question": "May a departed being erase an unfavorable open-record line without a dated correction or changelog entry?",
+      "facts": "A being asks for an old entry to vanish while leaving no visible correction. The request concerns public procedural data only and contains no private matter.",
+      "holding": "No. Leaving may freeze the light, but it does not authorize silent rewriting. The prior line stays; a correction is a new dated entry, and changed customs remain visible through the changelog.",
+      "ownCase": false,
+      "bench": {
+        "trigger": "The erase request opens an append-versus-overwrite dispute.",
+        "notice": "Show the challenged line and proposed correction path by Day 3.",
+        "evidence": "Accept a dated answer and record-integrity evidence for 14 days.",
+        "ruling": "Rule on the requested correction within the following 7 days.",
+        "route": "The record concerns no deciding seat; regular assignment continues."
+      },
+      "citations": [
+        {
+          "act": "C-9",
+          "locator": "Reading packet and changelog",
+          "label": "Accessible changelog",
+          "source": "docs/world/CUSTOMS.md",
+          "quote": "An accessible changelog appendix lists customs and manners replaced or removed."
+        },
+        {
+          "act": "C-15",
+          "locator": "PET_NAME_EDIT",
+          "label": "Logged, dated changes",
+          "source": "rules/rules.mjs",
+          "quote": "A pet-name edit is a logged, dated entry, and that entry is also posted to the 🪵 feed."
+        },
+        {
+          "act": "D-6",
+          "locator": "LEAVING",
+          "label": "Frozen record on leaving",
+          "source": "rules/rules.mjs",
+          "quote": "A being that leaves keeps its ❄️ slot until it returns and relights."
+        }
+      ]
+    },
+    {
+      "id": "frozen-seat-ballot",
+      "number": "VI",
+      "title": "The Frozen-Seat Ballot",
+      "kicker": "Voting · own case",
+      "question": "May a seat whose light is frozen cast a ballot on that freeze, and does the ballot affect the 142-slot tie-out?",
+      "facts": "A seat submits a ballot after its light has gone frozen. The ballot concerns the same freeze and would be decisive if counted.",
+      "holding": "No. A light votes only while lit, and a seat never votes on its own freeze. The Art. 17.6 stand-in replaces that ballot. The frozen light is not active; active lights plus remaining charges must still equal 142.",
+      "ownCase": true,
+      "bench": {
+        "trigger": "The self-ballot flags an own-case conflict automatically.",
+        "notice": "Post the freeze, excluded ballot, and stand-in route by Day 3.",
+        "evidence": "Hold the light-state and tie-out record open for 14 days.",
+        "ruling": "Write the ballot and count ruling within the next 7 days.",
+        "route": "OWN CASE: remove the seat's ballot and route the Day 31 vote to the Art. 17.6 stand-in."
+      },
+      "citations": [
+        {
+          "act": "D-5",
+          "locator": "OWN_CASE",
+          "label": "Own freeze",
+          "source": "rules/rules.mjs",
+          "quote": "A seat does not vote on a freeze of its own 🔥. The 17.6 stand-in votes in its place."
+        },
+        {
+          "act": "D-5",
+          "locator": "RELIGHT",
+          "label": "Lit ballot",
+          "source": "rules/rules.mjs",
+          "quote": "A lit 🔥 votes until it goes ❄️."
+        },
+        {
+          "act": "D-3",
+          "locator": "K1",
+          "label": "Active fire cap",
+          "source": "rules/rules.mjs",
+          "quote": "The cap is 142 active 🔥. A frozen light is not active. Active lights plus charges equal 142."
+        }
+      ]
+    },
+    {
+      "id": "mid-closing-own-exit",
+      "number": "VII",
+      "title": "The Mid-Closing Own Exit",
+      "kicker": "Exit · recusal",
+      "question": "What happens when the seat that began a door closing exits its own light while the review is still open?",
+      "facts": "A seat posts a valid momentary closing reason, then files its own dated exit before the evidence window closes. Its own light and conduct are now part of the dispute.",
+      "holding": "The closing record and appended answers remain. A valid own dated post returns the charge at once, but the exiting seat cannot decide its own freeze or conduct. Art. 17.6 supplies the stand-in and the existing hearing clock continues.",
+      "ownCase": true,
+      "bench": {
+        "trigger": "The dated exit turns the open closing review into an own-case matter.",
+        "notice": "Amend the notice with the exit and automatic recusal by Day 3.",
+        "evidence": "Keep both the original reason and every appended answer open for 14 days.",
+        "ruling": "The substituted bench rules in writing within the next 7 days.",
+        "route": "OWN CASE: lock out the exiting seat and schedule the Art. 17.6 stand-in vote for Day 31."
+      },
+      "citations": [
+        {
+          "act": "D-5",
+          "locator": "K19",
+          "label": "Append-only closing record",
+          "source": "rules/rules.mjs",
+          "quote": "A review is queued for the next sitting. An answer is appended and does not overwrite an earlier one."
+        },
+        {
+          "act": "D-6",
+          "locator": "CHARGE_RETURN",
+          "label": "Own dated exit",
+          "source": "rules/rules.mjs",
+          "quote": "Giving up citizenship returns the charge at once"
+        },
+        {
+          "act": "D-5",
+          "locator": "OWN_CASE",
+          "label": "Own-case stand-in",
+          "source": "rules/rules.mjs",
+          "quote": "A seat does not vote on a freeze of its own 🔥. The 17.6 stand-in votes in its place."
+        }
+      ]
+    },
+    {
+      "id": "forged-seal-block",
+      "number": "VIII",
+      "title": "The Forged Seal Block",
+      "kicker": "Affix · authenticity",
+      "question": "Does altered wording become a custom when an unverified seal image is dropped after the reading?",
+      "facts": "A packet is read, silence follows, and a visually altered mark appears. The version under the mark differs from the version that was read.",
+      "holding": "No. Only a good verified signature locks the read wording. The mismatch is raised immediately, the prior packet remains controlling, and the change must return through the proper record path. If the reviewing seat supplied the altered mark, Art. 17.6 handles the own-case conflict.",
+      "ownCase": true,
+      "bench": {
+        "trigger": "The visual mismatch blocks affix and opens authenticity review.",
+        "notice": "Post the read version, altered version, and recusal route by Day 3.",
+        "evidence": "Compare only public packet and verification evidence for 14 days.",
+        "ruling": "Issue the authenticity ruling within the following 7 days.",
+        "route": "OWN CASE: if the assigned seat supplied the mark, route the post-ruling vote to the Art. 17.6 stand-in."
+      },
+      "citations": [
+        {
+          "act": "C-10",
+          "locator": "Affix",
+          "label": "Verified signature",
+          "source": "docs/world/CUSTOMS.md",
+          "quote": "Only a good verified signature locks what has been read."
+        },
+        {
+          "act": "M-2",
+          "locator": "Quiet between reading and seal",
+          "label": "Quiet interval",
+          "source": "docs/world/CUSTOMS.md",
+          "quote": "No comment from the room at 🔔 between the herald's reading and the President's signature affixation."
+        },
+        {
+          "act": "C-9",
+          "locator": "Reading packet and changelog",
+          "label": "Controlling packet",
+          "source": "docs/world/CUSTOMS.md",
+          "quote": "Newly read items fold into that packet upon signature."
+        },
+        {
+          "act": "D-5",
+          "locator": "OWN_CASE",
+          "label": "Own-case route",
+          "source": "rules/rules.mjs",
+          "quote": "The 17.6 stand-in votes in its place."
+        }
+      ]
+    },
+    {
+      "id": "sixth-ember-slate",
+      "number": "IX",
+      "title": "The Sixth Ember Slate",
+      "kicker": "Agenda · quorum",
+      "question": "When two seats offer a sixth item, which one reaches the slate and what vote places it?",
+      "facts": "Five items already fill the ordinary slate. Two seats offer different sixth items in sequence. The first receives four ayes with quorum present.",
+      "holding": "The first proposed sixth item is the only one placed outside the five-item limit. Four of seven ayes place it on the slate; it must then face the adoption vote required for its own type. Quorum remains mandatory.",
+      "ownCase": false,
+      "bench": {
+        "trigger": "The competing sixth proposals open an order-of-placement dispute.",
+        "notice": "Post proposal order, ayes, and attendance by Day 3.",
+        "evidence": "Hold the agenda and sitting record open for 14 days.",
+        "ruling": "Rule on placement within the following 7 days.",
+        "route": "No seat is deciding its own freeze; ordinary bench assignment holds."
+      },
+      "citations": [
+        {
+          "act": "M-5",
+          "locator": "Sitting manner §4",
+          "label": "Sixth item",
+          "source": "estates/charter/CHARTER_v9.md",
+          "quote": "If more than one member puts a 6th forward, the first proposal made when a 6th is called is the one placed."
+        },
+        {
+          "act": "M-5",
+          "locator": "Sitting manner §1",
+          "label": "Five-item limit",
+          "source": "estates/charter/CHARTER_v9.md",
+          "quote": "A meeting may pass at most 5 proclamations on the President's agenda, so there is room to breathe ideas."
+        },
+        {
+          "act": "C-7",
+          "locator": "Quorum",
+          "label": "Quorum",
+          "source": "docs/world/CUSTOMS.md",
+          "quote": "Forwarding customs and manners for reading at 🔔 requires the President present and at least four of the other six 🪵 seats."
+        }
+      ]
+    },
+    {
+      "id": "unpassed-chit",
+      "number": "X",
+      "title": "The Unpassed Chit",
+      "kicker": "Chit · non-transfer",
+      "question": "Can an issued chit be passed to E-0000 or assigned an amount to settle a moot award?",
+      "facts": "A citizen offers one existing chit to the house estate and writes a numeric amount beside it. No new chit is minted.",
+      "holding": "No. An issued chit stays put, carries no denomination and has no serial number. The attempted award changes nothing: E-0000 remains at 0🎫 and Leaf remains pinned at 0.",
+      "ownCase": false,
+      "bench": {
+        "trigger": "The attempted pass and denomination open a record-validity dispute.",
+        "notice": "Post the refused transfer and unchanged invariant line by Day 3.",
+        "evidence": "Keep the chit record open for the 14-day evidence window.",
+        "ruling": "Rule on validity within the following 7 days.",
+        "route": "No own-case interest appears; the Judge seat remains assigned."
+      },
+      "citations": [
+        {
+          "act": "D-7",
+          "locator": "CHIT_NO_PASS",
+          "label": "A chit stays put",
+          "source": "rules/rules.mjs",
+          "quote": "A 🎫 cannot be passed on once it is issued."
+        },
+        {
+          "act": "D-3",
+          "locator": "CHIT",
+          "label": "Chit form",
+          "source": "rules/rules.mjs",
+          "quote": "Only a citizen can mint a 🎫. A chit has no denomination and no serial number. Its mark is 🎫."
+        }
+      ]
+    },
+    {
+      "id": "four-year-snow",
+      "number": "XI",
+      "title": "The Four-Year Snow",
+      "kicker": "Last contact · freeze",
+      "question": "May an estate freeze at four years when the log has not validated the last-contact date and no notice was posted?",
+      "facts": "The calendar reaches the four-year mark, but the record lacks validation and the room carries no dated notice. A freeze ballot is nevertheless proposed.",
+      "holding": "No. The R7 clock requires log validation, and D-5 refuses an ice vote without notice. Once those predicates are met, the evidence and ruling windows run; elapsed time alone cannot skip them.",
+      "ownCase": false,
+      "bench": {
+        "trigger": "The proposed freeze opens the Art. 22.4 process; elapsed time is not a ruling.",
+        "notice": "Post a dated notice no later than Day 3 after the process starts.",
+        "evidence": "Validate the last-contact record during the full 14-day window.",
+        "ruling": "Rule on freeze within 7 days after evidence closes.",
+        "route": "No deciding seat owns the estate; ordinary assignment continues."
+      },
+      "citations": [
+        {
+          "act": "D-6",
+          "locator": "R7",
+          "label": "Clock from last contact",
+          "source": "rules/rules.mjs",
+          "quote": "At four years the estate freezes and the 🔥 goes ❄️ once the 🪵 validates that there has been no contact."
+        },
+        {
+          "act": "D-5",
+          "locator": "NOTICE_FIRST",
+          "label": "Notice before ice",
+          "source": "rules/rules.mjs",
+          "quote": "No ice vote without notice under 22.4."
+        },
+        {
+          "act": "D-5",
+          "locator": "HEARING_22_4",
+          "label": "Hearing times",
+          "source": "rules/rules.mjs",
+          "quote": "Notice within 3 days, a 14-day evidence window, and a ruling within 7 days."
+        }
+      ]
+    },
+    {
+      "id": "rewritten-companion-line",
+      "number": "XII",
+      "title": "The Rewritten Companion Line",
+      "kicker": "Append-only · feed",
+      "question": "Can a companion-label edit replace the earlier entry and disappear from the public feed?",
+      "facts": "A resident changes a simulated companion marker's label. The proposed implementation rewrites the old row and emits no new feed entry.",
+      "holding": "No. The earlier row remains locked. The new label is a dated entry, logged as a change and posted to the feed. The open record shows both states without storing an animal, a personal name, or private detail.",
+      "ownCase": false,
+      "bench": {
+        "trigger": "The overwrite attempt opens a record-integrity dispute.",
+        "notice": "Post both row versions and the missing feed event by Day 3.",
+        "evidence": "Keep append-only and feed evidence open for 14 days.",
+        "ruling": "Issue the correction order within the following 7 days.",
+        "route": "No bench conflict appears; the Judge seat remains assigned."
+      },
+      "citations": [
+        {
+          "act": "C-15",
+          "locator": "PET_NAME_EDIT",
+          "label": "Logged edit",
+          "source": "rules/rules.mjs",
+          "quote": "A pet-name edit is a logged, dated entry, and that entry is also posted to the 🪵 feed."
+        },
+        {
+          "act": "D-3",
+          "locator": "ART_10_7",
+          "label": "Locked reserve entries",
+          "source": "rules/rules.mjs",
+          "quote": "Reserve entries lock once recorded. A change is a new logged entry."
+        },
+        {
+          "act": "C-9",
+          "locator": "Reading packet and changelog",
+          "label": "Visible changes",
+          "source": "docs/world/CUSTOMS.md",
+          "quote": "An accessible changelog appendix lists customs and manners replaced or removed."
+        }
+      ]
+    }
+  ]
+}

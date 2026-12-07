@@ -1,0 +1,56 @@
+[
+ {
+  "name": "1 U.S.C. 1",
+  "status": "MATCH",
+  "ratio": 1.0,
+  "note": "Statutory text identical after normalizing whitespace, typographic quotes, and dashes.",
+  "govinfo_source": "govinfo USCODE-2025 (2024 Main Edition and Supplement I, through Jan 23, 2026)",
+  "olrc_chars": 1089,
+  "govinfo_chars": 1089
+ },
+ {
+  "name": "1 U.S.C. 204",
+  "status": "MATCH",
+  "ratio": 0.9989,
+  "note": "Statutory text matches after typography/spacing normalization (ratio 0.9989). Residual token diffs: ['- Code.-', '+ Code.-The', '- The', '- Code.-', '+ Code.-The', '- The', '- citation.-', '+ citation.-The', '- The', '+ citation.-Supplements', '- citation.-', '- Supplements']",
+  "govinfo_source": "govinfo USCODE-2025 (through Jan 23, 2026)",
+  "olrc_chars": 2266,
+  "govinfo_chars": 2261
+ },
+ {
+  "name": "3 U.S.C. 19",
+  "status": "MATCH",
+  "ratio": 0.9997,
+  "note": "Statutory text matches after typography/spacing normalization (ratio 0.9997). Residual token diffs: ['+ (a)(1)', '- (a)', '- (1)', '+ (d)(1)', '- (d)', '- (1)']",
+  "govinfo_source": "govinfo USCODE-2025 (through Jan 23, 2026)",
+  "olrc_chars": 3830,
+  "govinfo_chars": 3828
+ },
+ {
+  "name": "9 U.S.C. 1",
+  "status": "MATCH",
+  "ratio": 1.0,
+  "note": "Statutory text identical after normalizing whitespace, typographic quotes, and dashes.",
+  "govinfo_source": "govinfo USCODE-2025 (through Jan 23, 2026)",
+  "olrc_chars": 938,
+  "govinfo_chars": 938
+ },
+ {
+  "name": "5 U.S.C. 3345",
+  "status": "MATCH",
+  "ratio": 0.9997,
+  "note": "Statutory text matches after typography/spacing normalization (ratio 0.9997). Residual token diffs: ['+ (b)(1)', '- (b)', '- (1)', '+ (c)(1)', '- (c)', '- (1)']",
+  "govinfo_source": "govinfo USCODE-2025 title 5 full HTML extract (through Jan 23, 2026)",
+  "olrc_chars": 3210,
+  "govinfo_chars": 3208
+ },
+ {
+  "name": "28 U.S.C. 1",
+  "status": "MATCH",
+  "ratio": 1.0,
+  "note": "Statutory text identical after normalizing whitespace, typographic quotes, and dashes.",
+  "govinfo_source": "govinfo USCODE-2024 title 28 full HTML extract (2024 main edition; 2025 supplement not posted for this title)",
+  "olrc_chars": 196,
+  "govinfo_chars": 196
+ }
+]

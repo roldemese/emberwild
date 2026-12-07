@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'none'; connect-src 'none'; font-src 'none'; frame-src 'none'">
+  <title>The Watchtower Tabletop</title>
+  <link rel="stylesheet" href="./table.css">
+</head>
+<body>
+  <a class="skip" href="#step">Skip to the move</a>
+  <header>
+    <p class="kicker">Wave 5 · public reading · simulation</p>
+    <h1>The Watchtower Tabletop</h1>
+    <p class="lede">Try to break Emberwild on paper. Pick a persona, walk the move, and read the public sentence that blocks it, routes it, or leaves it for the suggestion box.</p>
+    <ul class="invariants" aria-label="Invariants">
+      <li>🍂 pinned at 0</li>
+      <li>E-0000 at 0🎫</li>
+      <li>8 + 0 + 134 = 142</li>
+      <li>Sealed shelf closed</li>
+    </ul>
+    <p class="fine">This page does not mint, does not open a sealed shelf, and does not make a suggestion into a custom. The machine-readable copy is <span>threat-model.json</span>. Replay digest <code id="digest"></code>.</p>
+  </header>
+  <main>
+    <div class="layout">
+      <div>
+        <h2>Personas</h2>
+        <div id="personas" class="personas" role="group" aria-label="Personas"></div>
+      </div>
+      <div>
+        <div class="controls">
+          <button type="button" id="prev">Previous</button>
+          <button type="button" id="next">Next</button>
+          <span id="count"></span>
+        </div>
+        <div id="step" tabindex="-1" aria-live="polite"></div>
+        <div id="suggestion"></div>
+      </div>
+    </div>
+    <section>
+      <h2>Suggestion box</h2>
+      <p class="fine">Guest-sourced. Dated. A reading is consideration, not adoption. Nothing here is itself a custom or a manner.</p>
+      <div id="box"></div>
+    </section>
+    <section>
+      <h2>Public act index</h2>
+      <p class="fine">Article 1A uses D-1 through D-8 as disclaimer slots. The rules list uses D-4 through D-8 again for the 23 November decrees. C-13 through C-15 and M-7 are in force. D-9 and D-10 sit in the same disclaimer article.</p>
+      <ul id="codex" class="codex"></ul>
+    </section>
+  </main>
+  <footer>
+    <p>Leaf stays at 0. Estate 0’s chit book stays at 0. Active fire plus charges stay 142. The place map’s 150 is a draft default, not that cap.</p>
+  </footer>
+  <noscript>
+    <p>This table needs the local modules. The same replay is <span>node --test watchtower/test.mjs</span>, and the codex is threat-model.json.</p>
+  </noscript>
+  <script type="module" src="./main.mjs"></script>
+</body>
+</html>

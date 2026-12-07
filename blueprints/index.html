@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="en" data-theme="cyanotype">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emberwild Architectural Blueprints &amp; Cutaway Explorer</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d2b4e'/%3E%3Crect x='4' y='4' width='24' height='24' fill='none' stroke='%23eef7ff' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23f7b955' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23f7b955'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --font-mono: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --radius: 6px;
+    }
+
+    :root[data-theme="cyanotype"] {
+      color-scheme: dark;
+      --bg-desk: #071629;
+      --bg-chrome: #0a203a;
+      --bg-panel: #0c2645;
+      --bg-elev: #113258;
+      --border: rgba(130, 198, 255, 0.24);
+      --border-strong: rgba(173, 222, 255, 0.5);
+      --ink: #eef7ff;
+      --ink-soft: #b2d5f5;
+      --ink-dim: #73a6d4;
+      --accent: #f7b955;
+      --accent-ink: #091d36;
+      --accent-soft: rgba(247, 185, 85, 0.16);
+      --sight: #6be5ff;
+      --shadow: 0 18px 48px rgba(0, 6, 16, 0.55);
+      --badge-sealed-bg: rgba(247, 185, 85, 0.18);
+      --badge-sealed-ink: #ffd180;
+      --badge-inforce-bg: rgba(107, 229, 255, 0.16);
+      --badge-inforce-ink: #88eeff;
+      --badge-proposed-bg: rgba(180, 210, 240, 0.14);
+      --badge-proposed-ink: #cbe2f7;
+    }
+
+    :root[data-theme="parchment"] {
+      color-scheme: light;
+      --bg-desk: #2a2018;
+      --bg-chrome: #efe4ce;
+      --bg-panel: #f7efe0;
+      --bg-elev: #e6d7ba;
+      --border: rgba(78, 56, 36, 0.22);
+      --border-strong: rgba(58, 40, 24, 0.45);
+      --ink: #241b13;
+      --ink-soft: #4e3b2a;
+      --ink-dim: #6b5340;
+      --accent: #a83c18;
+      --accent-ink: #fbf6ec;
+      --accent-soft: rgba(180, 67, 28, 0.12);
+      --sight: #1f6458;
+      --shadow: 0 18px 46px rgba(14, 9, 4, 0.42);
+      --badge-sealed-bg: rgba(180, 67, 28, 0.14);
+      --badge-sealed-ink: #9c3411;
+      --badge-inforce-bg: rgba(31, 100, 88, 0.14);
+      --badge-inforce-ink: #185147;
+      --badge-proposed-bg: rgba(94, 72, 48, 0.12);
+      --badge-proposed-ink: #5a442d;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg-desk);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .app-shell {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      height: 100vh;
+    }
+
+    /* Top Drafting Bar */
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      padding: 10px 16px;
+      background: var(--bg-chrome);
+      border-bottom: 1px solid var(--border);
+      z-index: 10;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      min-width: 0;
+    }
+    .brand-mark {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      padding: 3px 7px;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .brand h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-dim);
+      white-space: nowrap;
+    }
+
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .segmented {
+      display: inline-flex;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2px;
+      gap: 2px;
+    }
+    .segmented button {
+      border: 0;
+      background: transparent;
+      color: var(--ink-soft);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      padding: 5px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .segmented button.is-active {
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+    }
+
+    .layers-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font-family: var(--font-mono);
+      font-size: 11px;
+    }
+    .layers-bar-title {
+      color: var(--ink-dim);
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      margin-right: 2px;
+    }
+    .layer-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      color: var(--ink-soft);
+      user-select: none;
+    }
+    .layer-chip input {
+      accent-color: var(--accent);
+      margin: 0;
+      cursor: pointer;
+    }
+
+    .pill-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-panel);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      padding: 6px 10px;
+      border-radius: var(--radius);
+      cursor: pointer;
+    }
+    .pill-btn:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-elev);
+    }
+    .pill-btn.is-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+    .pill-btn.is-primary:hover {
+      filter: brightness(1.06);
+    }
+
+    /* Main Workspace */
+    .workspace {
+      display: grid;
+      grid-template-columns: 224px 1fr 340px;
+      min-height: 0;
+      height: 100%;
+    }
+
+    /* Left Plate Index Rail */
+    .plate-rail {
+      background: var(--bg-chrome);
+      border-right: 1px solid var(--border);
+      padding: 12px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      overflow-y: auto;
+    }
+    .rail-kicker {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      color: var(--ink-dim);
+      padding: 0 6px;
+    }
+    #plate-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .plate-tab {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      width: 100%;
+      text-align: left;
+      padding: 9px 10px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--bg-panel);
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .plate-tab:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-elev);
+    }
+    .plate-tab.is-active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      box-shadow: inset 3px 0 0 var(--accent);
+    }
+    .tab-index {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--ink-soft);
+      margin-top: 2px;
+    }
+    .plate-tab.is-active .tab-index {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+    .tab-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+    .tab-code {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-dim);
+      letter-spacing: 0.06em;
+    }
+    .tab-name {
+      font-family: var(--font-serif);
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .rail-seal {
+      margin-top: auto;
+      padding: 10px;
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      line-height: 1.5;
+      color: var(--ink-dim);
+    }
+    .rail-seal strong {
+      color: var(--accent);
+      display: block;
+      margin-bottom: 3px;
+      letter-spacing: 0.06em;
+    }
+
+    /* Center Interactive Drafting Table */
+    .table-column {
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      min-width: 0;
+      min-height: 0;
+      position: relative;
+      background: var(--bg-desk);
+    }
+
+    .sheet-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 14px;
+      background: var(--bg-panel);
+      border-bottom: 1px solid var(--border);
+    }
+    #plate-title {
+      font-family: var(--font-serif);
+      font-size: 15px;
+      font-weight: 700;
+    }
+    #plate-meta {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-dim);
+      letter-spacing: 0.05em;
+    }
+    .focus-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .focus-bar .pill-btn {
+      white-space: nowrap;
+      padding: 5px 9px;
+    }
+
+    .viewport {
+      position: relative;
+      overflow: hidden;
+      cursor: grab;
+      touch-action: none;
+      background-image:
+        radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.03), transparent 72%);
+    }
+    .viewport.is-dragging {
+      cursor: grabbing;
+    }
+
+    #svg-stage {
+      position: absolute;
+      top: 0;
+      left: 0;
+      transform-origin: 0 0;
+      will-change: transform;
+      box-shadow: var(--shadow);
+    }
+    #svg-stage.is-animating {
+      transition: transform 240ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+    #svg-stage svg {
+      display: block;
+      width: 1200px;
+      height: 760px;
+    }
+
+    .table-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 6px 14px;
+      background: var(--bg-panel);
+      border-top: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-dim);
+    }
+    .zoom-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .zoom-controls button {
+      padding: 3px 8px;
+      font-size: 11px;
+    }
+    #zoom-readout {
+      min-width: 44px;
+      text-align: center;
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* Right Archivist Dossier Sidebar */
+    .dossier-pane {
+      background: var(--bg-chrome);
+      border-left: 1px solid var(--border);
+      overflow-y: auto;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      color: var(--ink-dim);
+      margin: 0 0 8px 0;
+      text-transform: uppercase;
+    }
+
+    .dossier-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 13px;
+    }
+    .dossier-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .dossier-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .dossier-cat {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .dossier-title {
+      margin: 2px 0 0 0;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      line-height: 1.22;
+    }
+    .dossier-dims {
+      margin: 0 0 8px 0;
+      padding: 5px 8px;
+      background: var(--bg-elev);
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-soft);
+    }
+    .dossier-summary {
+      margin: 0 0 11px 0;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--ink-soft);
+    }
+
+    .citation-card {
+      border: 1px solid var(--border-strong);
+      border-left: 3px solid var(--accent);
+      border-radius: 4px;
+      padding: 9px 10px;
+      background: var(--accent-soft);
+      margin-bottom: 10px;
+    }
+    .citation-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .citation-label {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      letter-spacing: 0.1em;
+      color: var(--ink-soft);
+    }
+    .status-badge {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 2px 6px;
+      border-radius: 3px;
+      background: var(--badge-sealed-bg);
+      color: var(--badge-sealed-ink);
+    }
+    .status-in-force {
+      background: var(--badge-inforce-bg);
+      color: var(--badge-inforce-ink);
+    }
+    .status-proposed, .status-pinned {
+      background: var(--badge-proposed-bg);
+      color: var(--badge-proposed-ink);
+    }
+    .citation-act {
+      font-family: var(--font-serif);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .citation-date {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-soft);
+      margin-top: 2px;
+    }
+    .citation-file {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-soft);
+      margin-top: 4px;
+      word-break: break-word;
+    }
+
+    .dossier-actions {
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .dossier-actions .pill-btn {
+      flex: 1;
+      text-align: center;
+      padding: 5px 6px;
+    }
+
+    #callout-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .callout-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      width: 100%;
+      text-align: left;
+      padding: 7px 8px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: var(--bg-panel);
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .callout-row:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-elev);
+    }
+    .callout-row.is-active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .callout-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      background: var(--bg-elev);
+      color: var(--ink-soft);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .callout-row.is-active .callout-badge {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    .callout-row-text {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      min-width: 0;
+    }
+    .callout-row-title {
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+    .callout-row-act {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      color: var(--ink-dim);
+    }
+
+    .dims-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .dims-table th, .dims-table td {
+      padding: 6px 7px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .dims-table th {
+      color: var(--ink);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .dims-table td {
+      color: var(--ink-soft);
+    }
+    .dims-table tr:last-child th,
+    .dims-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    #sources-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    #sources-list code {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      padding: 3px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      background: var(--bg-panel);
+      color: var(--ink-soft);
+    }
+
+    #status-toast {
+      position: fixed;
+      bottom: 42px;
+      left: 50%;
+      transform: translateX(-50%) translateY(10px);
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 180ms ease;
+      z-index: 50;
+    }
+    #status-toast.is-visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    button:focus-visible, input:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 1080px) {
+      .workspace {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto minmax(420px, 60vh) auto;
+      }
+      html, body { overflow: auto; height: auto; }
+      .app-shell { height: auto; min-height: 100vh; }
+      .plate-rail { border-right: 0; border-bottom: 1px solid var(--border); }
+      #plate-nav { flex-direction: row; overflow-x: auto; }
+      .plate-tab { min-width: 164px; }
+      .rail-seal { display: none; }
+      .dossier-pane { border-left: 0; border-top: 1px solid var(--border); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #svg-stage.is-animating, #status-toast { transition: none !important; }
+    }
+
+    @media print {
+      @page { size: landscape; margin: 0.35in; }
+      html, body { overflow: visible !important; height: auto !important; background: #fff !important; }
+      .topbar, .plate-rail, .sheet-bar, .table-footer, .dossier-pane, #status-toast { display: none !important; }
+      .app-shell, .workspace, .table-column, .viewport {
+        display: block !important;
+        height: auto !important;
+        overflow: visible !important;
+        background: transparent !important;
+      }
+      #svg-stage {
+        position: static !important;
+        transform: none !important;
+        box-shadow: none !important;
+      }
+      #svg-stage svg {
+        width: 100% !important;
+        height: auto !important;
+      }
+    }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      z-index: 20;
+      background: var(--accent);
+      color: var(--accent-ink);
+      padding: 0.4rem 0.8rem;
+    }
+    .skip:focus { top: 0.75rem; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#sheet">Skip to the sheet</a>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">EW-FOLIO-I</span>
+        <h1>Emberwild Architectural Blueprints</h1>
+        <span class="brand-sub">1 cubit = 0.457 m · 142 🔥 cap · Leaf = 0</span>
+      </div>
+
+      <div class="toolbar-group">
+        <div class="segmented" role="group" aria-label="Drafting Paper Mode">
+          <button type="button" data-theme-btn="cyanotype" class="is-active" aria-pressed="true" title="Switch to Cyanotype Blueprint (T)">Cyanotype</button>
+          <button type="button" data-theme-btn="parchment" aria-pressed="false" title="Switch to Warm Archivist Parchment (T)">Archivist Parchment</button>
+        </div>
+
+        <div class="layers-bar" role="group" aria-label="Drawing Layers">
+          <span class="layers-bar-title">LAYERS</span>
+          <label class="layer-chip"><input type="checkbox" data-layer-toggle="structure" checked /> Structure</label>
+          <label class="layer-chip"><input type="checkbox" data-layer-toggle="sightlines" checked /> Sightlines</label>
+          <label class="layer-chip"><input type="checkbox" data-layer-toggle="civic" checked /> Civic Notes</label>
+          <label class="layer-chip"><input type="checkbox" data-layer-toggle="grid" checked /> Scale Grid</label>
+        </div>
+
+        <button type="button" class="pill-btn is-primary" id="btn-export-svg" title="Download standalone print-to-poster SVG">Export Poster SVG</button>
+        <button type="button" class="pill-btn" id="btn-print" title="Print current architectural plate">Print</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="plate-rail" aria-label="Architectural Plates">
+        <div class="rail-kicker">ARCHITECTURAL PLATES (1–6)</div>
+        <nav id="plate-nav"></nav>
+        <div class="rail-seal">
+          <strong>ARCHIVIST SEAL</strong>
+          Public landmarks only.<br />
+          Sealed shelves excluded.<br />
+          Zero trackers · Zero PII.<br />
+          Leaf pinned at 0.
+        </div>
+      </aside>
+
+      <main id="sheet" class="table-column">
+        <div class="sheet-bar">
+          <div>
+            <div id="plate-title">PLATE I — The Keep &amp; Center Hearth</div>
+            <div id="plate-meta">EW-A01 · 1 : 200 · PINNED AT 0</div>
+          </div>
+          <div class="focus-bar" id="focus-bar" aria-label="Sheet View Presets"></div>
+        </div>
+
+        <div class="viewport" id="drafting-viewport" aria-label="Interactive Blueprint Canvas — drag to pan, scroll to zoom, click numbered pins">
+          <div id="svg-stage"></div>
+        </div>
+
+        <div class="table-footer">
+          <div class="zoom-controls">
+            <button type="button" class="pill-btn" id="btn-zoom-out" aria-label="Zoom out">−</button>
+            <span id="zoom-readout">100%</span>
+            <button type="button" class="pill-btn" id="btn-zoom-in" aria-label="Zoom in">+</button>
+            <button type="button" class="pill-btn" id="btn-zoom-fit">Fit Sheet (0)</button>
+          </div>
+          <span id="coord-readout">X 0 · Y 0</span>
+          <span>Keys: 1–6 Plates · T Paper · +/−/0 Zoom · [/] Callouts</span>
+        </div>
+      </main>
+
+      <aside class="dossier-pane" aria-label="Architectural Callout Dossier">
+        <div>
+          <h2 class="section-kicker">Selected Callout Dossier</h2>
+          <div class="dossier-card" id="dossier-body"></div>
+        </div>
+
+        <div>
+          <h2 class="section-kicker">Plate Callout Index</h2>
+          <ul id="callout-list"></ul>
+        </div>
+
+        <div>
+          <h2 class="section-kicker">Verified Dimensions &amp; Ratios</h2>
+          <table class="dims-table">
+            <tbody id="dims-body"></tbody>
+          </table>
+        </div>
+
+        <div>
+          <h2 class="section-kicker">Repository Truth Basis</h2>
+          <ul id="sources-list"></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div id="status-toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

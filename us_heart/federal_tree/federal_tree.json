@@ -1,0 +1,936 @@
+{
+  "title": "Federal government tree \u2014 DRAFT",
+  "status": "DRAFT, on main since 2026-12-04",
+  "checked": "2026-12-02",
+  "timezone": "America/Los_Angeles",
+  "constitution": {
+    "path": "../constitution/constitution.md",
+    "note": "Root document: Preamble, Articles I-VII, 27 Amendments"
+  },
+  "succession": {
+    "statute": "3 U.S.C. 19(a),(b),(d)(1)",
+    "source": "https://uscode.house.gov/download/releasepoints/us/pl/119/73/xml_usc03@119-73.zip",
+    "source_note": "Official OLRC US Code release point \"Current through 119-73\" (created 2026-03-26); I did not confirm whether later public laws amended section 19.",
+    "order": [
+      {
+        "position": 1,
+        "office": "Vice President",
+        "holder": "JD Vance",
+        "entry": "EX-02",
+        "status": "VERIFIED-2",
+        "note": "3 U.S.C. 19 applies when both President and VP offices are vacant; VP acts under Amendment XXV s.1/Art. II s.1."
+      },
+      {
+        "position": 2,
+        "office": "Speaker of the House",
+        "holder": "Rep. Mike Johnson",
+        "entry": "LG-01",
+        "status": "VERIFIED-1",
+        "note": ""
+      },
+      {
+        "position": 3,
+        "office": "President pro tempore of the Senate",
+        "holder": "Sen. Chuck Grassley (R-IA)",
+        "entry": "LG-06",
+        "status": "VERIFIED-1",
+        "note": ""
+      },
+      {
+        "position": 4,
+        "office": "Secretary of State",
+        "holder": "Marco Rubio",
+        "entry": "EX-10",
+        "status": "VERIFIED-2",
+        "note": ""
+      },
+      {
+        "position": 5,
+        "office": "Secretary of the Treasury",
+        "holder": "Scott Bessent",
+        "entry": "EX-11",
+        "status": "VERIFIED-2",
+        "note": ""
+      },
+      {
+        "position": 6,
+        "office": "Secretary of War (statutory title: Secretary of Defense)",
+        "holder": "Pete Hegseth",
+        "entry": "EX-12",
+        "status": "VERIFIED-2",
+        "note": ""
+      },
+      {
+        "position": 7,
+        "office": "Attorney General",
+        "holder": "Todd Blanche",
+        "entry": "EX-13",
+        "status": "VERIFIED-2",
+        "note": ""
+      },
+      {
+        "position": 8,
+        "office": "Secretary of the Interior",
+        "holder": "Doug Burgum",
+        "entry": "EX-14",
+        "status": "VERIFIED-2",
+        "note": ""
+      },
+      {
+        "position": 9,
+        "office": "Secretary of Agriculture",
+        "holder": "Brooke Rollins",
+        "entry": "EX-15",
+        "status": "VERIFIED-1",
+        "note": ""
+      },
+      {
+        "position": 10,
+        "office": "Secretary of Commerce",
+        "holder": "Howard Lutnick",
+        "entry": "EX-16",
+        "status": "VERIFIED-2",
+        "note": ""
+      },
+      {
+        "position": 11,
+        "office": "Secretary of Labor",
+        "holder": "Keith Sonderling",
+        "entry": "EX-17",
+        "status": "VERIFIED-2",
+        "note": ""
+      },
+      {
+        "position": 12,
+        "office": "Secretary of Health and Human Services",
+        "holder": "Robert F. Kennedy, Jr.",
+        "entry": "EX-18",
+        "status": "VERIFIED-2",
+        "note": ""
+      },
+      {
+        "position": 13,
+        "office": "Secretary of Housing and Urban Development",
+        "holder": "Scott Turner",
+        "entry": "EX-19",
+        "status": "VERIFIED-1",
+        "note": ""
+      },
+      {
+        "position": 14,
+        "office": "Secretary of Transportation",
+        "holder": "Sean Duffy",
+        "entry": "EX-20",
+        "status": "VERIFIED-1",
+        "note": ""
+      },
+      {
+        "position": 15,
+        "office": "Secretary of Energy",
+        "holder": "Chris Wright",
+        "entry": "EX-21",
+        "status": "VERIFIED-2",
+        "note": ""
+      },
+      {
+        "position": 16,
+        "office": "Secretary of Education",
+        "holder": "Linda McMahon",
+        "entry": "EX-22",
+        "status": "VERIFIED-1",
+        "note": ""
+      },
+      {
+        "position": 17,
+        "office": "Secretary of Veterans Affairs",
+        "holder": "Doug Collins",
+        "entry": "EX-23",
+        "status": "VERIFIED-2",
+        "note": ""
+      },
+      {
+        "position": 18,
+        "office": "Secretary of Homeland Security",
+        "holder": "Markwayne Mullin",
+        "entry": "EX-24",
+        "status": "VERIFIED-2",
+        "note": ""
+      }
+    ],
+    "caveats": [
+      "Section 19(d) applies only to officers appointed with Senate advice and consent, who are not under impeachment, and who are eligible under the Constitution (3 U.S.C. 19(e)). Eligibility and confirmation were NOT checked for every officer.",
+      "Acting officials are not in the line under 19(d) unless they are the Senate-confirmed Secretary."
+    ]
+  },
+  "entries": [
+    {
+      "id": "EX-01",
+      "branch": "Executive",
+      "group": "President",
+      "office": "President of the United States",
+      "holder": "Donald J. Trump",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.whitehouse.gov/administration/donald-j-trump/"
+      ],
+      "checked": "2026-12-02",
+      "note": "Constitution Art. II. Title as shown on whitehouse.gov."
+    },
+    {
+      "id": "EX-02",
+      "branch": "Executive",
+      "group": "Vice President",
+      "office": "Vice President of the United States",
+      "holder": "JD Vance",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/jd-vance/",
+        "https://www.senate.gov/senators/leadership.htm"
+      ],
+      "checked": "2026-12-02",
+      "note": "Also President of the Senate (Art. I, s.3)."
+    },
+    {
+      "id": "EX-10",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of State \u2014 Department of State",
+      "holder": "Marco Rubio",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.state.gov/biographies/marco-rubio"
+      ],
+      "checked": "2026-12-02",
+      "note": "state.gov: 72nd Secretary, Jan 21, 2025 to present."
+    },
+    {
+      "id": "EX-11",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of the Treasury \u2014 Department of the Treasury",
+      "holder": "Scott Bessent",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://home.treasury.gov/about/general-information/officials"
+      ],
+      "checked": "2026-12-02",
+      "note": ""
+    },
+    {
+      "id": "EX-12",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of War (statutory title: Secretary of Defense) \u2014 Department of War (statutory name: Department of Defense)",
+      "holder": "Pete Hegseth",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.war.gov/About/Leadership/"
+      ],
+      "checked": "2026-12-02",
+      "note": "whitehouse.gov and war.gov use \"Secretary of War\". 3 U.S.C. 19(d)(1) text I read still says \"Secretary of Defense\". Whether Congress changed the statutory name is UNVERIFIED."
+    },
+    {
+      "id": "EX-13",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Attorney General \u2014 Department of Justice",
+      "holder": "Todd Blanche",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.justice.gov/ag",
+        "https://www.congress.gov/nomination/119th-congress/1078"
+      ],
+      "checked": "2026-12-02",
+      "note": "Senate confirmed 50-49 on 2026-08-08 (congress.gov PN1078). justice.gov profile says sworn in Aug 10, 2026 after serving as Acting AG; no longer acting."
+    },
+    {
+      "id": "EX-14",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of the Interior \u2014 Department of the Interior",
+      "holder": "Doug Burgum",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.doi.gov/secretary-doug-burgum"
+      ],
+      "checked": "2026-12-02",
+      "note": "doi.gov: 55th Secretary."
+    },
+    {
+      "id": "EX-15",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of Agriculture \u2014 Department of Agriculture",
+      "holder": "Brooke Rollins",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/"
+      ],
+      "checked": "2026-12-02",
+      "note": "usda.gov pages were not reachable (404/403). Single official source."
+    },
+    {
+      "id": "EX-16",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of Commerce \u2014 Department of Commerce",
+      "holder": "Howard Lutnick",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.commerce.gov/about/leadership"
+      ],
+      "checked": "2026-12-02",
+      "note": ""
+    },
+    {
+      "id": "EX-17",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of Labor \u2014 Department of Labor",
+      "holder": "Keith Sonderling",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.dol.gov/agencies/osec"
+      ],
+      "checked": "2026-12-02",
+      "note": "dol.gov: confirmed by the Senate Sept 30, 2026, sworn in Oct 2, 2026 (no longer Acting Secretary). He is also concurrently Acting Director of the U.S. Office of Government Ethics (designated June 2026) per dol.gov."
+    },
+    {
+      "id": "EX-18",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of Health and Human Services \u2014 Department of Health and Human Services",
+      "holder": "Robert F. Kennedy, Jr.",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.hhs.gov/about/leadership/index.html"
+      ],
+      "checked": "2026-12-02",
+      "note": "hhs.gov: 26th Secretary."
+    },
+    {
+      "id": "EX-19",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of Housing and Urban Development \u2014 Department of Housing and Urban Development",
+      "holder": "Scott Turner",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/"
+      ],
+      "checked": "2026-12-02",
+      "note": "hud.gov leadership page returned no readable names. Single official source."
+    },
+    {
+      "id": "EX-20",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of Transportation \u2014 Department of Transportation",
+      "holder": "Sean Duffy",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/"
+      ],
+      "checked": "2026-12-02",
+      "note": "transportation.gov not reachable (404/403/timeout). Single official source."
+    },
+    {
+      "id": "EX-21",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of Energy \u2014 Department of Energy",
+      "holder": "Chris Wright",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.energy.gov/leadership"
+      ],
+      "checked": "2026-12-02",
+      "note": ""
+    },
+    {
+      "id": "EX-22",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of Education \u2014 Department of Education",
+      "holder": "Linda McMahon",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/"
+      ],
+      "checked": "2026-12-02",
+      "note": "ed.gov pages not reachable (403/timeout). Single official source."
+    },
+    {
+      "id": "EX-23",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of Veterans Affairs \u2014 Department of Veterans Affairs",
+      "holder": "Doug Collins",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.va.gov/opa/bios/"
+      ],
+      "checked": "2026-12-02",
+      "note": "va.gov staff index lists \"Douglas A. Collins\" with no title shown in the text I read; matched by name only."
+    },
+    {
+      "id": "EX-24",
+      "branch": "Executive",
+      "group": "Cabinet department",
+      "office": "Secretary of Homeland Security \u2014 Department of Homeland Security",
+      "holder": "Markwayne Mullin",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.dhs.gov/leadership",
+        "https://www.congress.gov/nomination/119th-congress/858"
+      ],
+      "checked": "2026-12-02",
+      "note": "Senate confirmed 54-45 on 2026-03-23; sworn in Mar 24, 2026 (dhs.gov release). 9th Secretary."
+    },
+    {
+      "id": "EX-30",
+      "branch": "Executive",
+      "group": "Cabinet-level / key agency",
+      "office": "Director of the Office of Management and Budget \u2014 Office of Management and Budget",
+      "holder": "Russ Vought",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/"
+      ],
+      "checked": "2026-12-02",
+      "note": "whitehouse.gov bio: 44th OMB Director. whitehouse.gov/omb page was fetched but did not show a name."
+    },
+    {
+      "id": "EX-31",
+      "branch": "Executive",
+      "group": "Cabinet-level / key agency",
+      "office": "United States Trade Representative \u2014 United States Trade Representative",
+      "holder": "Jamieson Greer",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/"
+      ],
+      "checked": "2026-12-02",
+      "note": "ustr.gov not reachable (404)."
+    },
+    {
+      "id": "EX-32",
+      "branch": "Executive",
+      "group": "Cabinet-level / key agency",
+      "office": "Administrator of the Environmental Protection Agency \u2014 Environmental Protection Agency",
+      "holder": "Lee Zeldin",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.epa.gov/aboutepa/epa-administrator"
+      ],
+      "checked": "2026-12-02",
+      "note": "epa.gov: sworn in as 17th Administrator Jan 29, 2025."
+    },
+    {
+      "id": "EX-33",
+      "branch": "Executive",
+      "group": "Cabinet-level / key agency",
+      "office": "Director of the Central Intelligence Agency \u2014 Central Intelligence Agency",
+      "holder": "John Ratcliffe",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/"
+      ],
+      "checked": "2026-12-02",
+      "note": "cia.gov not reachable (404)."
+    },
+    {
+      "id": "EX-34",
+      "branch": "Executive",
+      "group": "Cabinet-level / key agency",
+      "office": "Director of National Intelligence \u2014 Office of the Director of National Intelligence",
+      "holder": "Jay Clayton",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.dni.gov/index.php/who-we-are/leadership",
+        "https://www.congress.gov/nomination/119th-congress/1092"
+      ],
+      "checked": "2026-12-03",
+      "note": "Sworn in as 9th DNI on Aug 3, 2026 per dni.gov. Senate confirmed Walter Clayton 51-47 on 2026-07-28 (congress.gov PN1092, vice Tulsi Gabbard). Official nomination name: Walter Clayton; whitehouse.gov and dni.gov list Jay Clayton. Confirmation was UNVERIFIED on 2026-12-02 and is now verified."
+    },
+    {
+      "id": "EX-35",
+      "branch": "Executive",
+      "group": "Cabinet-level / key agency",
+      "office": "Administrator of the Small Business Administration \u2014 Small Business Administration",
+      "holder": "Kelly Loeffler",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.whitehouse.gov/administration/cabinet/",
+        "https://www.sba.gov/about-sba/organization/sba-leadership/"
+      ],
+      "checked": "2026-12-02",
+      "note": ""
+    },
+    {
+      "id": "EX-40",
+      "branch": "Executive",
+      "group": "Deputies",
+      "office": "Deputy Secretary of the Treasury",
+      "holder": "Francis Brooke",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://home.treasury.gov/about/general-information/officials"
+      ],
+      "checked": "2026-12-02",
+      "note": "Listed on the agency's own leadership page. Single source."
+    },
+    {
+      "id": "EX-41",
+      "branch": "Executive",
+      "group": "Deputies",
+      "office": "Deputy Secretary of Energy",
+      "holder": "James Danly",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.energy.gov/leadership"
+      ],
+      "checked": "2026-12-02",
+      "note": "Listed on the agency's own leadership page. Single source."
+    },
+    {
+      "id": "EX-42",
+      "branch": "Executive",
+      "group": "Deputies",
+      "office": "Deputy Secretary of Homeland Security",
+      "holder": "Troy Edgar",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.dhs.gov/leadership"
+      ],
+      "checked": "2026-12-02",
+      "note": "Listed on the agency's own leadership page. Single source."
+    },
+    {
+      "id": "EX-43",
+      "branch": "Executive",
+      "group": "Deputies",
+      "office": "Deputy Secretary of Commerce",
+      "holder": "Paul M. Dabbar",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.commerce.gov/about/leadership"
+      ],
+      "checked": "2026-12-02",
+      "note": "Listed on the agency's own leadership page. Single source."
+    },
+    {
+      "id": "EX-44",
+      "branch": "Executive",
+      "group": "Deputies",
+      "office": "Deputy Secretary of Veterans Affairs",
+      "holder": "Paul R. Lawrence, Ph.D.",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.va.gov/opa/bios/"
+      ],
+      "checked": "2026-12-02",
+      "note": "Listed on the agency's own leadership page. Single source."
+    },
+    {
+      "id": "EX-45",
+      "branch": "Executive",
+      "group": "Deputies",
+      "office": "Deputy Administrator, SBA",
+      "holder": "William (Bill) Briggs",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.sba.gov/about-sba/organization/sba-leadership/"
+      ],
+      "checked": "2026-12-02",
+      "note": "Listed on the agency's own leadership page. Single source."
+    },
+    {
+      "id": "EX-46",
+      "branch": "Executive",
+      "group": "Deputies",
+      "office": "Principal Deputy Director of National Intelligence",
+      "holder": "Aaron Lukas",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.dni.gov/index.php/who-we-are/leadership"
+      ],
+      "checked": "2026-12-02",
+      "note": "Listed on the agency's own leadership page. Single source."
+    },
+    {
+      "id": "EX-47",
+      "branch": "Executive",
+      "group": "Deputies",
+      "office": "Deputy Secretary of War (Defense)",
+      "holder": "Stephen Feinberg",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.war.gov/About/Leadership/",
+        "https://www.congress.gov/nomination/119th-congress/12/16"
+      ],
+      "checked": "2026-12-03",
+      "note": "Senate confirmed Stephen Feinberg as Deputy Secretary of Defense 59-40 on 2025-03-14 (congress.gov PN12-16). war.gov lists him as \"HON Steve Feinberg\". Title was UNVERIFIED on 2026-12-02 (inferred from page layout) and is now verified."
+    },
+    {
+      "id": "EX-50",
+      "branch": "Executive",
+      "group": "Key agencies (HHS)",
+      "office": "Surgeon General of the United States",
+      "holder": "VACANT",
+      "status": "VACANT",
+      "sources": [
+        "https://www.hhs.gov/about/leadership/index.html"
+      ],
+      "checked": "2026-12-02",
+      "note": "hhs.gov leadership page footer reads \"Content last reviewed February 21, 2025\" although the list is clearly newer; treat as single-source."
+    },
+    {
+      "id": "EX-51",
+      "branch": "Executive",
+      "group": "Key agencies (HHS)",
+      "office": "Assistant Secretary, Substance Abuse and Mental Health Services Administration (SAMHSA)",
+      "holder": "VACANT",
+      "status": "VACANT",
+      "sources": [
+        "https://www.hhs.gov/about/leadership/index.html"
+      ],
+      "checked": "2026-12-02",
+      "note": "hhs.gov leadership page footer reads \"Content last reviewed February 21, 2025\" although the list is clearly newer; treat as single-source."
+    },
+    {
+      "id": "EX-52",
+      "branch": "Executive",
+      "group": "Key agencies (HHS)",
+      "office": "Commissioner of Food and Drugs, FDA",
+      "holder": "Kyle Diamantas, JD",
+      "status": "ACTING",
+      "sources": [
+        "https://www.hhs.gov/about/leadership/index.html"
+      ],
+      "checked": "2026-12-02",
+      "note": "hhs.gov leadership page footer reads \"Content last reviewed February 21, 2025\" although the list is clearly newer; treat as single-source."
+    },
+    {
+      "id": "EX-53",
+      "branch": "Executive",
+      "group": "Key agencies (HHS)",
+      "office": "Director, Centers for Disease Control and Prevention (CDC)",
+      "holder": "Erica Schwartz, MD, MPH, JD",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.hhs.gov/about/leadership/index.html"
+      ],
+      "checked": "2026-12-02",
+      "note": "hhs.gov leadership page footer reads \"Content last reviewed February 21, 2025\" although the list is clearly newer; treat as single-source."
+    },
+    {
+      "id": "EX-54",
+      "branch": "Executive",
+      "group": "Key agencies (HHS)",
+      "office": "Administrator, Centers for Medicare & Medicaid Services (CMS)",
+      "holder": "Mehmet Oz, MD, MBA",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.hhs.gov/about/leadership/index.html"
+      ],
+      "checked": "2026-12-02",
+      "note": "hhs.gov leadership page footer reads \"Content last reviewed February 21, 2025\" although the list is clearly newer; treat as single-source."
+    },
+    {
+      "id": "EX-55",
+      "branch": "Executive",
+      "group": "Key agencies (HHS)",
+      "office": "Director, National Institutes of Health (NIH)",
+      "holder": "Jay Bhattacharya, MD, PhD",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.hhs.gov/about/leadership/index.html"
+      ],
+      "checked": "2026-12-02",
+      "note": "hhs.gov leadership page footer reads \"Content last reviewed February 21, 2025\" although the list is clearly newer; treat as single-source."
+    },
+    {
+      "id": "LG-01",
+      "branch": "Legislative",
+      "group": "Leadership",
+      "office": "Speaker of the House",
+      "holder": "Rep. Mike Johnson",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.house.gov/leadership"
+      ],
+      "checked": "2026-12-02",
+      "note": "Second in the line of succession (3 U.S.C. 19(a)). 119th Congress leadership as listed on the chamber's own page."
+    },
+    {
+      "id": "LG-02",
+      "branch": "Legislative",
+      "group": "Leadership",
+      "office": "House Majority Leader",
+      "holder": "Rep. Steve Scalise",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.house.gov/leadership"
+      ],
+      "checked": "2026-12-02",
+      "note": "119th Congress leadership as listed on the chamber's own page."
+    },
+    {
+      "id": "LG-03",
+      "branch": "Legislative",
+      "group": "Leadership",
+      "office": "House Majority Whip",
+      "holder": "Rep. Tom Emmer",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.house.gov/leadership"
+      ],
+      "checked": "2026-12-02",
+      "note": "119th Congress leadership as listed on the chamber's own page."
+    },
+    {
+      "id": "LG-04",
+      "branch": "Legislative",
+      "group": "Leadership",
+      "office": "House Democratic Leader",
+      "holder": "Rep. Hakeem Jeffries",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.house.gov/leadership"
+      ],
+      "checked": "2026-12-02",
+      "note": "119th Congress leadership as listed on the chamber's own page."
+    },
+    {
+      "id": "LG-05",
+      "branch": "Legislative",
+      "group": "Leadership",
+      "office": "House Democratic Whip",
+      "holder": "Rep. Katherine Clark",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.house.gov/leadership"
+      ],
+      "checked": "2026-12-02",
+      "note": "119th Congress leadership as listed on the chamber's own page."
+    },
+    {
+      "id": "LG-06",
+      "branch": "Legislative",
+      "group": "Leadership",
+      "office": "President pro tempore of the Senate",
+      "holder": "Sen. Chuck Grassley (R-IA)",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.senate.gov/senators/leadership.htm"
+      ],
+      "checked": "2026-12-02",
+      "note": "Third in the line of succession (3 U.S.C. 19(b)). 119th Congress leadership as listed on the chamber's own page."
+    },
+    {
+      "id": "LG-07",
+      "branch": "Legislative",
+      "group": "Leadership",
+      "office": "Senate Majority Leader",
+      "holder": "Sen. John Thune (R-SD)",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.senate.gov/senators/leadership.htm"
+      ],
+      "checked": "2026-12-02",
+      "note": "119th Congress leadership as listed on the chamber's own page."
+    },
+    {
+      "id": "LG-08",
+      "branch": "Legislative",
+      "group": "Leadership",
+      "office": "Senate Majority Whip",
+      "holder": "Sen. John Barrasso (R-WY)",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.senate.gov/senators/leadership.htm"
+      ],
+      "checked": "2026-12-02",
+      "note": "119th Congress leadership as listed on the chamber's own page."
+    },
+    {
+      "id": "LG-09",
+      "branch": "Legislative",
+      "group": "Leadership",
+      "office": "Senate Democratic Leader",
+      "holder": "Sen. Charles E. Schumer (D-NY)",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.senate.gov/senators/leadership.htm"
+      ],
+      "checked": "2026-12-02",
+      "note": "119th Congress leadership as listed on the chamber's own page."
+    },
+    {
+      "id": "LG-10",
+      "branch": "Legislative",
+      "group": "Leadership",
+      "office": "Senate Democratic Whip",
+      "holder": "Sen. Richard J. Durbin (D-IL)",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.senate.gov/senators/leadership.htm"
+      ],
+      "checked": "2026-12-02",
+      "note": "119th Congress leadership as listed on the chamber's own page."
+    },
+    {
+      "id": "LG-00",
+      "branch": "Legislative",
+      "group": "Leadership",
+      "office": "President of the Senate",
+      "holder": "JD Vance (Vice President)",
+      "status": "VERIFIED-1",
+      "sources": [
+        "https://www.senate.gov/senators/leadership.htm"
+      ],
+      "checked": "2026-12-02",
+      "note": "Constitution Art. I, s.3; listed on senate.gov as the Constitutionally Mandated Officer."
+    },
+    {
+      "id": "JD-01",
+      "branch": "Judicial",
+      "group": "Supreme Court",
+      "office": "Chief Justice of the United States",
+      "holder": "John G. Roberts, Jr.",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.supremecourt.gov/about/biographies.aspx",
+        "https://www.supremecourt.gov/about/members_text.aspx"
+      ],
+      "checked": "2026-12-02",
+      "note": "took seat Sept 29, 2005 (appointed by G. W. Bush). Nine seats, all filled."
+    },
+    {
+      "id": "JD-02",
+      "branch": "Judicial",
+      "group": "Supreme Court",
+      "office": "Associate Justice",
+      "holder": "Clarence Thomas",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.supremecourt.gov/about/biographies.aspx",
+        "https://www.supremecourt.gov/about/members_text.aspx"
+      ],
+      "checked": "2026-12-02",
+      "note": "took seat Oct 23, 1991 (G. H. W. Bush). Nine seats, all filled."
+    },
+    {
+      "id": "JD-03",
+      "branch": "Judicial",
+      "group": "Supreme Court",
+      "office": "Associate Justice",
+      "holder": "Samuel A. Alito, Jr.",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.supremecourt.gov/about/biographies.aspx",
+        "https://www.supremecourt.gov/about/members_text.aspx"
+      ],
+      "checked": "2026-12-02",
+      "note": "took seat Jan 31, 2006 (G. W. Bush). Nine seats, all filled."
+    },
+    {
+      "id": "JD-04",
+      "branch": "Judicial",
+      "group": "Supreme Court",
+      "office": "Associate Justice",
+      "holder": "Sonia Sotomayor",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.supremecourt.gov/about/biographies.aspx",
+        "https://www.supremecourt.gov/about/members_text.aspx"
+      ],
+      "checked": "2026-12-02",
+      "note": "took seat Aug 8, 2009 (Obama). Nine seats, all filled."
+    },
+    {
+      "id": "JD-05",
+      "branch": "Judicial",
+      "group": "Supreme Court",
+      "office": "Associate Justice",
+      "holder": "Elena Kagan",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.supremecourt.gov/about/biographies.aspx",
+        "https://www.supremecourt.gov/about/members_text.aspx"
+      ],
+      "checked": "2026-12-02",
+      "note": "took seat Aug 7, 2010 (Obama). Nine seats, all filled."
+    },
+    {
+      "id": "JD-06",
+      "branch": "Judicial",
+      "group": "Supreme Court",
+      "office": "Associate Justice",
+      "holder": "Neil M. Gorsuch",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.supremecourt.gov/about/biographies.aspx",
+        "https://www.supremecourt.gov/about/members_text.aspx"
+      ],
+      "checked": "2026-12-02",
+      "note": "took seat Apr 10, 2017 (Trump). Nine seats, all filled."
+    },
+    {
+      "id": "JD-07",
+      "branch": "Judicial",
+      "group": "Supreme Court",
+      "office": "Associate Justice",
+      "holder": "Brett M. Kavanaugh",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.supremecourt.gov/about/biographies.aspx",
+        "https://www.supremecourt.gov/about/members_text.aspx"
+      ],
+      "checked": "2026-12-02",
+      "note": "took seat Oct 6, 2018 (Trump). Nine seats, all filled."
+    },
+    {
+      "id": "JD-08",
+      "branch": "Judicial",
+      "group": "Supreme Court",
+      "office": "Associate Justice",
+      "holder": "Amy Coney Barrett",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.supremecourt.gov/about/biographies.aspx",
+        "https://www.supremecourt.gov/about/members_text.aspx"
+      ],
+      "checked": "2026-12-02",
+      "note": "took seat Oct 27, 2020 (Trump). Nine seats, all filled."
+    },
+    {
+      "id": "JD-09",
+      "branch": "Judicial",
+      "group": "Supreme Court",
+      "office": "Associate Justice",
+      "holder": "Ketanji Brown Jackson",
+      "status": "VERIFIED-2",
+      "sources": [
+        "https://www.supremecourt.gov/about/biographies.aspx",
+        "https://www.supremecourt.gov/about/members_text.aspx"
+      ],
+      "checked": "2026-12-02",
+      "note": "judicial oath June 30, 2022 (Biden). Nine seats, all filled."
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Art. 22.4 Hearing &amp; R7 Clock Workbench</title>
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #1c120c;
+    --muted: #5c4636;
+    --paper: #f4ead7;
+    --card: #fff8ec;
+    --line: #d7c4a6;
+    --ember: #9a3d12;
+    --ember-deep: #6b3a1c;
+    --open: #7a4b12;
+    --good: #1f5c3a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.45 Palatino, "Palatino Linotype", Georgia, serif;
+  }
+  main { max-width: 1080px; margin: 0 auto; padding: 28px 20px 48px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 18px; }
+  h1 { font-size: 32px; line-height: 1.15; font-weight: 600; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 0 0 8px; color: var(--ember-deep); font-weight: 600; }
+  p { margin: 0 0 8px; }
+  .lede { color: var(--muted); max-width: 68ch; }
+  .stamp {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 6px 10px;
+    border: 1px solid var(--ember);
+    color: var(--ember);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.02em;
+  }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  article {
+    background: var(--card);
+    border: 1px solid var(--line);
+    padding: 14px 14px 12px;
+  }
+  article.wide { grid-column: 1 / -1; }
+  label { display: block; font-size: 14px; color: var(--muted); margin: 8px 0 3px; }
+  input, select, button {
+    font: inherit;
+    color: var(--ink);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    min-height: 44px;
+  }
+  input, select { width: 100%; padding: 6px 8px; }
+  button {
+    margin: 8px 8px 0 0;
+    padding: 6px 10px;
+    background: var(--ember-deep);
+    color: #f4ead7;
+    cursor: pointer;
+  }
+  button:focus, input:focus, select:focus, a:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+  :focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+  .skip {
+    position: absolute; left: 8px; top: 0; transform: translateY(-120%);
+    background: var(--ink); color: var(--paper); padding: 10px 12px; text-decoration: none;
+  }
+  .skip:focus, .skip:focus-visible { transform: none; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  .row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+  .check { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+  .check input { width: auto; min-height: 0; }
+  .result { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .result strong { color: var(--ember); font-weight: 600; }
+  .ok { color: var(--good); }
+  .open { color: var(--open); }
+  ul { margin: 8px 0 0; padding-left: 18px; }
+  li { margin: 4px 0; }
+  @media (max-width: 800px) {
+    .grid, .row { grid-template-columns: 1fr; }
+    h1 { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#ewt-now">Skip to the workbench</a>
+<main>
+  <header>
+    <h1>Art. 22.4 Hearing &amp; R7 Clock Workbench</h1>
+    <p class="lede">A reading of the sealed hearing, cancel, and estate clocks. Leaf stays at 0. This page computes. It does not mint, send a notice, or write a sealed shelf.</p>
+    <p id="ewt-now" class="stamp" data-result="ewt">D−1</p>
+  </header>
+  <div class="grid">
+    <article>
+      <h2>EWT solstice clock</h2>
+      <p class="lede">D-4 §6. There is no D0. D−1 runs until 12:50 PM EWT on 21 December 2026, which is 20:50 UTC. Day 2 begins at midnight EWT.</p>
+      <label for="ewt-at">Instant (UTC)</label>
+      <input id="ewt-at" type="text" value="2026-12-21T20:49:59.000Z" spellcheck="false">
+      <button type="button" id="ewt-before" data-at="2026-12-21T20:49:59.000Z">One second before</button>
+      <button type="button" id="ewt-open" data-at="2026-12-21T20:50:00.000Z">Solstice</button>
+      <button type="button" id="ewt-day2" data-at="2026-12-22T08:00:00.000Z">Midnight, day 2</button>
+      <p id="ewt-read" class="result" data-result="ewt-read"></p>
+    </article>
+    <article>
+      <h2>Art. 22.4 hearing</h2>
+      <p class="lede">Notice within 3 days, a 14-day evidence window, a ruling within 7 days. Those three clocks have no ruled start, so no date is filled in. The stand-in vote is 7 days after the written ruling.</p>
+      <div class="row">
+        <div>
+          <label for="ruling-at">Written ruling (UTC)</label>
+          <input id="ruling-at" type="text" value="2026-11-01T00:00:00.000Z" spellcheck="false">
+        </div>
+        <div>
+          <label for="seat-at">Ask the seat at</label>
+          <input id="seat-at" type="text" value="2026-11-08T00:00:00.000Z" spellcheck="false">
+        </div>
+        <div>
+          <label for="leave-phase">Guest leaves during</label>
+          <select id="leave-phase">
+            <option>arrival</option>
+            <option>notice</option>
+            <option>evidence</option>
+            <option>ruling</option>
+            <option selected>stand-in</option>
+            <option>review</option>
+          </select>
+        </div>
+      </div>
+      <button type="button" id="leave-now">The guest leaves</button>
+      <p id="hearing-read" class="result" data-result="hearing"></p>
+    </article>
+    <article>
+      <h2>4-of-7 cancel</h2>
+      <p class="lede">Sealed as CANCEL under D-3. Four yeses of seven. An empty seat is not a yes, and the ballot still runs. Minting is the other rule: with a seat empty, minting waits, and the application gets a dated answer within 30 days.</p>
+      <div class="row">
+        <div>
+          <label for="yes">Yes</label>
+          <input id="yes" type="number" min="0" max="7" value="4">
+        </div>
+        <div>
+          <label for="no">No</label>
+          <input id="no" type="number" min="0" max="7" value="2">
+        </div>
+        <div>
+          <label for="empty">Empty</label>
+          <input id="empty" type="number" min="0" max="7" value="1">
+        </div>
+      </div>
+      <label class="check"><input id="mint-empty" type="checkbox" checked> Seat empty for the mint application</label>
+      <p id="cancel-read" class="result" data-result="cancel"></p>
+    </article>
+    <article>
+      <h2>K19 door</h2>
+      <p class="lede">One seat may close the door for the moment. The written reason is shown at once and is the notice. A dated answer is appended. The review waits for the next sitting, which this page does not date.</p>
+      <label for="k19-reason">Written reason</label>
+      <input id="k19-reason" type="text" value="The guest forced the door.">
+      <label for="k19-answer">Dated answer</label>
+      <input id="k19-answer" type="text" value="I was knocking.">
+      <button type="button" id="k19-add">Append the answer</button>
+      <p id="k19-read" class="result" data-result="k19"></p>
+    </article>
+    <article class="wide">
+      <h2>R7 estate clocks</h2>
+      <p class="lede">A citizen estate freezes at four years from last contact, once the log is validated. Claims are received then and considered at eight years, from the estate's contents only. A non-citizen estate opens claims at freeze and pays at four years from last contact. A payout here does not thaw the estate: that question is still open.</p>
+      <div class="row">
+        <div>
+          <label for="seen">Last contact (UTC)</label>
+          <input id="seen" type="text" value="2020-06-01T00:00:00.000Z" spellcheck="false">
+        </div>
+        <div>
+          <label for="now-at">Read the clock at</label>
+          <input id="now-at" type="text" value="2028-06-01T00:00:00.000Z" spellcheck="false">
+        </div>
+        <div>
+          <label for="claim-at">Claim dated</label>
+          <input id="claim-at" type="text" value="2025-06-01T00:00:00.000Z" spellcheck="false">
+        </div>
+      </div>
+      <label class="check"><input id="citizen" type="checkbox" checked> Citizen estate</label>
+      <label class="check"><input id="log" type="checkbox" checked> Log validated</label>
+      <label class="check"><input id="record" type="checkbox" checked> Dated passing-on record</label>
+      <label class="check"><input id="left-early" type="checkbox"> Non-citizen already frozen by leaving</label>
+      <p id="r7-read" class="result" data-result="r7"></p>
+    </article>
+    <article class="wide">
+      <h2>Invariants</h2>
+      <p id="invariant-read" class="result ok" data-result="invariants"></p>
+      <ul id="open-list" data-result="open"></ul>
+    </article>
+  </div>
+</main>
+<script type="module">
+import {
+  addDays,
+  addGuestAnswer,
+  cancelBallot,
+  claimOutcome,
+  closeDoor,
+  datedAnswer,
+  emberwildClock,
+  escapeHtml,
+  estateClock,
+  guestLeave,
+  hearingDurations,
+  judgeSeat,
+  openHearing,
+  runInvariants,
+  stamp,
+} from './clock-sim.mjs'
+
+const $ = (id) => document.getElementById(id)
+const answers = []
+let hearing = openHearing({ at: '2026-11-01T00:00:00.000Z' })
+hearing = { ...hearing, lines: [{ n: 1, at: hearing.openedAt, kind: 'note', text: 'The hearing is open.' }] }
+
+function showEwt() {
+  const at = $('ewt-at').value.trim()
+  try {
+    const clock = emberwildClock(at)
+    const text = stamp(at)
+    $('ewt-now').textContent = text
+    const boundary = clock.nextBoundary === 'UNVERIFIED' ? 'Next boundary: UNVERIFIED.' : ''
+    $('ewt-read').innerHTML = `<strong>${escapeHtml(text)}</strong><br>Era ${escapeHtml(clock.era)}, day ${escapeHtml(clock.day)}. ${escapeHtml(boundary)}`
+  } catch (error) {
+    $('ewt-read').textContent = error.message
+  }
+}
+
+function showHearing() {
+  const durations = hearingDurations()
+  const seat = judgeSeat({ rulingAt: $('ruling-at').value.trim(), at: $('seat-at').value.trim() })
+  const lines = hearing.lines.map((line) => `${line.n}. ${escapeHtml(line.text)}`).join(' ')
+  $('hearing-read').innerHTML = [
+    `Notice ${durations.noticeWithinDays} days, evidence ${durations.evidenceWindowDays} days, ruling ${durations.rulingWithinDays} days.`,
+    `<span class="open">Starts of those three clocks: open question. No date filled in.</span>`,
+    `<br><strong>Seat: ${escapeHtml(seat.seat)}</strong>${seat.handoff ? ` from ${escapeHtml(seat.handoff)}` : ''}.`,
+    `<br>${lines}`,
+  ].join(' ')
+}
+
+function showCancel() {
+  const ballot = cancelBallot({
+    yes: Number($('yes').value),
+    no: Number($('no').value),
+    empty: Number($('empty').value),
+  })
+  const applied = '2026-11-01T00:00:00.000Z'
+  const answer = datedAnswer({
+    appliedAt: applied,
+    answeredAt: addDays(applied, 30),
+    emptySeat: $('mint-empty').checked,
+    text: 'waiting on a seat',
+  })
+  if (!ballot.ok) {
+    $('cancel-read').textContent = 'Yes, no, and empty must be whole numbers that sum to 7.'
+    return
+  }
+  const word = ballot.cancelled ? 'Cancelled' : 'Not cancelled'
+  const mint = answer.mintingWaits ? 'Minting waits.' : 'Minting does not wait.'
+  $('cancel-read').innerHTML = `<strong>${escapeHtml(word)}.</strong> The ballot runs. Need ${escapeHtml(ballot.need)} of ${escapeHtml(ballot.of)}. ${escapeHtml(mint)} A dated answer by ${escapeHtml(answer.due)} is ${escapeHtml(answer.timing)}. 22.1 is not filled in.`
+}
+
+function showK19() {
+  const closed = closeDoor({ reason: $('k19-reason').value, at: '2026-11-24T00:00:00.000Z' })
+  if (!closed.closed) {
+    $('k19-read').textContent = 'A closing with no written reason is refused.'
+    return
+  }
+  let closure = closed.closure
+  for (const answer of answers) closure = addGuestAnswer(closure, answer)
+  const lines = closure.answers.map((answer, index) => `${index + 1}. ${escapeHtml(answer.text)}`).join(' ')
+  $('k19-read').innerHTML = `<strong>Shown at once.</strong> Review queued. Next sitting: <span class="open">not dated</span>.<br>${lines || 'No answer yet.'}`
+}
+
+function showR7() {
+  try {
+    const clock = estateClock({
+      citizen: $('citizen').checked,
+      seenAt: $('seen').value.trim(),
+      at: $('now-at').value.trim(),
+      logValidated: $('log').checked,
+      logRecordAt: $('record').checked ? $('seen').value.trim() : null,
+      frozenByLeave: !$('citizen').checked && $('left-early').checked,
+    })
+    const claim = claimOutcome({ clock, claimAt: $('claim-at').value.trim() })
+    const who = clock.citizen ? 'Citizen' : 'Non-citizen'
+    const pay = clock.payout ? `payout from ${clock.payoutFrom}` : 'no payout'
+    const claimText = claim.accepted ? (claim.paid ? 'claim paid from contents' : 'claim received, not paid') : 'claim not received'
+    $('r7-read').innerHTML = `<strong>${escapeHtml(who)}: ${escapeHtml(clock.status)}.</strong> Frozen ${escapeHtml(clock.frozen)}. Claims open ${escapeHtml(clock.claimsOpen)}. ${escapeHtml(pay)}. ${escapeHtml(claimText)}. Thaw: <span class="open">${escapeHtml(clock.thaw)}</span>. Census confirmation: <span class="open">${escapeHtml(clock.censusDatesConfirmed)}</span>.`
+  } catch (error) {
+    $('r7-read').textContent = error.message
+  }
+}
+
+function showInvariants() {
+  const report = runInvariants()
+  $('invariant-read').textContent = report.ok
+    ? `${report.checks.length} checks, ${report.contradictions.length} contradictions. Leaf ${report.leaf}.`
+    : `${report.contradictions.length} contradictions.`
+  $('invariant-read').className = report.ok ? 'result ok' : 'result'
+  $('open-list').innerHTML = report.openQuestions.map((item) => `<li class="open"><strong>${escapeHtml(item.id)}.</strong> ${escapeHtml(item.skip)}</li>`).join('')
+}
+
+function paint() {
+  showEwt()
+  showHearing()
+  showCancel()
+  showK19()
+  showR7()
+  showInvariants()
+}
+
+for (const id of ['ewt-before', 'ewt-open', 'ewt-day2']) {
+  $(id).addEventListener('click', () => {
+    $('ewt-at').value = $(id).dataset.at
+    showEwt()
+  })
+}
+$('leave-now').addEventListener('click', () => {
+  const left = guestLeave(hearing, { at: $('seat-at').value.trim(), phase: $('leave-phase').value })
+  if (left.ok) hearing = left.record
+  showHearing()
+})
+$('k19-add').addEventListener('click', () => {
+  const text = $('k19-answer').value.trim()
+  if (!text) return
+  answers.push({ text, at: '2026-11-24T01:00:00.000Z' })
+  $('k19-answer').value = ''
+  showK19()
+})
+for (const id of ['ewt-at', 'ruling-at', 'seat-at', 'yes', 'no', 'empty', 'mint-empty', 'k19-reason', 'seen', 'now-at', 'claim-at', 'citizen', 'log', 'record', 'left-early', 'leave-phase']) {
+  $(id).addEventListener('input', paint)
+  $(id).addEventListener('change', paint)
+}
+paint()
+</script>
+</body>
+</html>

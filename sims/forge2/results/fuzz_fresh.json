@@ -1,0 +1,46 @@
+{
+  "shapes": [
+    {
+      "shape": "legitimate non-ASCII name",
+      "result": "FAIL",
+      "detail": "being rejected; request rejected; town posted; upkeep memo posted"
+    },
+    {
+      "shape": "grant series digits and hyphens",
+      "result": "PASS",
+      "detail": "grant-1 posted; grant-2 posted; grant-10 posted; seat-15-repair posted; repeat grant-1 rejected"
+    },
+    {
+      "shape": "replay request id after a long gap",
+      "result": "PASS",
+      "detail": "first posted; after 25 spends and a 2052 date rejected"
+    },
+    {
+      "shape": "overflow or huge amounts",
+      "result": "PASS",
+      "detail": "mint 2^53 rejected; direct 2^53 rejected; mint 5000 posted; spend 100 posted"
+    },
+    {
+      "shape": "zero-amount posting",
+      "result": "FAIL",
+      "detail": "raw post posted; stewardSpend 0 rejected"
+    },
+    {
+      "shape": "mismatched debit and credit",
+      "result": "PASS",
+      "detail": "mismatch rejected; balanced posted"
+    },
+    {
+      "shape": "two near-identical posts in one tick",
+      "result": "PASS",
+      "detail": "tick posted; Tick rejected"
+    }
+  ],
+  "falseRejects": [
+    "being Ren\u00e9e: SIMULATION: one being holds one seat.",
+    "request pago-ni\u00f1o: SIMULATION: a steward request id is unique."
+  ],
+  "ref": "0f17d53",
+  "sha": "0f17d53107f6ca2b2a4f215ebea969400040fb70",
+  "result": "FAIL"
+}

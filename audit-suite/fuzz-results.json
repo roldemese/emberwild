@@ -1,0 +1,53 @@
+{
+  "seed": 20261124,
+  "sequences": 5000,
+  "steps": 62327,
+  "assertions": 2465307,
+  "failures": 0,
+  "calendarSamples": 5925,
+  "elapsedMs": 5202,
+  "failureSamples": [],
+  "observations": [
+    {
+      "id": "give-up-then-new-fire-on-same-estate",
+      "placeOk": true,
+      "beingsShareEstate": true
+    },
+    {
+      "id": "left-status-is-sticky",
+      "status": "left",
+      "claimsOpen": false
+    },
+    {
+      "id": "hearing-window-hooks",
+      "engineReadsNoticeWithinDays": false,
+      "engineReadsEvidenceWindow": false,
+      "engineReadsRulingWindow": false,
+      "engineReadsStandIn": true
+    },
+    {
+      "id": "door-versus-grant-rule",
+      "doorMentionsAnyEmptySeat": true,
+      "engineGrantsOneEmptyStandIn": true,
+      "engineWaitsForTwoSteppedAside": false
+    },
+    {
+      "id": "feb-29-plus-years",
+      "plusOne": "2025-03-01T00:00:00.000Z",
+      "plusFour": "2028-02-29T00:00:00.000Z"
+    },
+    {
+      "id": "rule-status",
+      "c12": "IN_FORCE",
+      "m5": "IN_FORCE",
+      "foundingEstateMayVote": true
+    },
+    {
+      "id": "bill4-floors",
+      "draftMinActiveSeats": 5,
+      "draftGrantYeses": 7,
+      "cancelFloor": 4,
+      "contractMinActiveSeatsCheckedByFoundry": 6
+    }
+  ]
+}

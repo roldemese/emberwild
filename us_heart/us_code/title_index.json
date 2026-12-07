@@ -1,0 +1,582 @@
+[
+ {
+  "file": "usc01.xml",
+  "title": "Title 1",
+  "docNumber": "1",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-09-09T11:00:02",
+  "current_through": "119-149",
+  "bytes": 284795
+ },
+ {
+  "file": "usc02.xml",
+  "title": "Title 2",
+  "docNumber": "2",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-04-17T11:05:21",
+  "current_through": "119-149",
+  "bytes": 8758710
+ },
+ {
+  "file": "usc03.xml",
+  "title": "Title 3",
+  "docNumber": "3",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-03-26T12:24:07",
+  "current_through": "119-149",
+  "bytes": 859812
+ },
+ {
+  "file": "usc04.xml",
+  "title": "Title 4",
+  "docNumber": "4",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2025-03-03T05:15:53",
+  "current_through": "119-149",
+  "bytes": 291119
+ },
+ {
+  "file": "usc05.xml",
+  "title": "Title 5",
+  "docNumber": "5",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-09-09T11:00:03",
+  "current_through": "119-149",
+  "bytes": 18954299
+ },
+ {
+  "file": "usc05A.xml",
+  "title": "Title 5 Appendix",
+  "docNumber": "5a",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2023-05-15T11:58:47",
+  "current_through": "119-149",
+  "bytes": 1610407
+ },
+ {
+  "file": "usc06.xml",
+  "title": "Title 6",
+  "docNumber": "6",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-09-09T11:00:14",
+  "current_through": "119-149",
+  "bytes": 6340022
+ },
+ {
+  "file": "usc07.xml",
+  "title": "Title 7",
+  "docNumber": "7",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-09-09T11:00:19",
+  "current_through": "119-149",
+  "bytes": 28769311
+ },
+ {
+  "file": "usc08.xml",
+  "title": "Title 8",
+  "docNumber": "8",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-04-17T11:10:40",
+  "current_through": "119-149",
+  "bytes": 7384424
+ },
+ {
+  "file": "usc09.xml",
+  "title": "Title 9",
+  "docNumber": "9",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2025-08-11T12:08:57",
+  "current_through": "119-149",
+  "bytes": 109532
+ },
+ {
+  "file": "usc10.xml",
+  "title": "Title 10",
+  "docNumber": "10",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-04-17T11:10:48",
+  "current_through": "119-149",
+  "bytes": 55658864
+ },
+ {
+  "file": "usc11.xml",
+  "title": "Title 11",
+  "docNumber": "11",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-11-13T01:13:27",
+  "current_through": "119-149",
+  "bytes": 4377159
+ },
+ {
+  "file": "usc11a.xml",
+  "title": "Title 11 Appendix",
+  "docNumber": "11a",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-01-28T01:05:55",
+  "current_through": "119-149",
+  "bytes": 2109907
+ },
+ {
+  "file": "usc12.xml",
+  "title": "Title 12",
+  "docNumber": "12",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-07-23T12:27:02",
+  "current_through": "119-149",
+  "bytes": 24201242
+ },
+ {
+  "file": "usc13.xml",
+  "title": "Title 13",
+  "docNumber": "13",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2025-08-11T12:10:45",
+  "current_through": "119-149",
+  "bytes": 482433
+ },
+ {
+  "file": "usc14.xml",
+  "title": "Title 14",
+  "docNumber": "14",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-03-26T12:24:59",
+  "current_through": "119-149",
+  "bytes": 3881640
+ },
+ {
+  "file": "usc15.xml",
+  "title": "Title 15",
+  "docNumber": "15",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-10-23T11:35:28",
+  "current_through": "119-149",
+  "bytes": 30808136
+ },
+ {
+  "file": "usc16.xml",
+  "title": "Title 16",
+  "docNumber": "16",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-11-27T09:22:37",
+  "current_through": "119-149",
+  "bytes": 33285201
+ },
+ {
+  "file": "usc17.xml",
+  "title": "Title 17",
+  "docNumber": "17",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-03-26T12:25:48",
+  "current_through": "119-149",
+  "bytes": 2719872
+ },
+ {
+  "file": "usc18.xml",
+  "title": "Title 18",
+  "docNumber": "18",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-09-21T09:10:27",
+  "current_through": "119-149",
+  "bytes": 12138748
+ },
+ {
+  "file": "usc18a.xml",
+  "title": "Title 18 Appendix",
+  "docNumber": "18a",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-01-28T01:06:06",
+  "current_through": "119-149",
+  "bytes": 2034700
+ },
+ {
+  "file": "usc19.xml",
+  "title": "Title 19",
+  "docNumber": "19",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-11-27T09:22:56",
+  "current_through": "119-149",
+  "bytes": 14535666
+ },
+ {
+  "file": "usc20.xml",
+  "title": "Title 20",
+  "docNumber": "20",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-04-17T11:13:45",
+  "current_through": "119-149",
+  "bytes": 22540244
+ },
+ {
+  "file": "usc21.xml",
+  "title": "Title 21",
+  "docNumber": "21",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-11-05T02:00:09",
+  "current_through": "119-149",
+  "bytes": 12438508
+ },
+ {
+  "file": "usc22.xml",
+  "title": "Title 22",
+  "docNumber": "22",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-11-05T02:00:20",
+  "current_through": "119-149",
+  "bytes": 29245166
+ },
+ {
+  "file": "usc23.xml",
+  "title": "Title 23",
+  "docNumber": "23",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-09-09T11:04:58",
+  "current_through": "119-149",
+  "bytes": 6404842
+ },
+ {
+  "file": "usc24.xml",
+  "title": "Title 24",
+  "docNumber": "24",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2025-09-29T11:07:19",
+  "current_through": "119-149",
+  "bytes": 662264
+ },
+ {
+  "file": "usc25.xml",
+  "title": "Title 25",
+  "docNumber": "25",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-05-06T11:43:48",
+  "current_through": "119-149",
+  "bytes": 10501729
+ },
+ {
+  "file": "usc26.xml",
+  "title": "Title 26",
+  "docNumber": "26",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-11-13T01:13:31",
+  "current_through": "119-149",
+  "bytes": 55905749
+ },
+ {
+  "file": "usc27.xml",
+  "title": "Title 27",
+  "docNumber": "27",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2025-12-12T02:29:57",
+  "current_through": "119-149",
+  "bytes": 235323
+ },
+ {
+  "file": "usc28.xml",
+  "title": "Title 28",
+  "docNumber": "28",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-11-27T09:23:08",
+  "current_through": "119-149",
+  "bytes": 8652086
+ },
+ {
+  "file": "usc28a.xml",
+  "title": "Title 28 Appendix",
+  "docNumber": "28a",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2025-12-03T10:15:40",
+  "current_through": "119-149",
+  "bytes": 4667098
+ },
+ {
+  "file": "usc29.xml",
+  "title": "Title 29",
+  "docNumber": "29",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-10-23T11:36:47",
+  "current_through": "119-149",
+  "bytes": 11695274
+ },
+ {
+  "file": "usc30.xml",
+  "title": "Title 30",
+  "docNumber": "30",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-10-23T11:36:55",
+  "current_through": "119-149",
+  "bytes": 4348332
+ },
+ {
+  "file": "usc31.xml",
+  "title": "Title 31",
+  "docNumber": "31",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-11-27T09:23:14",
+  "current_through": "119-149",
+  "bytes": 8813693
+ },
+ {
+  "file": "usc32.xml",
+  "title": "Title 32",
+  "docNumber": "32",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-03-26T12:27:06",
+  "current_through": "119-149",
+  "bytes": 901984
+ },
+ {
+  "file": "usc33.xml",
+  "title": "Title 33",
+  "docNumber": "33",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-04-17T11:16:26",
+  "current_through": "119-149",
+  "bytes": 12712662
+ },
+ {
+  "file": "usc34.xml",
+  "title": "Title 34",
+  "docNumber": "34",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-06-01T11:19:32",
+  "current_through": "119-149",
+  "bytes": 8874893
+ },
+ {
+  "file": "usc35.xml",
+  "title": "Title 35",
+  "docNumber": "35",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-09-09T11:05:49",
+  "current_through": "119-149",
+  "bytes": 1855348
+ },
+ {
+  "file": "usc36.xml",
+  "title": "Title 36",
+  "docNumber": "36",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-04-17T11:16:45",
+  "current_through": "119-149",
+  "bytes": 7403332
+ },
+ {
+  "file": "usc37.xml",
+  "title": "Title 37",
+  "docNumber": "37",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-03-26T12:27:30",
+  "current_through": "119-149",
+  "bytes": 3977393
+ },
+ {
+  "file": "usc38.xml",
+  "title": "Title 38",
+  "docNumber": "38",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-11-27T09:23:20",
+  "current_through": "119-149",
+  "bytes": 18569139
+ },
+ {
+  "file": "usc39.xml",
+  "title": "Title 39",
+  "docNumber": "39",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-03-26T12:27:45",
+  "current_through": "119-149",
+  "bytes": 2065740
+ },
+ {
+  "file": "usc40.xml",
+  "title": "Title 40",
+  "docNumber": "40",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-09-16T06:32:26",
+  "current_through": "119-149",
+  "bytes": 4971883
+ },
+ {
+  "file": "usc41.xml",
+  "title": "Title 41",
+  "docNumber": "41",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-04-17T11:17:12",
+  "current_through": "119-149",
+  "bytes": 3317745
+ },
+ {
+  "file": "usc42.xml",
+  "title": "Title 42",
+  "docNumber": "42",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-11-27T09:23:31",
+  "current_through": "119-149",
+  "bytes": 113756761
+ },
+ {
+  "file": "usc43.xml",
+  "title": "Title 43",
+  "docNumber": "43",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-04-17T11:19:05",
+  "current_through": "119-149",
+  "bytes": 8054067
+ },
+ {
+  "file": "usc44.xml",
+  "title": "Title 44",
+  "docNumber": "44",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2025-02-05T01:28:59",
+  "current_through": "119-149",
+  "bytes": 2884414
+ },
+ {
+  "file": "usc45.xml",
+  "title": "Title 45",
+  "docNumber": "45",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2024-06-14T08:32:23",
+  "current_through": "119-149",
+  "bytes": 3077042
+ },
+ {
+  "file": "usc46.xml",
+  "title": "Title 46",
+  "docNumber": "46",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-03-26T12:29:26",
+  "current_through": "119-149",
+  "bytes": 9810460
+ },
+ {
+  "file": "usc47.xml",
+  "title": "Title 47",
+  "docNumber": "47",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-10-27T11:50:50",
+  "current_through": "119-149",
+  "bytes": 6044658
+ },
+ {
+  "file": "usc48.xml",
+  "title": "Title 48",
+  "docNumber": "48",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-04-17T11:19:16",
+  "current_through": "119-149",
+  "bytes": 4650636
+ },
+ {
+  "file": "usc49.xml",
+  "title": "Title 49",
+  "docNumber": "49",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-05-04T10:23:06",
+  "current_through": "119-149",
+  "bytes": 26907950
+ },
+ {
+  "file": "usc50.xml",
+  "title": "Title 50",
+  "docNumber": "50",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-09-24T08:58:04",
+  "current_through": "119-149",
+  "bytes": 14521706
+ },
+ {
+  "file": "usc50A.xml",
+  "title": "Title 50 Appendix",
+  "docNumber": "50a",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2015-11-30T11:32:48",
+  "current_through": "114",
+  "bytes": 1627
+ },
+ {
+  "file": "usc51.xml",
+  "title": "Title 51",
+  "docNumber": "51",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-04-17T11:20:06",
+  "current_through": "119-149",
+  "bytes": 2858124
+ },
+ {
+  "file": "usc52.xml",
+  "title": "Title 52",
+  "docNumber": "52",
+  "publication": "Online@119-149",
+  "positive": "no",
+  "created": "2026-03-26T12:30:07",
+  "current_through": "119-149",
+  "bytes": 1790311
+ },
+ {
+  "file": "usc54.xml",
+  "title": "Title 54",
+  "docNumber": "54",
+  "publication": "Online@119-149",
+  "positive": "yes",
+  "created": "2026-10-23T11:36:59",
+  "current_through": "119-149",
+  "bytes": 3239838
+ }
+]

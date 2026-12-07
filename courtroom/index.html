@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#17110d">
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+  >
+  <title>The Emberwild Moot Court & Constitutional Graph</title>
+  <meta name="description" content="Twelve illuminated moot disputes and a local, interactive constitutional reading graph.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#casebook">Skip to the casebook</a>
+
+  <header class="masthead">
+    <a class="wordmark" href="#top" aria-label="Return to the top">
+      <span class="wordmark-rune" aria-hidden="true">⚖</span>
+      <span>
+        <strong>Emberwild</strong>
+        <small>Moot Court</small>
+      </span>
+    </a>
+    <nav aria-label="Courtroom sections">
+      <a href="#casebook">Casebook</a>
+      <a href="#bench">Art. 22.4 bench</a>
+      <a href="#hierarchy">Constitutional graph</a>
+    </nav>
+    <span class="edition" data-edition>Judge seat · Wave 5</span>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Illuminated precedent · volume I</p>
+        <h1 id="hero-title">The Emberwild<br><em>Moot Court</em></h1>
+        <p class="hero-deck">
+          Twelve hard questions. One slow bench. Every holding traces to the public record,
+          and no opinion mints, moves, erases, or seals a thing.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#casebook">Open the casebook</a>
+          <a class="button button-quiet" href="#hierarchy">Trace the hierarchy <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+
+      <div class="hero-seal" aria-hidden="true">
+        <div class="seal-orbit">
+          <span>CHARTER</span>
+          <span>DECREE</span>
+          <span>CUSTOM</span>
+          <span>MANNER</span>
+        </div>
+        <div class="seal-center">
+          <span class="seal-scales">⚖</span>
+          <strong>V</strong>
+          <small>JUDGE SEAT</small>
+        </div>
+      </div>
+
+      <aside class="court-note">
+        <span class="note-index">01</span>
+        <p><strong>Moot, not external law.</strong> This chamber reads Emberwild’s internal public record. Its opinions are explanatory and change no source act.</p>
+      </aside>
+    </section>
+
+    <ul class="invariant-rail" data-invariants aria-label="Constitutional constants">
+      <li class="invariant"><span class="invariant-mark">🍂</span><span class="invariant-copy"><strong>PINNED 0</strong><small>Leaf supply</small></span></li>
+    </ul>
+
+    <section class="casebook section-shell" id="casebook" aria-labelledby="casebook-title">
+      <div class="section-heading">
+        <p class="eyebrow">The illuminated precedent</p>
+        <h2 id="casebook-title">Twelve disputes at the edge of the record</h2>
+        <p>Select a leaf from the docket. The opinion, exact source language, and maximum Art. 22.4 calendar move together.</p>
+      </div>
+
+      <div class="casebook-grid">
+        <aside class="docket-panel" aria-label="Moot case docket">
+          <div class="docket-top">
+            <div>
+              <span class="micro-label">DOCKET / VOLUME I</span>
+              <strong data-case-count>12 / 12</strong>
+            </div>
+            <label class="search-box">
+              <span class="visually-hidden">Search cases</span>
+              <span aria-hidden="true">⌕</span>
+              <input type="search" data-case-search placeholder="Search disputes" autocomplete="off">
+            </label>
+          </div>
+          <div class="case-tabs" data-case-list role="group" aria-label="Cases"></div>
+          <p class="empty-cases" data-empty-cases hidden>No dispute matches that reading.</p>
+        </aside>
+
+        <article class="opinion" aria-live="polite">
+          <div class="opinion-folio">
+            <span data-opinion-number>Case I</span>
+            <span aria-hidden="true">✦</span>
+            <span data-opinion-kicker>Clock · guest hearing</span>
+          </div>
+          <h3 data-opinion-title>The Solstice-Minute Knock</h3>
+          <p class="question" data-opinion-question></p>
+
+          <div class="opinion-columns">
+            <section>
+              <p class="micro-label">FACTS ON THE OPEN RECORD</p>
+              <p data-opinion-facts></p>
+            </section>
+            <section class="holding">
+              <p class="micro-label">HOLDING OF THE MOOT BENCH</p>
+              <p data-opinion-holding></p>
+            </section>
+          </div>
+
+          <div class="ornament" aria-hidden="true"><span>❦</span></div>
+
+          <div class="citation-title">
+            <div>
+              <p class="micro-label">AUTHORITIES</p>
+              <h4>Exact lines beneath the holding</h4>
+            </div>
+            <span data-citation-count>4 exact citations</span>
+          </div>
+          <div class="citations" data-citations></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="bench-section" id="bench" aria-labelledby="bench-title">
+      <div class="bench-intro">
+        <p class="eyebrow">Article 22.4 · interactive bench</p>
+        <h2 id="bench-title">Procedure should feel like a clock,<br>not a trapdoor.</h2>
+        <p>
+          Advance the selected dispute through the outer-limit schedule. An own-case conflict is
+          detected before the vote and routed to the Art. 17.6 stand-in automatically.
+        </p>
+        <div class="route-state" data-route-state>NO OWN CASE · REGULAR BENCH</div>
+      </div>
+
+      <div class="bench-machine">
+        <div class="bench-lintel">
+          <span>NOTICE ≤ 3 DAYS</span>
+          <span>EVIDENCE = 14 DAYS</span>
+          <span>RULING ≤ 7 DAYS</span>
+          <span>STAND-IN + 7 DAYS</span>
+        </div>
+
+        <div class="step-track" data-step-track aria-label="Hearing phases"></div>
+
+        <article class="step-card" aria-live="polite">
+          <div class="step-day" data-step-day>Day 0</div>
+          <div class="step-copy">
+            <p class="micro-label">THE BENCH NOW CONSIDERS</p>
+            <h3 data-step-title>Question presented</h3>
+            <p data-step-detail></p>
+            <code data-step-cite></code>
+          </div>
+          <div class="step-watermark" aria-hidden="true">22.4</div>
+        </article>
+
+        <div class="step-controls">
+          <button class="button button-quiet" type="button" data-step-prev disabled><span aria-hidden="true">←</span> Previous</button>
+          <button class="button button-primary" type="button" data-step-next>Advance the bench</button>
+        </div>
+        <p class="calendar-note">Illustrative maximum calendar: an earlier notice moves later deadlines earlier. Day 31 applies only when a stand-in vote is required.</p>
+      </div>
+    </section>
+
+    <section class="graph-section section-shell" id="hierarchy" aria-labelledby="graph-title">
+      <div class="section-heading graph-heading">
+        <div>
+          <p class="eyebrow">Charter → decrees → customs → manners</p>
+          <h2 id="graph-title">The constitutional reading graph</h2>
+        </div>
+        <p>Choose any rule to reveal every higher authority in this reading order, every dependent rule below it, and the moot disputes that tested it.</p>
+      </div>
+
+      <div class="graph-frame">
+        <div class="graph-key" aria-label="Graph key">
+          <span><i class="key-swatch swatch-selected"></i> selected</span>
+          <span><i class="key-swatch swatch-ancestor"></i> outranks it</span>
+          <span><i class="key-swatch swatch-dependent"></i> depends on it</span>
+        </div>
+        <div class="graph-scroll" tabindex="0" aria-label="Scrollable constitutional graph">
+          <svg data-rule-graph></svg>
+        </div>
+
+        <aside class="graph-details" data-graph-details aria-live="polite">
+          <div class="graph-detail-head">
+            <div>
+              <p class="micro-label" data-graph-level>DECREES</p>
+              <h3 data-graph-title>D-5 · Hearing and Freeze Rules</h3>
+            </div>
+            <span data-graph-status>SEALED</span>
+          </div>
+          <p class="source-line">Public source <code data-graph-source>rules/rules.mjs</code></p>
+          <div class="relation-grid">
+            <section>
+              <h4><span aria-hidden="true">↑</span> What outranks it</h4>
+              <ul data-graph-outranks></ul>
+            </section>
+            <section>
+              <h4><span aria-hidden="true">↓</span> What depends on it</h4>
+              <ul data-graph-dependents></ul>
+            </section>
+            <section>
+              <h4><span aria-hidden="true">◇</span> Cases that tested it</h4>
+              <ul data-graph-cases></ul>
+            </section>
+          </div>
+        </aside>
+      </div>
+
+      <p class="graph-disclaimer">
+        This graph is a navigational reading aid, not a new act or an assertion that one act may amend another.
+        Source status controls.
+      </p>
+    </section>
+
+    <section class="source-ledger section-shell" aria-labelledby="sources-title">
+      <div class="source-mark" aria-hidden="true">¶</div>
+      <div>
+        <p class="eyebrow">Source ledger</p>
+        <h2 id="sources-title">Public record, read in place</h2>
+        <p data-source-note></p>
+      </div>
+      <dl>
+        <div>
+          <dt>Customs record</dt>
+          <dd><code data-source-customs></code></dd>
+        </div>
+        <div>
+          <dt>History record</dt>
+          <dd><code data-source-history></code></dd>
+        </div>
+        <div>
+          <dt>Network posture</dt>
+          <dd>Local files only · no CDN · no tracker</dd>
+        </div>
+      </dl>
+    </section>
+
+    <p class="load-status" data-load-status hidden role="alert"></p>
+    <noscript><p class="load-status">This casebook needs local JavaScript to operate the bench and graph.</p></noscript>
+  </main>
+
+  <footer>
+    <span>EMBERWILD MOOT COURT · WAVE V</span>
+    <span>EXPLANATORY · READ-ONLY · ZERO MINT</span>
+  </footer>
+</body>
+</html>

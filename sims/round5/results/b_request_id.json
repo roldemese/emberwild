@@ -1,0 +1,21 @@
+{
+  "item": "b",
+  "seed": 20261109,
+  "result": "PASS",
+  "engineAllows": {
+    "postsWithSameId": 3,
+    "seatsDebited": [
+      1,
+      1,
+      2
+    ],
+    "thousandthsMoved": 3000,
+    "reading": "One written request debits seat 1 twice and seat 2 once. The border receives 3 Leaf."
+  },
+  "smallestGuard": "Remember the request id. Reject any later post that repeats it. No other check is required.",
+  "withGuard": {
+    "second": "paper guard: that request id was already posted",
+    "third": "paper guard: that request id was already posted",
+    "thousandthsMoved": 1000
+  }
+}

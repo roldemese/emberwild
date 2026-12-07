@@ -1,0 +1,34 @@
+{
+  "item": "c",
+  "seed": 20261109,
+  "result": "PASS",
+  "bar": "pay by day 7 and keep net misdirection under 0.1 percent",
+  "best": {
+    "hold": 6,
+    "clawback": "ach_full",
+    "paid_by_day_7": 1.0,
+    "gross_misdirected": 0.0008379036755566915,
+    "net_misdirected": 4.4877923837784915e-05,
+    "net_people_at_245_3M": 10952.824866755678,
+    "caught_before_pay": 0.7223431265868698
+  },
+  "note": "Card recovery and the half rate are UNVERIFIED. ACH-full is the upper bound of 31 CFR 210 when the money is still there. Empty ACH matches no clawback.",
+  "best_defensible": {
+    "hold": 6,
+    "clawback": "ach_full",
+    "paid_by_day_7": 1.0,
+    "gross_misdirected": 0.0008379036755566915,
+    "net_misdirected": 4.4877923837784915e-05,
+    "net_people_at_245_3M": 10952.824866755678,
+    "caught_before_pay": 0.7223431265868698
+  },
+  "best_if_card_half_is_allowed": {
+    "hold": 6,
+    "clawback": "ach_full_and_card_half_UNVERIFIED",
+    "paid_by_day_7": 1.0,
+    "gross_misdirected": 0.0008379036755566915,
+    "net_misdirected": 2.2438961918892458e-05,
+    "net_people_at_245_3M": 5476.412433377839,
+    "caught_before_pay": 0.7223431265868698
+  }
+}

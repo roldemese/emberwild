@@ -1,0 +1,1 @@
+{"item": "1b", "seed": 20261109, "n": 1000000, "result": "FAIL", "recall": 0.5002, "by_kind": {"1": 1.0, "2": 0.0008, "3": 1.0, "4": 0.0}, "false_merge_rate": 2.2222222222222223e-05, "false_merge_records": 22, "twin_survival": 1.0, "phonetic_survival": 1.0, "household_survival": 1.0}

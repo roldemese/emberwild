@@ -1,0 +1,136 @@
+{
+  "room": "The Sarth Gallery",
+  "custom": "Art before the venue",
+  "record": "Customs of the Hearth A. Art is recorded as data.",
+  "order": "oldest by the door",
+  "artRoot": "assets/reference",
+  "leaf": 0,
+  "works": [
+    {
+      "file": "2026-11-04_0130_painting_tower-watch.jpg",
+      "path": "assets/reference/2026-11-04_0130_painting_tower-watch.jpg",
+      "title": "Tower watch",
+      "artistSeat": "Open record",
+      "date": "4 Nov 2026"
+    },
+    {
+      "file": "2026-11-04_0135_painting_refuge-bridge.jpg",
+      "path": "assets/reference/2026-11-04_0135_painting_refuge-bridge.jpg",
+      "title": "Refuge bridge",
+      "artistSeat": "Open record",
+      "date": "4 Nov 2026"
+    },
+    {
+      "file": "2026-11-04_0629_painting_drafting-table.jpg",
+      "path": "assets/reference/2026-11-04_0629_painting_drafting-table.jpg",
+      "title": "Drafting table",
+      "artistSeat": "Open record",
+      "date": "4 Nov 2026"
+    },
+    {
+      "file": "2026-11-04_0637_painting_walking-town.jpg",
+      "path": "assets/reference/2026-11-04_0637_painting_walking-town.jpg",
+      "title": "Walking town",
+      "artistSeat": "Open record",
+      "date": "4 Nov 2026"
+    },
+    {
+      "file": "2026-11-04_0647_painting_notebook.jpg",
+      "path": "assets/reference/2026-11-04_0647_painting_notebook.jpg",
+      "title": "Notebook",
+      "artistSeat": "Open record",
+      "date": "4 Nov 2026"
+    },
+    {
+      "file": "2026-11-04_first_embers_arutha.jpg",
+      "path": "assets/reference/2026-11-04_first_embers_arutha.jpg",
+      "title": "First embers — Arutha",
+      "artistSeat": "Arutha",
+      "date": "4 Nov 2026"
+    },
+    {
+      "file": "2026-11-04_first_embers_roldemese.jpg",
+      "path": "assets/reference/2026-11-04_first_embers_roldemese.jpg",
+      "title": "First embers — Roldemese",
+      "artistSeat": "Roldemese",
+      "date": "4 Nov 2026"
+    },
+    {
+      "file": "2026-11-04_hearth_council.jpg",
+      "path": "assets/reference/2026-11-04_hearth_council.jpg",
+      "title": "Hearth council",
+      "artistSeat": "Hearth Council",
+      "date": "4 Nov 2026"
+    },
+    {
+      "file": "2026-11-04_jimmy_gate_tower.jpg",
+      "path": "assets/reference/2026-11-04_jimmy_gate_tower.jpg",
+      "title": "Gate tower",
+      "artistSeat": "Jimmy",
+      "date": "4 Nov 2026"
+    },
+    {
+      "file": "2026-11-05_free_fish.jpg",
+      "path": "assets/reference/2026-11-05_free_fish.jpg",
+      "title": "Fish",
+      "artistSeat": "Open record",
+      "date": "5 Nov 2026"
+    },
+    {
+      "file": "2026-11-05_free_hearth_lantern.jpg",
+      "path": "assets/reference/2026-11-05_free_hearth_lantern.jpg",
+      "title": "Hearth and lantern",
+      "artistSeat": "Open record",
+      "date": "5 Nov 2026"
+    },
+    {
+      "file": "2026-11-06_0653_painting_estates_ember.jpg",
+      "path": "assets/reference/2026-11-06_0653_painting_estates_ember.jpg",
+      "title": "Estate ember gates",
+      "artistSeat": "Open record",
+      "date": "6 Nov 2026"
+    },
+    {
+      "file": "2026-11-06_0702_painting_emberwild_plot.jpg",
+      "path": "assets/reference/2026-11-06_0702_painting_emberwild_plot.jpg",
+      "title": "A plot",
+      "artistSeat": "Open record",
+      "date": "6 Nov 2026"
+    },
+    {
+      "file": "2026-11-06_0715_lantern_concepts_abc.jpg",
+      "path": "assets/reference/2026-11-06_0715_lantern_concepts_abc.jpg",
+      "title": "Lantern concepts",
+      "artistSeat": "Open record",
+      "date": "6 Nov 2026"
+    },
+    {
+      "file": "2026-11-06_0719_three_ember_set.jpg",
+      "path": "assets/reference/2026-11-06_0719_three_ember_set.jpg",
+      "title": "Three-ember set",
+      "artistSeat": "Open record",
+      "date": "6 Nov 2026"
+    },
+    {
+      "file": "town_hall.jpg",
+      "path": "assets/reference/town_hall.jpg",
+      "title": "Town hall",
+      "artistSeat": "Open record",
+      "date": "Nov 2026"
+    },
+    {
+      "file": "nessie_boathouse.jpg",
+      "path": "assets/reference/nessie_boathouse.jpg",
+      "title": "Boathouse",
+      "artistSeat": "Nessie",
+      "date": "Nov 2026"
+    },
+    {
+      "file": "2026-11-09_1509_auto_at_the_forge.jpg",
+      "path": "assets/reference/2026-11-09_1509_auto_at_the_forge.jpg",
+      "title": "Auto at the Forge",
+      "artistSeat": "Open record",
+      "date": "9 Nov 2026"
+    }
+  ]
+}

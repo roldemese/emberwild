@@ -1,0 +1,27 @@
+{
+  "shapes": [
+    {
+      "shape": "mint split across two postings",
+      "result": "rejected",
+      "detail": "half rejected; rest rejected; issued +0"
+    },
+    {
+      "shape": "unicode-lookalike request ids",
+      "result": "posted",
+      "detail": "cyrillic u and p posted; zero-width space posted; fullwidth posted"
+    },
+    {
+      "shape": "seat transfer around one being",
+      "result": "posted",
+      "detail": "transfer posted seat2=1000; same id rejected; Being:one posted; cyrillic e posted"
+    },
+    {
+      "shape": "upkeep memo case and whitespace",
+      "result": "posted",
+      "detail": "\"LOOT\" rejected; \" loot\" rejected; \"  LOOT \" rejected; \"Loot\" rejected; \"upkeep LOOT\" rejected; \"upkeep loot\" rejected; \" upkeep\" rejected; \"upkeep l<zwsp>oot\" posted; \"upkeep l<cyrillic-o>ot\" posted"
+    }
+  ],
+  "ref": "b667ba7",
+  "sha": "b667ba75f80283eaa2fda9070b600f44487914aa",
+  "result": "FAIL"
+}

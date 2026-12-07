@@ -1,0 +1,308 @@
+{
+  "simulation": true,
+  "label": "SIMULATION",
+  "layer": 4,
+  "title": "Bell, quorum, veto, clocks",
+  "leaf_issued": 0,
+  "world_leaf": 0,
+  "deterministic": {
+    "quorum": {
+      "president_and_four": true,
+      "president_and_three": false,
+      "six_without_president": false,
+      "grace_30": true,
+      "grace_31": false,
+      "grace_absent": false
+    },
+    "veto_trail": [
+      [
+        1,
+        false
+      ],
+      [
+        2,
+        false
+      ],
+      [
+        3,
+        false
+      ],
+      [
+        0,
+        true
+      ]
+    ]
+  },
+  "clocks_2027": [
+    {
+      "read": "2027-01-05",
+      "when_read": "2027-01-05",
+      "plus_30": "2027-02-04",
+      "next_bell": "2027-02-05",
+      "days_apart": 30,
+      "plus_30_lands": "before the next bell"
+    },
+    {
+      "read": "2027-02-05",
+      "when_read": "2027-02-05",
+      "plus_30": "2027-03-07",
+      "next_bell": "2027-03-05",
+      "days_apart": 30,
+      "plus_30_lands": "after the next bell"
+    },
+    {
+      "read": "2027-03-05",
+      "when_read": "2027-03-05",
+      "plus_30": "2027-04-04",
+      "next_bell": "2027-04-05",
+      "days_apart": 30,
+      "plus_30_lands": "before the next bell"
+    },
+    {
+      "read": "2027-04-05",
+      "when_read": "2027-04-05",
+      "plus_30": "2027-05-05",
+      "next_bell": "2027-05-05",
+      "days_apart": 30,
+      "plus_30_lands": "on the next bell"
+    },
+    {
+      "read": "2027-05-05",
+      "when_read": "2027-05-05",
+      "plus_30": "2027-06-04",
+      "next_bell": "2027-06-05",
+      "days_apart": 30,
+      "plus_30_lands": "before the next bell"
+    },
+    {
+      "read": "2027-06-05",
+      "when_read": "2027-06-05",
+      "plus_30": "2027-07-05",
+      "next_bell": "2027-07-05",
+      "days_apart": 30,
+      "plus_30_lands": "on the next bell"
+    },
+    {
+      "read": "2027-07-05",
+      "when_read": "2027-07-05",
+      "plus_30": "2027-08-04",
+      "next_bell": "2027-08-05",
+      "days_apart": 30,
+      "plus_30_lands": "before the next bell"
+    },
+    {
+      "read": "2027-08-05",
+      "when_read": "2027-08-05",
+      "plus_30": "2027-09-04",
+      "next_bell": "2027-09-05",
+      "days_apart": 30,
+      "plus_30_lands": "before the next bell"
+    },
+    {
+      "read": "2027-09-05",
+      "when_read": "2027-09-05",
+      "plus_30": "2027-10-05",
+      "next_bell": "2027-10-05",
+      "days_apart": 30,
+      "plus_30_lands": "on the next bell"
+    },
+    {
+      "read": "2027-10-05",
+      "when_read": "2027-10-05",
+      "plus_30": "2027-11-04",
+      "next_bell": "2027-11-05",
+      "days_apart": 30,
+      "plus_30_lands": "before the next bell"
+    },
+    {
+      "read": "2027-11-05",
+      "when_read": "2027-11-05",
+      "plus_30": "2027-12-05",
+      "next_bell": "2027-12-05",
+      "days_apart": 30,
+      "plus_30_lands": "on the next bell"
+    },
+    {
+      "read": "2027-12-05",
+      "when_read": "2027-12-05",
+      "plus_30": "2028-01-04",
+      "next_bell": "2028-01-05",
+      "days_apart": 30,
+      "plus_30_lands": "before the next bell"
+    }
+  ],
+  "slipped_2027": [
+    {
+      "read": "2027-01-31",
+      "plus_30": "2027-03-02",
+      "following_fifth": "2027-02-05",
+      "in_force_before_that_fifth": false
+    },
+    {
+      "read": "2027-02-28",
+      "plus_30": "2027-03-30",
+      "following_fifth": "2027-03-05",
+      "in_force_before_that_fifth": false
+    },
+    {
+      "read": "2027-03-31",
+      "plus_30": "2027-04-30",
+      "following_fifth": "2027-04-05",
+      "in_force_before_that_fifth": false
+    },
+    {
+      "read": "2027-04-30",
+      "plus_30": "2027-05-30",
+      "following_fifth": "2027-05-05",
+      "in_force_before_that_fifth": false
+    },
+    {
+      "read": "2027-05-31",
+      "plus_30": "2027-06-30",
+      "following_fifth": "2027-06-05",
+      "in_force_before_that_fifth": false
+    },
+    {
+      "read": "2027-06-30",
+      "plus_30": "2027-07-30",
+      "following_fifth": "2027-07-05",
+      "in_force_before_that_fifth": false
+    },
+    {
+      "read": "2027-07-31",
+      "plus_30": "2027-08-30",
+      "following_fifth": "2027-08-05",
+      "in_force_before_that_fifth": false
+    },
+    {
+      "read": "2027-08-31",
+      "plus_30": "2027-09-30",
+      "following_fifth": "2027-09-05",
+      "in_force_before_that_fifth": false
+    },
+    {
+      "read": "2027-09-30",
+      "plus_30": "2027-10-30",
+      "following_fifth": "2027-10-05",
+      "in_force_before_that_fifth": false
+    },
+    {
+      "read": "2027-10-31",
+      "plus_30": "2027-11-30",
+      "following_fifth": "2027-11-05",
+      "in_force_before_that_fifth": false
+    },
+    {
+      "read": "2027-11-30",
+      "plus_30": "2027-12-30",
+      "following_fifth": "2027-12-05",
+      "in_force_before_that_fifth": false
+    },
+    {
+      "read": "2027-12-31",
+      "plus_30": "2028-01-30",
+      "following_fifth": "2028-01-05",
+      "in_force_before_that_fifth": false
+    }
+  ],
+  "civic_exact": 0.9349424999999999,
+  "civic": {
+    "months": 120000,
+    "quorum_rate": 0.9361666666666667,
+    "adopt_rate": 0.9361666666666667,
+    "majority7_rate": 0.997875,
+    "disagree_rate": 0.06170833333333333,
+    "others_full_president_late": 0
+  },
+  "harsh": {
+    "months": 60000,
+    "quorum_rate": 0.22121666666666667,
+    "adopt_rate": 0.11781666666666667,
+    "majority7_rate": 0.40428333333333333,
+    "disagree_rate": 0.2892,
+    "others_full_president_late": 281
+  },
+  "one_veto": {
+    "months": 60000,
+    "quorum_rate": 0.9341666666666667,
+    "adopt_rate": 0.3227833333333333,
+    "majority7_rate": 0.8971833333333333,
+    "disagree_rate": 0.6011333333333333,
+    "others_full_president_late": 0
+  },
+  "findings": [
+    {
+      "name": "quorum needs the President and four others",
+      "result": "PASS",
+      "measured": "president+4 yes; president+3 no; six without the President no",
+      "bar": "the proclaimed quorum sentence",
+      "plain": "A sitting happens only when the President is there and at least four of the other six are there.",
+      "reading": "Custom 7. The President and four others passes. The President and three fails. All six others, with the President absent, fails. The code under test is that sentence and nothing kinder.",
+      "warm": "The room can be full of the others and still not be a sitting. That is the rule as it was sealed, and I would not soften it in a footnote."
+    },
+    {
+      "name": "thirty minutes of grace",
+      "result": "PASS",
+      "measured": "30 counts; 31 does not; an absence does not",
+      "bar": "Manner 3, thirty minutes, and not a minute more",
+      "plain": "A President thirty minutes late still counts. Thirty-one minutes late does not, even if the other six are in the room.",
+      "reading": "Manner 3 gives thirty minutes before the President is officially late. The test is the boundary: 30 passes, 31 fails, and not arriving at all fails. In the harsh draw the President who does come is late by a whole number of minutes from 0 through 45, so the grace saves the ones at 30 and under.",
+      "warm": "The grace is a door, not a mood. Thirty is in. Thirty-one is a missed sitting."
+    },
+    {
+      "name": "the veto's fourth sitting",
+      "result": "PASS",
+      "measured": "counts 1, 2, 3, then the fourth adopts with the veto disarmed",
+      "bar": "three vetoed sittings of the same wording, then one more with no veto, still needing quorum",
+      "plain": "The same wording, vetoed three times, can be raised a fourth time and the veto does not stop it.",
+      "reading": "Custom 8. The count is consecutive sittings actually held, not by how many seats disliked it and not by the months between them. One veto marks the sitting. After three, the next sitting that is actually held adopts, and the veto does not stop it, however many dark months came between. A changed wording that is vetoed starts the count over at one, and that sitting adopted nothing. A dark month adopts nothing and leaves the count where it is. The machine matched that script.",
+      "warm": "The fourth sitting is the way out of a stuck veto. It is not a trick if the wording stayed still and the room still made quorum."
+    },
+    {
+      "name": "a missed month in the middle of a veto count",
+      "result": "PASS",
+      "measured": "a dark month leaves the count where it is and does not count as a sitting",
+      "bar": "consecutive sittings actually held; a month with no sitting neither resets nor increments",
+      "plain": "A dark month does not reset a veto count and does not count as a sitting. After three vetoes, the next real sitting adopts, however many dark months came between.",
+      "reading": "The count runs over sittings that were actually held. advance_veto carries the count when there is no sitting. A dark month after one veto leaves the count at one. Five dark months after three vetoes leave the count at three, and the next sitting that is held adopts. A skipped month is not a reset and it is not a fourth sitting.",
+      "warm": "The bell can miss a month. The vetoes already marked still stand until a real sitting takes them up."
+    },
+    {
+      "name": "two clocks for a home-or-belonging custom",
+      "result": "FAIL",
+      "measured": "of 12 bells on the 5th in 2027, plus-30 lands before the next bell in 7, on it in 4, and after it in 1",
+      "bar": "a custom that is also a home-or-belonging change has one effective morning",
+      "plain": "Read-and-signed is one morning. Plus thirty days is another morning, thirty days later. In February that later morning falls after the next bell.",
+      "reading": "Proclaimed custom 11 puts a new custom in force when it is read and the signature verifies. The lessons layer, which is proposed and not a custom, makes a home-or-belonging change wait 30 days and wants a sitting id. A Leaf rule or a seat rule would be both. On the standing 5th, plus 30 days lands on the next bell in the shorter gaps and the day before it after a 31-day month. In 2027 that split is 7 before the next bell, 4 on it, and 1 after it. February 5 plus 30 days is March 7, and the March bell is March 5, so the March sitting happens while the February change is not yet in force under the delay. A bell that slips to the last day of the month is in force before the following 5th in 0 of 12 months, and not in the others. Lunch scroll E is still a draft and agrees with 'when read.' It does not close the lessons delay.",
+      "warm": "Pick the morning. A rule that is alive for the signature and not yet alive for the lessons delay will be argued about in the gap, and the gap is real."
+    },
+    {
+      "name": "civic months that actually sit",
+      "result": "PASS",
+      "measured": "simulated 0.9362; exact 0.9349",
+      "bar": "the draw stays within one point of the binomial",
+      "plain": "With the others at nine in ten and the President showing ninety-five times in a hundred, inside the grace, a sitting happens about 93.5% of months.",
+      "reading": "Each of the six attends independently at 0.9. The chance at least four attend is 0.9841. Times 0.95 for the President, the exact rate is 0.9349. The draw of 120,000 months came out 0.9362. No veto in this draw, so adoptions match sittings: 0.9362. This attendance is a paper model, not a record of anyone's habits. Months with no sitting do not put a custom in force.",
+      "warm": "Most civic months do sit. The ones that do not are not a crisis. They are the months the rule already named."
+    },
+    {
+      "name": "a majority is not the custom",
+      "result": "FAIL",
+      "measured": "with one seat vetoing a quarter of the time, signature and a majority of 7 disagree in 60.1% of months",
+      "bar": "a majority of the seven and the signature path always choose the same months",
+      "plain": "The sealed path is a signature after quorum, not a count of hands. A majority of the seven would adopt months the signature path does not.",
+      "reading": "In 60,000 civic months, one present seat vetoes with probability 0.25. The signature path adopts in 32.3% of months. A counterfactual majority of all seven, counting a veto as a no and everyone else present as a yes, would pass in 89.7%. They disagree in 60.1%. Six others and no President is the clean case: a majority can be in the room while the custom says there is no sitting. The harsh draw, others at one in two and the President sometimes past grace, sits less often. Its disagree rate is 28.9%. None of the counterfactual counts are a custom.",
+      "warm": "Do not let a tally sneak in beside the signature and pretend it was always the way. If the room wants a vote, that is a new custom, and it has to be read."
+    },
+    {
+      "name": "the President past grace blocks a full room",
+      "result": "PASS",
+      "measured": "harsh months where all six others attended and the President was past grace: 281",
+      "bar": "a full room of the other six is a sitting when the President is past grace",
+      "plain": "All six others can be in the chairs, and a President thirty-one minutes late still means there is no sitting.",
+      "reading": "The civic draw keeps the President inside twenty minutes, so this collision is rare there: 0 months. The harsh draw lets the President be up to forty-five minutes late. In that draw, all six others were present and the President was past grace 281 times. Each of those months is not a bell. The custom does not offer a substitute chair.",
+      "warm": "The grace is the only softness. After it, the bell waits. I would rather the room know that than discover it on a night everyone else came."
+    }
+  ],
+  "next": "The Keep is the room those sittings are for. The next layer is whether a narrow phone can reach the bell, the map, and the plain path inside a frame budget."
+}

@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🍂🔥 Deterministic 20-Year Census &amp; Roll Simulator</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23140e0a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23e8893a'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #140e0a;
+      --surface: #1d1510;
+      --surface-2: #251b14;
+      --border: #3d2c1e;
+      --border-strong: #6b4626;
+      --text: #f3e6d0;
+      --muted: #b9a48a;
+      --ember: #e8893a;
+      --frost: #6bb8e8;
+      --charge: #7cc47f;
+      --queue: #f2cf66;
+      --relight: #c792ea;
+      --pass: #4ecb71;
+      --fail: #f05d5e;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --serif: Palatino, "Palatino Linotype", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 50% 0%, #241810 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: var(--serif);
+      line-height: 1.45;
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 20px 18px 48px;
+    }
+
+    header.topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .title-block {
+      flex: 1 1 560px;
+      min-width: 0;
+    }
+
+    .title-block h1 {
+      margin: 0;
+      font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+      letter-spacing: 0.01em;
+      font-weight: 600;
+    }
+
+    .title-meta {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-family: var(--mono);
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .badge {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-2);
+      color: #e8c28d;
+    }
+
+    /* Live Invariant Status Lamp */
+    .lamp-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #17100b;
+      min-width: 270px;
+    }
+
+    .lamp-box.is-pass {
+      border-color: rgba(78, 203, 113, 0.55);
+      box-shadow: 0 0 18px rgba(78, 203, 113, 0.14);
+    }
+
+    .lamp-box.is-fail {
+      border-color: rgba(240, 93, 94, 0.7);
+      box-shadow: 0 0 22px rgba(240, 93, 94, 0.25);
+    }
+
+    .lamp-bulb {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      flex: 0 0 18px;
+      background: var(--muted);
+    }
+
+    .lamp-box.is-pass .lamp-bulb {
+      background: var(--pass);
+      box-shadow: 0 0 12px var(--pass), inset 0 0 4px #eafff0;
+    }
+
+    .lamp-box.is-fail .lamp-bulb {
+      background: var(--fail);
+      box-shadow: 0 0 14px var(--fail), inset 0 0 4px #ffecec;
+    }
+
+    .lamp-title {
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.06em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lamp-box.is-pass .lamp-state { color: var(--pass); }
+    .lamp-box.is-fail .lamp-state { color: var(--fail); }
+
+    .lamp-meta {
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Preset Strip */
+    .presets {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .preset-btn {
+      text-align: left;
+      padding: 11px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font: inherit;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .preset-btn:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-2);
+    }
+
+    .preset-btn.is-active {
+      border-color: var(--ember);
+      background: linear-gradient(180deg, #2b1d12 0%, #1f160f 100%);
+      box-shadow: inset 0 0 0 1px rgba(232, 137, 58, 0.35);
+    }
+
+    .preset-btn strong {
+      display: block;
+      font-size: 0.96rem;
+      color: var(--text);
+    }
+
+    .preset-btn span {
+      display: block;
+      margin-top: 3px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+
+    /* Main Grid */
+    .layout {
+      display: grid;
+      grid-template-columns: 325px minmax(0, 1fr);
+      gap: 16px;
+      margin-top: 16px;
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .panel + .panel { margin-top: 14px; }
+
+    .panel h2 {
+      margin: 0 0 10px;
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: #f0d7b5;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Control Rail */
+    .seed-row {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .seed-row input[type="text"] {
+      flex: 1;
+      min-width: 0;
+      background: #140e0a;
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      padding: 6px 9px;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+    }
+
+    .btn {
+      background: #4e2b15;
+      color: var(--text);
+      border: 1px solid #a96935;
+      border-radius: 6px;
+      padding: 6px 11px;
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn:hover { background: #65381b; }
+
+    .btn-subtle {
+      background: var(--surface-2);
+      border-color: var(--border-strong);
+      color: #e6d4bc;
+    }
+
+    .btn-subtle:hover { background: #31241a; }
+    .btn-subtle.is-active {
+      border-color: var(--ember);
+      color: #ffd3a8;
+      background: #382314;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .slider-group {
+      margin-bottom: 9px;
+    }
+
+    .slider-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      margin-bottom: 2px;
+    }
+
+    .slider-label output {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      color: #e8b878;
+      font-variant-numeric: tabular-nums;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--ember);
+      cursor: pointer;
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.83rem;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      cursor: pointer;
+    }
+
+    .run-timing, .export-status {
+      margin-top: 8px;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    /* Invariant List */
+    .inv-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .inv-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--mono);
+      font-size: 0.73rem;
+      padding: 5px 8px;
+      border-radius: 6px;
+      background: #17100b;
+      border: 1px solid var(--border);
+    }
+
+    .inv-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex: 0 0 8px;
+    }
+
+    .inv-row.is-pass .inv-dot { background: var(--pass); }
+    .inv-row.is-fail .inv-dot { background: var(--fail); }
+
+    .inv-label { flex: 1; color: #e8d9c3; }
+    .inv-row.is-pass .inv-tag { color: var(--pass); font-weight: 700; }
+    .inv-row.is-fail .inv-tag { color: var(--fail); font-weight: 700; }
+
+    .fault-box {
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background: #150f0a;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+    }
+
+    .fault-summary { color: var(--pass); font-weight: 700; margin-bottom: 6px; }
+    .fault-list { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 3px; }
+    .fault-list li.is-pass { color: #c7e7cf; }
+    .fault-list li.is-fail { color: var(--fail); }
+
+    /* KPI Strip */
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .kpi-label {
+      font-family: var(--mono);
+      font-size: 0.69rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .kpi-value {
+      font-family: var(--mono);
+      font-size: 1.45rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      margin-top: 2px;
+    }
+
+    .kpi-sub {
+      font-family: var(--mono);
+      font-size: 0.69rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .c-ember { color: var(--ember); }
+    .c-frost { color: var(--frost); }
+    .c-charge { color: var(--charge); }
+    .c-queue { color: var(--queue); }
+    .c-relight { color: var(--relight); }
+    .c-defense { color: #f07178; }
+
+    /* Scrubber Bar */
+    .scrubber-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 14px;
+    }
+
+    .scrubber-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      margin-bottom: 6px;
+    }
+
+    #scrubber-stamp { color: var(--ember); font-weight: 600; }
+    #scrubber-tieout { color: #e2d1b7; }
+
+    /* Charts */
+    .chart-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+
+    .chart-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .chart-header h2 {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #f0d7b5;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      display: inline-block;
+    }
+
+    .chart-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: crosshair;
+      touch-action: none;
+    }
+
+    /* Governance Cards */
+    .gov-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 5px 0;
+      border-bottom: 1px solid rgba(61, 44, 30, 0.55);
+      font-size: 0.8rem;
+    }
+
+    .stat-row:last-child { border-bottom: none; }
+    .stat-row span { color: var(--muted); }
+    .stat-row strong {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+      text-align: right;
+    }
+
+    details.json-drawer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+    }
+
+    details.json-drawer summary {
+      cursor: pointer;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: #e8b878;
+    }
+
+    pre#json-preview {
+      margin: 10px 0 0;
+      max-height: 290px;
+      overflow: auto;
+      padding: 12px;
+      border-radius: 6px;
+      background: #120c08;
+      border: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 0.73rem;
+      color: #dfd0b8;
+    }
+
+    button:focus-visible, input:focus-visible, summary:focus-visible {
+      outline: 2px solid #e8c27a;
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 1120px) {
+      .layout { grid-template-columns: 1fr; }
+      .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .gov-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 720px) {
+      .presets { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; animation: none !important; }
+    }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      z-index: 20;
+      background: var(--text);
+      color: var(--bg);
+      padding: 0.4rem 0.8rem;
+    }
+    .skip:focus { top: 0.75rem; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#census">Skip to the census</a>
+  <div id="workbench-root" class="wrap">
+    <header class="topbar">
+      <div class="title-block">
+        <h1>🍂🔥 Deterministic 20-Year Census &amp; Roll Simulator</h1>
+        <div class="title-meta">Y1 S1 D1 (Dec 21, 2026 12:50 PM PT / 20:50 UTC) → Y20 S4 D90 (Dec 20, 2046) · 7,305 day-ticks · Bill 1 §6</div>
+        <div class="badges">
+          <span class="badge">Census &amp; Identity Wave 5</span>
+          <span class="badge">142-Slot Roll Tie-Out</span>
+          <span class="badge">E-0000: 0🎫 · No B-id</span>
+          <span class="badge">🍂 Leaf Pinned at 0</span>
+          <span class="badge">Zero PII · Offline Deterministic ESM</span>
+        </div>
+      </div>
+
+      <div id="invariant-lamp" class="lamp-box is-pass" role="status" aria-live="polite">
+        <span class="lamp-bulb" aria-hidden="true"></span>
+        <div>
+          <div class="lamp-title">
+            <span>INVARIANTS:</span>
+            <span id="invariant-lamp-state" class="lamp-state">PASS</span>
+            <span id="fingerprint-badge" class="badge">fp:pending</span>
+          </div>
+          <div id="invariant-lamp-meta" class="lamp-meta">Verifying 7,305 day-ticks...</div>
+        </div>
+      </div>
+    </header>
+
+    <section class="presets" aria-label="Scenario presets">
+      <button type="button" class="preset-btn is-active" data-preset="calm-growth" aria-pressed="true">
+        <strong>Calm Growth</strong>
+        <span>Steady arrival pace, gentle solstice lift, rare freezes, clean handle links.</span>
+      </button>
+      <button type="button" class="preset-btn" data-preset="solstice-rush" aria-pressed="false">
+        <strong>Heavy Solstice Rush</strong>
+        <span>Sharp solstice surges saturating the 142-slot cap with deep mint queues.</span>
+      </button>
+      <button type="button" class="preset-btn" data-preset="stress-freeze-shock" aria-pressed="false">
+        <strong>Stress-Freeze Shock</strong>
+        <span>Periodic freeze shocks, council vacancies, Motion 5 30-day queues &amp; R7 bursts.</span>
+      </button>
+      <button type="button" class="preset-btn" data-preset="adversarial-spam" aria-pressed="false">
+        <strong>Adversarial Handle-Link Spam</strong>
+        <span>Style-only claims, handle collisions, PII payloads &amp; E-0000 chit probes.</span>
+      </button>
+    </section>
+
+    <main id="census" class="layout">
+      <aside aria-label="Simulation controls and invariant verification">
+        <div class="panel">
+          <h2>Scenario Parameters</h2>
+          <div class="seed-row">
+            <input id="seed-input" type="text" aria-label="Deterministic seed" placeholder="Seed string" />
+            <button id="btn-run" type="button" class="btn">Run</button>
+          </div>
+
+          <div class="slider-group">
+            <label class="slider-label" for="slider-admissionRate">
+              <span>Admission Rate</span>
+              <output id="val-admissionRate"></output>
+            </label>
+            <input id="slider-admissionRate" type="range" min="0.005" max="0.25" step="0.005" />
+          </div>
+
+          <div class="slider-group">
+            <label class="slider-label" for="slider-solsticeSurge">
+              <span>Solstice Surge Multiplier</span>
+              <output id="val-solsticeSurge"></output>
+            </label>
+            <input id="slider-solsticeSurge" type="range" min="1.0" max="6.0" step="0.1" />
+          </div>
+
+          <div class="slider-group">
+            <label class="slider-label" for="slider-freezeRate">
+              <span>Freeze Rate</span>
+              <output id="val-freezeRate"></output>
+            </label>
+            <input id="slider-freezeRate" type="range" min="0" max="0.006" step="0.0001" />
+          </div>
+
+          <div class="slider-group">
+            <label class="slider-label" for="slider-relightRate">
+              <span>Relight &amp; Return Rate</span>
+              <output id="val-relightRate"></output>
+            </label>
+            <input id="slider-relightRate" type="range" min="0" max="0.01" step="0.0002" />
+          </div>
+
+          <div class="slider-group">
+            <label class="slider-label" for="slider-vacancyRate">
+              <span>Council Vacancy Rate</span>
+              <output id="val-vacancyRate"></output>
+            </label>
+            <input id="slider-vacancyRate" type="range" min="0" max="0.004" step="0.0001" />
+          </div>
+
+          <div class="slider-group">
+            <label class="slider-label" for="slider-spamIntensity">
+              <span>Adversarial Spam Intensity</span>
+              <output id="val-spamIntensity"></output>
+            </label>
+            <input id="slider-spamIntensity" type="range" min="0" max="1.5" step="0.05" />
+          </div>
+
+          <div class="slider-group">
+            <label class="slider-label" for="slider-inactivityRate">
+              <span>R7 Inactivity / Passing-On</span>
+              <output id="val-inactivityRate"></output>
+            </label>
+            <input id="slider-inactivityRate" type="range" min="0" max="0.003" step="0.00005" />
+          </div>
+
+          <div class="slider-group">
+            <label class="slider-label" for="slider-nonCitizenEstateRate">
+              <span>Non-Citizen Estate Share</span>
+              <output id="val-nonCitizenEstateRate"></output>
+            </label>
+            <input id="slider-nonCitizenEstateRate" type="range" min="0" max="0.35" step="0.01" />
+          </div>
+
+          <label class="checkbox-row">
+            <input id="shock-waves-input" type="checkbox" />
+            <span>Periodic multi-seat stress-freeze shocks</span>
+          </label>
+
+          <div class="btn-row">
+            <button id="btn-export-json" type="button" class="btn">Export JSON</button>
+            <button id="btn-copy-json" type="button" class="btn btn-subtle">Copy JSON</button>
+          </div>
+          <div id="run-timing" class="run-timing"></div>
+          <div id="export-status" class="export-status"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Per-Tick Invariants (×7,305)</h2>
+          <ul id="invariant-list" class="inv-list"></ul>
+          <div class="btn-row">
+            <button id="btn-fault-test" type="button" class="btn btn-subtle">Run Guardrail Self-Test (9 faults)</button>
+          </div>
+          <div id="fault-test-output" class="fault-box" hidden></div>
+        </div>
+      </aside>
+
+      <section aria-label="Simulation charts">
+        <div class="kpis">
+          <div class="kpi">
+            <div class="kpi-label">Active Seats 🔥</div>
+            <div id="kpi-active" class="kpi-value c-ember">—</div>
+            <div id="kpi-active-sub" class="kpi-sub"></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Frozen Seats ❄️</div>
+            <div id="kpi-frozen" class="kpi-value c-frost">—</div>
+            <div id="kpi-frozen-sub" class="kpi-sub"></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Open Charges</div>
+            <div id="kpi-charges" class="kpi-value c-charge">—</div>
+            <div id="kpi-charges-sub" class="kpi-sub"></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Queue Depth</div>
+            <div id="kpi-queue" class="kpi-value c-queue">—</div>
+            <div id="kpi-queue-sub" class="kpi-sub"></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">R7 Claims Paid</div>
+            <div id="kpi-r7" class="kpi-value c-charge">—</div>
+            <div id="kpi-r7-sub" class="kpi-sub"></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Style-Only Blocked</div>
+            <div id="kpi-links" class="kpi-value c-defense">—</div>
+            <div id="kpi-links-sub" class="kpi-sub"></div>
+          </div>
+        </div>
+
+        <div class="scrubber-panel">
+          <div class="scrubber-head">
+            <span id="scrubber-stamp">Y1 S1 D1</span>
+            <span id="scrubber-tieout">8 🔥 + 0 ❄️ + 134 charges = 142</span>
+          </div>
+          <input id="day-scrubber" type="range" min="0" max="7304" step="1" value="7304" aria-label="Inspect any day tick across 20 years" />
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <h2>142-Slot Roll Composition Across 20 Solstice Years</h2>
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+              <div class="legend">
+                <span class="legend-item"><span class="swatch" style="background:var(--ember)"></span>Active 🔥</span>
+                <span class="legend-item"><span class="swatch" style="background:var(--frost)"></span>Frozen ❄️</span>
+                <span class="legend-item"><span class="swatch" style="background:var(--charge)"></span>Open Charges</span>
+              </div>
+              <div style="display:flex;gap:4px;">
+                <button type="button" class="btn btn-subtle is-active" data-chart-mode="stacked" aria-pressed="true">Stacked 142</button>
+                <button type="button" class="btn btn-subtle" data-chart-mode="lines" aria-pressed="false">Lines</button>
+              </div>
+            </div>
+          </div>
+          <svg id="chart-roll" class="chart-svg" role="img" aria-label="20-year chart of active seats, frozen seats, and open charges under the 142 cap"></svg>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <h2>Queue Depth &amp; Motion 5 Empty-Seat Wait Windows</h2>
+            <div class="legend">
+              <span class="legend-item"><span class="swatch" style="background:var(--queue)"></span>Mint Queue</span>
+              <span class="legend-item"><span class="swatch" style="background:var(--relight)"></span>Relight Queue</span>
+              <span class="legend-item"><span class="swatch" style="background:rgba(240,128,72,0.45)"></span>Empty Council Seat (Mint Paused)</span>
+            </div>
+          </div>
+          <svg id="chart-queue" class="chart-svg" role="img" aria-label="20-year chart of mint queue depth, relight queue depth, and empty council seat wait periods"></svg>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <h2>Cumulative Bill 4 §3 Handle-Link Defense &amp; R7 Claim Settlements</h2>
+            <div class="legend">
+              <span class="legend-item"><span class="swatch" style="background:#f07178"></span>Rejected Spam / Style-Only / Collisions</span>
+              <span class="legend-item"><span class="swatch" style="background:#89ddff"></span>Accepted Public-Post Links</span>
+              <span class="legend-item"><span class="swatch" style="background:#a8d878"></span>R7 Claims Paid (Contents-Only)</span>
+            </div>
+          </div>
+          <svg id="chart-gov" class="chart-svg" role="img" aria-label="20-year cumulative chart of handle-link defense and R7 claims paid"></svg>
+        </div>
+
+        <div class="gov-grid">
+          <div class="panel" style="margin-top:0">
+            <h2>Motion 5 · Empty-Seat Queues</h2>
+            <div id="gov-motion5"></div>
+          </div>
+          <div class="panel" style="margin-top:0">
+            <h2>R7 · 4y / 8y Claim Clocks</h2>
+            <div id="gov-r7"></div>
+          </div>
+          <div class="panel" style="margin-top:0">
+            <h2>Bill 4 §3 · Link &amp; Roll Hygiene</h2>
+            <div id="gov-bill4"></div>
+          </div>
+        </div>
+
+        <details class="json-drawer">
+          <summary>Deterministic Scenario JSON Export Preview</summary>
+          <pre id="json-preview"></pre>
+        </details>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./ui.mjs"></script>
+</body>
+</html>

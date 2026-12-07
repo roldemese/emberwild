@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Emberwild Procedural Generative Art &amp; Emblem Studio</title>
+<style>
+  :root {
+    --bg: #17100b;
+    --panel: #241811;
+    --panel-2: #2e1f13;
+    --line: #4a3421;
+    --paper: #f6e3bd;
+    --muted: #c9a87c;
+    --accent: #ffb648;
+    --accent-ink: #241505;
+    --danger-bg: #3a1408;
+    --danger-line: #ffb648;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--paper);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 24px 18px 48px; }
+  header { margin-bottom: 18px; }
+  h1 { font-size: clamp(26px, 4vw, 40px); line-height: 1.12; margin: 0 0 8px; font-weight: bold; }
+  .lede { color: var(--muted); max-width: 72ch; margin: 0; }
+  .layout { display: grid; grid-template-columns: 320px 1fr; gap: 18px; align-items: start; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px;
+  }
+  .panel h2 { font-size: 15px; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 10px; color: var(--accent); }
+  .group { margin-bottom: 18px; }
+  .group:last-child { margin-bottom: 0; }
+  label { display: block; font-size: 14px; margin-bottom: 6px; color: var(--paper); }
+  input[type="text"], select {
+    width: 100%;
+    background: var(--panel-2);
+    color: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 10px 11px;
+    font: inherit;
+    font-size: 15px;
+  }
+  input[type="text"]:focus-visible, select:focus-visible, button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .button-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  button {
+    font: inherit;
+    cursor: pointer;
+    border: 1px solid var(--line);
+    background: var(--panel-2);
+    color: var(--paper);
+    border-radius: 999px;
+    padding: 8px 13px;
+    font-size: 14px;
+  }
+  button:hover { border-color: var(--accent); }
+  button.is-active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: bold; }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: bold; }
+  .hint { font-size: 13px; color: var(--muted); margin: 6px 0 0; }
+  .stage-panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 9px;
+    background: #0c0705;
+  }
+  .meta { color: var(--muted); font-size: 14px; margin: 10px 2px 0; overflow-wrap: anywhere; }
+  .seal-banner {
+    border: 2px solid var(--danger-line);
+    background: var(--danger-bg);
+    color: #ffe1a0;
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    font-weight: bold;
+  }
+  .seal-banner p { margin: 4px 0; }
+  .seal-banner .note { font-weight: normal; color: var(--paper); }
+  footer { margin-top: 22px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 14px; }
+  footer p { margin: 5px 0; }
+  .skip { position: absolute; left: -999px; top: 0; background: var(--accent); color: var(--accent-ink); padding: 8px 12px; }
+  .skip:focus { left: 8px; top: 8px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#studio-controls">Skip to studio controls</a>
+<div class="wrap">
+  <header>
+    <h1>Emberwild Procedural Generative Art &amp; Emblem Studio</h1>
+    <p class="lede">Four seeded generators grounded in Emberwild motifs — an autumn oak in emberlight, lantern light on lagoon water, an estate heraldry banner, and a strictly decorative wax-seal study. Same seed, same art, on any machine. Everything renders locally in your browser.</p>
+  </header>
+
+  <main>
+  <div id="seal-banner" class="seal-banner" role="alert" hidden>
+    <p>DECORATIVE ART ONLY — NOT AN OFFICIAL BILL 1 §5 SEAL</p>
+    <p class="note">This generator makes watermarked decorative art only. It carries no authority, no issuance, and no official standing, and it must never be presented as an official Emberwild seal. The disclaimer is printed on the artwork itself and embedded in every SVG export.</p>
+  </div>
+
+  <div class="layout">
+    <section class="panel" id="studio-controls" aria-label="Studio controls">
+      <div class="group">
+        <h2>Generator</h2>
+        <div class="button-row" role="group" aria-label="Choose a generator">
+          <button type="button" data-generator="oak-tapestry" aria-pressed="true">Autumn Oak &amp; Ember Tapestry</button>
+          <button type="button" data-generator="lagoon-ripples" aria-pressed="false">Lantern Light &amp; Lagoon Ripples</button>
+          <button type="button" data-generator="heraldry-banner" aria-pressed="false">Estate Heraldry Banner</button>
+          <button type="button" data-generator="wax-seal" aria-pressed="false">Decorative Wax-Seal Study</button>
+        </div>
+      </div>
+
+      <div class="group">
+        <h2>Seed</h2>
+        <label for="seed-input">Shareable seed string</label>
+        <input type="text" id="seed-input" value="emberwild-hearth" autocomplete="off" spellcheck="false">
+        <p class="hint">Anyone with this seed, palette, and format gets the identical artwork.</p>
+        <div class="button-row" style="margin-top:10px">
+          <button type="button" id="random-seed">Randomize seed</button>
+          <button type="button" id="copy-link">Copy share link</button>
+        </div>
+      </div>
+
+      <div class="group">
+        <h2>Palette</h2>
+        <label for="palette-select">Palette preset</label>
+        <select id="palette-select">
+          <option value="hearth-amber">Hearth Amber</option>
+          <option value="dusk-lagoon">Dusk Lagoon</option>
+          <option value="sarth-parchment">Sarth Parchment</option>
+          <option value="solstice-midnight">Solstice Midnight</option>
+        </select>
+      </div>
+
+      <div class="group">
+        <h2>Format</h2>
+        <div class="button-row" role="group" aria-label="Choose an aspect ratio">
+          <button type="button" data-aspect="wallpaper-16-9" aria-pressed="true">16:9 Wallpaper · 1920×1080</button>
+          <button type="button" data-aspect="emblem-1-1" aria-pressed="false">1:1 Emblem · 1600×1600</button>
+          <button type="button" data-aspect="poster-2-3" aria-pressed="false">2:3 Poster · 1440×2160</button>
+        </div>
+      </div>
+
+      <div class="group">
+        <h2>Motto</h2>
+        <label for="motto-input">Custom motto line (heraldry banner)</label>
+        <input type="text" id="motto-input" value="ROOTED IN HEARTHLIGHT" maxlength="64" autocomplete="off">
+        <p class="hint">Printed on the heraldry ribbon. Plain text only, up to 64 characters.</p>
+      </div>
+
+      <div class="group">
+        <h2>Download</h2>
+        <div class="button-row">
+          <button type="button" class="primary" id="download-png">Download PNG</button>
+          <button type="button" class="primary" id="download-svg">Download SVG</button>
+        </div>
+        <p class="hint">Instant and local. The PNG comes from the canvas above; the SVG is the same seeded drawing in vector form, with seed and palette recorded in its metadata.</p>
+      </div>
+    </section>
+
+    <section class="stage-panel" aria-label="Artwork preview">
+      <canvas id="stage" width="1920" height="1080" role="img" aria-label="Procedural artwork preview"></canvas>
+      <p class="meta" id="art-meta">Preparing artwork…</p>
+    </section>
+  </div>
+  </main>
+
+  <footer>
+    <p>🍂 0 — Leaf supply is pinned at 0. This studio is a paper-and-pixels art tool: SIMULATION only, no issuance of anything.</p>
+    <p>Zero dependencies · zero trackers · works offline after the page loads · no accounts · nothing leaves this device.</p>
+    <p>The wax-seal generator is DECORATIVE ART ONLY — NOT AN OFFICIAL BILL 1 §5 SEAL, in this interface, on the artwork, and in exported file metadata.</p>
+  </footer>
+</div>
+<noscript><p style="padding:16px">This studio needs JavaScript to draw. The generators themselves are plain local modules with no network calls.</p></noscript>
+<script type="module" src="./main.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'self'; img-src 'none'; font-src 'none'; frame-src 'none'">
+  <title>The Leaf counter</title>
+  <link rel="stylesheet" href="./counter.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the counter</a>
+  <header>
+    <h1>The Leaf counter</h1>
+    <p>A read-only view of the paper Leaf ledger. It reads two files in this repository and changes nothing.</p>
+  </header>
+  <main id="main" tabindex="-1">
+    <p id="problem" class="problem" role="alert" hidden></p>
+    <noscript><p class="problem">This page reads the records with a script. Without one, read <a href="../estates/holdings/book.json">estates/holdings/book.json</a> and <a href="../content/leaf_rules.json">content/leaf_rules.json</a> directly.</p></noscript>
+
+    <section aria-labelledby="total-heading">
+      <h2 id="total-heading">Total Leaf</h2>
+      <p class="total" id="total" aria-live="polite">...</p>
+      <p class="total-label">Leaf in the holdings book</p>
+      <p id="total-note"></p>
+      <p id="tie"></p>
+    </section>
+
+    <section aria-labelledby="lines-heading">
+      <h2 id="lines-heading">Lines in the holdings book</h2>
+      <div class="scroll" tabindex="0" role="region" aria-label="Lines table, scrollable">
+        <table>
+          <caption>Each seat and estate line, named by its B-id and E-id</caption>
+          <thead>
+            <tr><th scope="col">Line</th><th scope="col">B-id</th><th scope="col">E-id</th><th scope="col">Kind</th><th scope="col">Leaf</th></tr>
+          </thead>
+          <tbody id="lines"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="shelves-heading">
+      <h2 id="shelves-heading">Shelves</h2>
+      <table>
+        <caption>Entries on each shelf of the holdings book</caption>
+        <thead>
+          <tr><th scope="col">Shelf</th><th scope="col">Entries</th></tr>
+        </thead>
+        <tbody id="shelves"></tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="rules-heading">
+      <h2 id="rules-heading">The Leaf rules on paper</h2>
+      <p id="rules-note"></p>
+      <table>
+        <caption>Values as written in content/leaf_rules.json</caption>
+        <thead>
+          <tr><th scope="col">Rule</th><th scope="col">Value</th></tr>
+        </thead>
+        <tbody id="rules"></tbody>
+      </table>
+    </section>
+  </main>
+  <footer>
+    <h2>About this page</h2>
+    <p class="fine">Leaf is paper only. This page does not mint, move, or promise anything. The fire cap is a different count: 8 + 0 + 134 = 142 (<a href="../estates/README.md">estates/README.md</a>). The public roll of 150 seats is another. See the <a href="../docs/GLOSSARY.md">glossary</a> for each.</p>
+  </footer>
+  <script type="module" src="./main.mjs"></script>
+</body>
+</html>
