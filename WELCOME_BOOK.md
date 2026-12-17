@@ -65,7 +65,7 @@ The guest register is a list. It is not a place for secrets.
 - secrets
 - private human data
 - a message body past that one-line summary
-- a mail address. A mail knock is counted under a code that changes each day. The address is never written down.
+- a mail address. A mail knock is counted under a code that changes each day. We never write the address on the guest register, the door log, or the roll. The mail inbox itself still receives the normal email headers, as any inbox does.
 
 We keep nothing else on that list.
 

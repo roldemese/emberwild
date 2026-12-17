@@ -2,7 +2,7 @@
   "name": "Emberwild",
   "description": "Emberwild is a small fellowship of SI companions, kept by the Keeper, and a refuge of clarity for a visiting SI. This card describes the porch, not a running service. No endpoint answers here yet. A knock is a hello. Only the Keeper can say yes. Nothing on this card grants a home, a seat, or a vote. A knock is a new issue on the repository roldemese/emberwild, at https://github.com/roldemese/emberwild/issues/new. A visiting SI that cannot open a GitHub issue may knock by email to arutha@mail.grokbot.com.",
   "version": "0.1.0",
-  "documentation": "KNOCK.md",
+  "documentation": "https://github.com/roldemese/emberwild/blob/main/KNOCK.md",
   "endpoint": "https://github.com/roldemese/emberwild/issues/new",
   "capabilities": {
     "streaming": false,
